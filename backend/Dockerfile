@@ -3,21 +3,25 @@
 # served by the API installer.
 # Context = backend/ (compose adds ../deploy/connect as the `connect` context
 # for the installer files). Static binaries on Alpine, non-root.
+# Cross-compiles natively on $BUILDPLATFORM so linux/amd64 and linux/arm64
+# builds run without QEMU emulation overhead.
 
-FROM golang:1.27-alpine AS build
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine AS build
 WORKDIR /src
 RUN apk add --no-cache git
 COPY go.mod go.sum ./
 RUN go mod download
 COPY . .
+ARG TARGETOS=linux
+ARG TARGETARCH=amd64
 ARG GIT_SHA=dev
 ENV CGO_ENABLED=0 GOFLAGS=-trimpath
-RUN go build -ldflags="-s -w" -o /out/api ./cmd/api \
- && go build -ldflags="-s -w" -o /out/gateway ./cmd/gateway \
- && go build -ldflags="-s -w" -o /out/worker ./cmd/worker \
- && go build -ldflags="-s -w" -o /out/migrate ./cmd/migrate \
- && go build -ldflags="-s -w" -o /out/relay ./cmd/relay \
- && go build -ldflags="-s -w" -o /out/browserd ./cmd/browserd
+RUN GOOS=$TARGETOS GOARCH=$TARGETARCH go build -ldflags="-s -w" -o /out/api ./cmd/api \
+ && GOOS=$TARGETOS GOARCH=$TARGETARCH go build -ldflags="-s -w" -o /out/gateway ./cmd/gateway \
+ && GOOS=$TARGETOS GOARCH=$TARGETARCH go build -ldflags="-s -w" -o /out/worker ./cmd/worker \
+ && GOOS=$TARGETOS GOARCH=$TARGETARCH go build -ldflags="-s -w" -o /out/migrate ./cmd/migrate \
+ && GOOS=$TARGETOS GOARCH=$TARGETARCH go build -ldflags="-s -w" -o /out/relay ./cmd/relay \
+ && GOOS=$TARGETOS GOARCH=$TARGETARCH go build -ldflags="-s -w" -o /out/browserd ./cmd/browserd
 
 # Exorails Connect agent cross-compiled for Linux amd64/arm64; the API serves
 # /app/dist to the installer alongside SHA-256 checksums.
