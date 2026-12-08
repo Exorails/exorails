@@ -1,0 +1,2586 @@
+{
+  "meta": {
+    "title": "Exorails: MCP gateway and vault for AI agent credentials",
+    "description": "Exorails is a hosted MCP gateway with a vault: add MCP servers and tools once, give Claude Code, Codex or Cursor one URL, and keep every key out of the agent."
+  },
+  "nav": {
+    "label": "Main",
+    "home": "Exorails home",
+    "vault": "Vault",
+    "gateway": "Gateway",
+    "agents": "Cloud agents",
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "login": "Log in",
+    "start": "Start free"
+  },
+  "footer": {
+    "tagline": "MCP gateways: one URL for all your tools.",
+    "home": "Exorails home",
+    "normal": "All systems normal",
+    "degraded": "Degraded performance",
+    "cols": {
+      "product": "Product",
+      "developers": "Developers",
+      "company": "Company"
+    },
+    "links": {
+      "vault": "Vault",
+      "gateway": "Gateway",
+      "browser": "Isolated browser",
+      "agents": "Cloud agents",
+      "pricing": "Pricing",
+      "security": "Security",
+      "changelog": "Changelog",
+      "docs": "Docs",
+      "clients": "Claude Code, Codex, Cursor",
+      "connectorsDocs": "Built-in connectors",
+      "api": "API reference",
+      "spec": "MCP specification",
+      "privacy": "Privacy",
+      "dpa": "Data processing agreement",
+      "subprocessors": "Sub-processors",
+      "terms": "Terms",
+      "legal": "Legal notice",
+      "contact": "Contact"
+    }
+  },
+  "theme": {
+    "label": "Colour scheme",
+    "auto": "Auto",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "lang": {
+    "label": "Language"
+  },
+  "consent": {
+    "title": "Cookie choices",
+    "body": "With your consent, we measure visits (Google Analytics) and track conversions (X Ads pixel, sharing your hashed email and IP with X). Each choice is separate: you can accept measurement only, advertising only, both, or neither. You can change your mind at any time from Cookies, at the bottom of every page.",
+    "more": "Privacy policy",
+    "measurement": "Audience measurement (Google Analytics)",
+    "advertising": "X advertising (conversion tracking, hashed email shared with X)",
+    "refuseAll": "Refuse all",
+    "confirm": "Confirm my choices",
+    "acceptAll": "Accept all",
+    "link": "Cookies",
+    "titleSimple": "Measuring visits",
+    "bodySimple": "With your consent, Google Analytics counts the pages you visit on this site, and the support chat loads with the page. Refusing changes nothing else: the chat still opens when you click it. You can change your choice at any time from Cookies, at the bottom of every page.",
+    "refuse": "Refuse",
+    "accept": "Accept",
+    "bodyShort": "Google Analytics counts visits if you accept."
+  },
+  "support": {
+    "open": "Chat with us"
+  },
+  "console": {
+    "confirmEmail": "Confirm your email address to keep this account: check your inbox for the link."
+  },
+  "landing": {
+    "meta": {
+      "title": "MCP gateway and vault for AI agent credentials",
+      "description": "Exorails is a hosted MCP gateway with a vault: add MCP servers and tools once, give Claude Code, Codex or Cursor one URL, and keep every key out of the agent."
+    },
+    "hero": {
+      "tag": "MCP gateway + vault",
+      "title": "Your agents get the tools. Never the keys.",
+      "line1": "Your agents get the tools.",
+      "line2": "Never the <nw><w>keys</w>.</nw>",
+      "lead": "Exorails is an MCP gateway with a vault: add your tools once, give Claude Code, Codex or Cursor one URL, and keep every key out of the agent.",
+      "start": "Start free",
+      "see": "How it works",
+      "note": "Free to start, no card needed.",
+      "legendCall": "a call, with no key",
+      "legendKey": "the vault added the key"
+    },
+    "vault": {
+      "tag": "Vault",
+      "title": "Your keys stay in the <w>vault</w>.",
+      "lead": "Keys are encrypted and added to the call only when a tool runs; no screen, no API and no agent ever gets one back.",
+      "link": "How the vault works"
+    },
+    "gateway": {
+      "tag": "MCP gateway",
+      "title": "One <w>URL</w> for every tool.",
+      "lead": "Mix {n} built-in connectors, the MCP servers you already use and your own; switch agents and every tool is still there.",
+      "link": "See the gateway",
+      "urlLabel": "Your gateway URL"
+    },
+    "shot": {
+      "alt": "The Overview tab of the Production gateway in the Exorails console. At the top, the gateway URL with a Copy button and the agents that connect to it: Claude Code, Codex, Cursor and VS Code. Below, its six tools, Postgres, GitHub, Linear, Sentry, Gmail and Stripe, each with its kind, its key masked and the time of its last call, next to a live list of the most recent calls with their status, latency and caller.",
+      "gateways": "Gateways",
+      "newGateway": "+ New gateway",
+      "agents": "Agents",
+      "members": "Members",
+      "activity": "Activity",
+      "network": "Private network",
+      "billing": "Billing",
+      "settings": "Settings",
+      "callsThisMonth": "calls this month",
+      "usage": "{used} of {max}",
+      "owner": "Owner",
+      "live": "Live",
+      "people": "<b>{n}</b> people, admins included",
+      "calls": "<b>{n}</b> calls in 30 days",
+      "tabs": {
+        "overview": "Overview",
+        "tools": "Tools",
+        "credentials": "Credentials",
+        "connect": "Connect",
+        "access": "Access",
+        "activity": "Activity",
+        "skills": "Skills",
+        "network": "Private network"
+      },
+      "url": "Gateway URL",
+      "connectAgent": "Connect an agent",
+      "copy": "Copy",
+      "copied": "Copied",
+      "toolsTitle": "Tools in this gateway",
+      "manage": "Manage",
+      "colTool": "Tool",
+      "colKey": "Key in vault",
+      "colLast": "Last call",
+      "builtIn": "Built-in connector",
+      "mcpServer": "MCP server",
+      "readOnly": "Read-only",
+      "ownAccount": "Each person’s own account",
+      "justNow": "just now",
+      "secondsAgo": "{n} s ago",
+      "yesterday": "Yesterday",
+      "recent": "Recent calls",
+      "allCalls": "All calls",
+      "note": "Keys are write-only: no screen and no API ever returns one."
+    },
+    "browser": {
+      "tag": "Isolated browser",
+      "title": "A <w>browser</w> for sites with no API.",
+      "lead": "Attach a dedicated Chrome sandbox to any gateway. Sign in yourself from the console, handle 2FA, then let your MCP agents act on the web without ever holding your passwords.",
+      "points": {
+        "p1Title": "Sign in yourself first.",
+        "p1Body": "Open Chrome live in your console for SSO, 2FA or billing portals; while you hold control, agents pause.",
+        "p2Title": "Drive it through MCP.",
+        "p2Body": "Connected agents get 13 browser tools to navigate, click, fill forms and extract data inside your logged-in session.",
+        "p3Title": "Sleep encrypted, wake intact.",
+        "p3Body": "After 15 minutes idle, tabs and cookies hibernate as an AES-256-GCM archive and restore in seconds. Personal or shared team mode."
+      },
+      "link": "How the isolated browser works",
+      "note": "Optional add-on on Pro, included on Team.",
+      "shot": {
+        "tabsLabel": "Isolated browser lifecycle",
+        "badgeHuman": "You hold control",
+        "badgeAgent": "Agent driving via MCP",
+        "badgeSleep": "Hibernated",
+        "steps": {
+          "signIn": "1. Sign in",
+          "mcp": "2. MCP acts",
+          "sleep": "3. Sleeps"
+        },
+        "humanBanner": "Agents paused while you browse",
+        "humanSub": "Exclusive viewer lock",
+        "twoFaOk": "2FA passed",
+        "twoFaWaiting": "2FA code",
+        "twoFaLabel": "Two-factor verification code",
+        "signInBtn": "Verify",
+        "accountLabel": "Signed in as",
+        "sessionLabel": "Credentials",
+        "sessionLocal": "Stay inside sandbox",
+        "humanNote": "Close the viewer tab when you are signed in: agents resume automatically with your active session.",
+        "exportBtn": "Export CSV",
+        "syncedBadge": "Synced",
+        "mcpNote": "Every tool call flows through your gateway and lands in the audit log; cookies and passwords never leave Chrome.",
+        "sleepTitle": "Encrypted profile at rest",
+        "encrypting": "Encrypting tabs & cookies…",
+        "tab1": "Invoices",
+        "tab2": "Portal",
+        "tab3": "CRM",
+        "sleepBody": "Idle containers stop after 15 minutes so nothing burns resources while you are away.",
+        "tabsSaved": "tabs kept",
+        "idleRam": "idle RAM",
+        "wakeTime": "warm wake",
+        "sleepNote": "Next time you open it or an agent calls a tool, your tabs and logged-in sites wake back up intact.",
+        "footIsolated": "Hardened container",
+        "footPrivateIp": "Private IPs blocked",
+        "footPolicy": "Domain allow / block list"
+      }
+    },
+    "agents": {
+      "tag": "Cloud agents",
+      "badge": "Coming soon",
+      "title": "A <w>cloud</w> machine for Claude Code, Codex and Antigravity.",
+      "lead": "Rent a server where they run around the clock, with your gateways plugged in and no key on the machine; drive it from your phone.",
+      "sizes": "Machine sizes",
+      "spec": "{vcores} vCores, {ram} GB RAM",
+      "link": "See cloud agents",
+      "note": "Per month, taxes included.",
+      "unpriced": "Prices could not be loaded right now. They are shown in the console before you pay anything.",
+      "soon": "soon",
+      "perMonth": "per month",
+      "vcores": "{n} vCores",
+      "ram": "{n} GB RAM",
+      "disk": "{n} GB disk",
+      "stockYes": "{region, select, eu {Europe} ca {Canada} us {United States} other {{region}}}: available now",
+      "stockNo": "{region, select, eu {Europe} ca {Canada} us {United States} other {{region}}}: out of stock",
+      "stockUnknown": "{region, select, eu {Europe} ca {Canada} us {United States} other {{region}}}: availability unknown"
+    },
+    "pricing": {
+      "title": "Start free. Pay for <w>calls</w>.",
+      "lead": "Every plan has every connector, the vault and the private network.",
+      "perMonth": "a month",
+      "free": "{calls} calls a month",
+      "pro": "{calls} calls",
+      "team": "{seats} seats and shared gateways",
+      "teamPlain": "Shared gateways",
+      "unpriced": "Prices could not be loaded right now.",
+      "link": "See pricing"
+    },
+    "cta": {
+      "title": "Give your agents <w>one URL</w>.",
+      "start": "Start free",
+      "note": "Paste the URL into your agent in two minutes."
+    }
+  },
+  "gatewayPage": {
+    "meta": {
+      "title": "MCP gateway: one URL for all your MCP servers and tools",
+      "description": "A hosted MCP gateway: {n} built-in connectors, the MCP servers you already use and your own, behind one URL for Claude Code, Codex, Cursor or any MCP client."
+    },
+    "hero": {
+      "tag": "MCP gateway",
+      "title": "One <w>URL</w> for every tool.",
+      "sub": "Switch agents. Keep your tools.",
+      "lead": "Your MCP servers, connectors and their keys live in Exorails, not in your agent: one URL serves Claude Code, Codex, Cursor or any MCP client.",
+      "start": "Create a gateway",
+      "docs": "Read the docs",
+      "legendCall": "a call, with no key",
+      "legendKey": "the gateway added the key"
+    },
+    "tools": {
+      "tag": "Tools",
+      "title": "Every <w>tool</w> your agents need.",
+      "lead": "{n} connectors the gateway runs itself, the MCP servers you already use, and any server of yours.",
+      "link": "Browse all connectors",
+      "builtIn": "Built-in connectors",
+      "count": "{shown} of {total}",
+      "catalogue": "From the catalogue",
+      "yours": "Yours",
+      "any": "Any MCP server",
+      "transports": "Streamable HTTP or SSE",
+      "note": "Built-in connectors are read-only by default, and each tool is probed before it is kept."
+    },
+    "connect": {
+      "tag": "Connect",
+      "title": "Paste it into <w>any</w> MCP client.",
+      "lead": "Sign in with OAuth or send a token; rotate a URL and the old one stops at once.",
+      "note": "The same URL works in VS Code, Windsurf and any other MCP client."
+    },
+    "console": {
+      "tag": "Console",
+      "title": "Everything on <w>one</w> page.",
+      "lead": "Each gateway shows its tools, its keys in the vault, its URL and its latest calls.",
+      "logTitle": "Every call on record",
+      "logBody": "Each call logs its tool, person, agent, status and latency; arguments and results are not stored unless you turn argument logging on."
+    },
+    "share": {
+      "tag": "Team plan",
+      "title": "Share a gateway, not a <w>password</w>.",
+      "lead": "Each person on a gateway’s access list gets their own URL, and removing someone revokes only theirs.",
+      "alt": "A gateway’s access list: a lead engineer, a data analyst and a contractor each have their own URL. The contractor’s URL gets revoked, then restored; the other two stay active throughout.",
+      "access": "Access",
+      "each": "One URL each",
+      "people": {
+        "0": "Lead engineer",
+        "1": "Data analyst",
+        "2": "Contractor"
+      },
+      "active": "Active",
+      "revoked": "Revoked"
+    },
+    "network": {
+      "tag": "Private network",
+      "title": "Reach what never leaves your <w>network</w>.",
+      "lead": "Exorails Connect keeps an outbound tunnel open from a machine inside your network: nothing listens on your side.",
+      "alt": "Inside a dashed box, your network: a database and the machine that runs Exorails Connect. A rail leaves the machine, crosses the edge of the box and reaches Exorails; packets travel outward only.",
+      "yours": "Your network",
+      "outbound": "Outbound only"
+    },
+    "browser": {
+      "tag": "Isolated browser",
+      "title": "A sandboxed <w>Chrome</w> when there is no API.",
+      "lead": "Attach a dedicated Chromium browser to a gateway. Open the live window to sign in once — including SSO and 2FA — while agents pause automatically, then let your agents navigate, read, click and fill forms through 13 semantic MCP tools. Tabs and sessions hibernate encrypted after 15 minutes idle, with optional domain allowlist or blacklist.",
+      "link": "How the isolated browser works →"
+    },
+    "cta": {
+      "title": "Give your agents <w>one URL</w>.",
+      "alt": "Claude Code, Codex and Cursor all plug into the same gateway URL.",
+      "start": "Create a gateway",
+      "note": "Free to start, no card needed."
+    }
+  },
+  "vaultPage": {
+    "meta": {
+      "title": "Vault for AI agent credentials and MCP server secrets",
+      "description": "A vault for the secrets your AI agents work with: encrypted with AES-256-GCM, write-only, added to each tool call by the gateway. The agent never holds a key."
+    },
+    "hero": {
+      "tag": "Vault and security",
+      "title": "Your keys stay in the <w>vault</w>.",
+      "lead": "A gateway holds the credentials to your databases and SaaS accounts, so your agent calls tools and never holds a key.",
+      "start": "Start free",
+      "report": "Report a vulnerability",
+      "legendCall": "a call, with no key",
+      "legendKey": "the vault added the key"
+    },
+    "flow": {
+      "tag": "Visibility",
+      "title": "The agent calls tools. It <w>never</w> holds the keys.",
+      "agent": {
+        "alt": "Claude Code, Codex and Cursor",
+        "title": "Your agent",
+        "body": "Calls a tool"
+      },
+      "toExorails": "The call goes to Exorails with no key, the result comes back to the agent",
+      "call": "call",
+      "result": "result",
+      "exorails": {
+        "title": "Exorails",
+        "body": "Checks access, adds the key for this call only"
+      },
+      "toSystems": "Exorails sends the request with the key, the result comes back to Exorails",
+      "request": "request",
+      "systems": {
+        "alt": "Postgres, GitHub and Gmail",
+        "title": "Your systems",
+        "body": "Receive an authenticated request"
+      },
+      "sees": {
+        "title": "The agent sees",
+        "items": {
+          "0": "<b>The tools of its gateways</b>, with names and schemas",
+          "1": "<b>The results of its calls</b>",
+          "2": "<b>Clean errors</b>, with no upstream address and no credential"
+        }
+      },
+      "nobody": {
+        "title": "Nobody sees",
+        "items": {
+          "0": "<b>Secret values, OAuth grants or connection strings</b>, not even admins",
+          "1": "<b>Call arguments and results</b>, which are not stored unless an admin turns argument logging on"
+        }
+      }
+    },
+    "storage": {
+      "tag": "Storage",
+      "title": "Encrypted, <w>write-only</w>, one key per gateway.",
+      "encrypted": {
+        "title": "Encrypted",
+        "body": "Secrets are encrypted with AES-256-GCM, and each gateway has its own data key.",
+        "alt": "What is stored: scrambled data, never the secret itself"
+      },
+      "writeOnly": {
+        "title": "Write-only",
+        "body": "A secret is pasted once and decrypted only for the call that needs it; rotating replaces it, there is no read.",
+        "alt": "A secret is typed, saved, then shown only as masked squares",
+        "save": "Save",
+        "saved": "Saved"
+      },
+      "logs": {
+        "title": "Logs without content",
+        "body": "The call log keeps the tool, the person, the agent, the status and the latency.",
+        "alt": "A call log line: status, tool, agent and latency, with no arguments and no results"
+      }
+    },
+    "isolation": {
+      "tag": "Isolation and network",
+      "title": "What it keeps apart, and what it can <w>reach</w>.",
+      "tenant": {
+        "title": "One tenant per company",
+        "body": "Each company is a separate tenant, and each gateway has its own data key. Traffic is encrypted with TLS.",
+        "alt": "The gateway, the vault and the logs, kept apart for each company",
+        "yours": "Yours"
+      },
+      "guard": {
+        "title": "Guarded calls",
+        "body": "Upstream servers are https only, and private address ranges are refused. Systems inside your network are reached through Exorails Connect, an outbound tunnel with nothing listening on your side.",
+        "alt": "A call to a private address is stopped at the gate; an https call goes through"
+      }
+    },
+    "cta": {
+      "title": "Built so the agent <w>never</w> holds a key.",
+      "start": "Start free",
+      "note": "No card needed."
+    }
+  },
+  "plans": {
+    "toggle": {
+      "monthly": "Monthly",
+      "yearly": "Yearly, two months free"
+    },
+    "currency": "Currency",
+    "period": "Billing period",
+    "unit": {
+      "monthly": "per month",
+      "yearly": "per month, billed yearly",
+      "seats": ", {n} seats"
+    },
+    "tagline": {
+      "free": "Trying it out, or one side project.",
+      "pro": "Several projects, several agents, one person.",
+      "team": "A team sharing gateways.",
+      "enterprise": "Your infrastructure, or a gateway reserved for you."
+    },
+    "usage": {
+      "throttled": "{calls} calls a month, then paused until the next month",
+      "overage": "{calls} calls included, then {money} per {block}",
+      "included": "{calls} calls included",
+      "unpriced": "Calls included every month"
+    },
+    "items": {
+      "gateways": "{n, plural, one {# gateway} other {# gateways}}",
+      "gatewaysUnlimited": "Unlimited gateways",
+      "tools": "{n} tools each",
+      "toolsUnlimited": "unlimited tools",
+      "skills": "{n} skills per gateway",
+      "skillsUnlimited": "Unlimited skills",
+      "seat": "1 seat",
+      "logDays": "{n}-day call log",
+      "logHours": "{n}-hour call log",
+      "spendCap": "Spend cap",
+      "email": "Email support",
+      "sharing": "Shared gateways, one URL per person",
+      "sso": "SSO, roles, access review",
+      "audit": "{n}-day audit log",
+      "auditPlain": "Audit log",
+      "extraSeat": "{money} per extra seat",
+      "catalogue": "Every connector and the whole catalogue",
+      "vault": "Secrets in the vault",
+      "browserAddon": "Optional isolated browser (+{money}/mo)",
+      "browserTeam": "Isolated browser included (personal & shared)"
+    },
+    "free": {
+      "tag": "No card",
+      "cta": "Create a gateway"
+    },
+    "pro": {
+      "cta": "Start with Pro"
+    },
+    "team": {
+      "cta": "Start with Team"
+    },
+    "enterprise": {
+      "price": "Talk to us",
+      "unit": "annual contract",
+      "usage": "Unlimited calls",
+      "items": {
+        "hosting": "Self-hosted or a dedicated gateway",
+        "network": "Seats and calls on contract",
+        "retention": "Custom retention and data residency",
+        "sla": "99.9% SLA, shared support channel"
+      },
+      "cta": "Talk to us"
+    },
+    "note": "Prices in {cur}, excluding VAT; the same amounts in USD and EUR. Overage is billed per started block, monthly, whatever the billing period.",
+    "unpriced": "Prices could not be loaded right now. They are shown in the console before you pay anything.",
+    "calculator": {
+      "perMonth": "per month",
+      "billedYearly": ", billed yearly",
+      "annualContract": "annual contract",
+      "quote": "Quote",
+      "quoted": "quoted",
+      "unlimited": "unlimited",
+      "selfHostedLine": "Self-hosted or dedicated gateway",
+      "callsLine": "{n} calls",
+      "seatsLine": "{n, plural, one {# seat} other {# seats}}",
+      "entNoteVolume": "Above 5M calls a month a flat contract is cheaper than overage. We price it with you.",
+      "entNote": "Runs in your network or on a gateway reserved for you. The same software, on your terms.",
+      "talk": "Talk to us",
+      "teamBase": "Team base, {n} seats",
+      "extraSeats": "{n, plural, one {# extra seat} other {# extra seats}}",
+      "callsIncluded": "{n} calls, {inc} included",
+      "included": "included",
+      "teamNote": "Shared gateways, one URL per person, SSO, roles and access review.",
+      "startTeam": "Start with Team",
+      "within": "within {n} included",
+      "freeLimits": "{envs} gateways, {tools} tools each",
+      "freeNote": "Past {n} calls the gateway answers 429 until the month resets. Nothing is billed.",
+      "startFree": "Create a gateway",
+      "proBase": "Pro base",
+      "proNoteCap": "Set a spend cap at {money} and the gateway stops there instead of billing more.",
+      "proNote": "Unlimited gateways and tools. Overage only starts past {n} calls.",
+      "startPro": "Start with Pro",
+      "callsLabel": "Calls per month",
+      "seatsLabel": "Seats",
+      "seatsHint": "People who manage or use gateways, not agents.",
+      "fewer": "Fewer seats",
+      "more": "More seats",
+      "optSharing": "Share gateways with a team",
+      "optSelfHosted": "Self-hosted or dedicated",
+      "recommended": "Recommended"
+    }
+  },
+  "pricingPage": {
+    "meta": {
+      "title": "MCP gateway pricing: start free, pay for tool calls",
+      "description": "MCP gateway pricing: free to start, then pay for the tool calls your agents make. Pro for one developer, Team to share gateways, Enterprise on your own servers."
+    },
+    "tag": "Pricing",
+    "title": "<l>Start free.</l> <l>Pay for <w>calls</w>.</l>",
+    "lead": "Every plan has every connector, the catalogue, the vault and the private network; plans differ by calls, sharing and support.",
+    "plans": "Plans",
+    "meter": {
+      "alt": "Calls arrive one by one on a rail and fill a meter of ten slots. When the meter is full, it empties and starts again.",
+      "calls": "Calls",
+      "month": "This month"
+    },
+    "estimate": "Estimate",
+    "estimateTitle": "Estimate your <w>bill</w>.",
+    "compareTitle": "Compare <w>plans</w>",
+    "compare": {
+      "label": "Plans compared",
+      "feature": "Feature",
+      "included": "Included",
+      "notIncluded": "Not included",
+      "browserAddon": "Optional (+{money}/mo, {hours}h/mo)",
+      "browserTeam": "Included ({hours}h/mo, personal & shared)",
+      "browserUnlimited": "Included (unlimited)",
+      "notApplicable": "Does not apply",
+      "groups": {
+        "gateways": "Gateways",
+        "team": "Team",
+        "security": "Security and data",
+        "support": "Support and hosting"
+      },
+      "rows": {
+        "calls": "Calls included per month",
+        "overage": "Beyond the included calls",
+        "gateways": "Gateways",
+        "tools": "Tools per gateway",
+        "skills": "Skills per gateway",
+        "catalogue": "Catalogue, MCP Registry, built-in connectors",
+        "connect": "Private network (Exorails Connect)",
+        "browser": "Isolated browser",
+        "seats": "Seats",
+        "sharing": "Shared gateways, one URL per person",
+        "sso": "Enforced single sign-on",
+        "review": "Access review",
+        "vault": "Secrets vault",
+        "policies": "OAuth sign-in, key expiry, allowed IPs",
+        "log": "Call log",
+        "audit": "Audit log",
+        "spendCap": "Spend cap",
+        "email": "Email support",
+        "selfHosted": "Self-hosted or dedicated",
+        "sla": "99.9% SLA"
+      },
+      "unlimited": "Unlimited",
+      "custom": "Custom",
+      "perBlock": "{money} per {n}",
+      "paused": "Paused until next month",
+      "seatsPlus": "{n}, then {money} each",
+      "days": "{n} days",
+      "hours": "{n} hours"
+    },
+    "agents": {
+      "tag": "Cloud agents",
+      "badge": "Coming soon",
+      "badgeOpen": "Available now",
+      "title": "A cloud machine for your agent, from <w>{price}</w>.",
+      "titlePlain": "A cloud <w>machine</w> for your agent.",
+      "lead": "Rented by the month, one subscription per agent, taxes included.",
+      "note": "The same amount in USD or EUR. Your Claude, ChatGPT and Google subscriptions are billed by their providers.",
+      "unpriced": "Prices could not be loaded right now. They are shown in the console before you pay anything.",
+      "rent": "Rent an agent",
+      "waitlist": "Tell me when it opens",
+      "link": "See cloud agents"
+    },
+    "questions": "Questions",
+    "faq": {
+      "0": {
+        "q": "What counts as a call?",
+        "a": "One tool call that actually ran. Listing tools, discovery and refused sign-ins are free."
+      },
+      "1": {
+        "q": "What happens on Free past the included calls?",
+        "a": "The gateway pauses until the month resets, and nothing is ever billed. Upgrade any time and calls resume at once."
+      },
+      "2": {
+        "q": "How is overage billed?",
+        "a": "Per started block of {block} calls, monthly. A spend cap stops the gateway instead.",
+        "aPlain": "Per started block of calls, monthly. A spend cap stops the gateway instead."
+      },
+      "3": {
+        "q": "USD or EUR?",
+        "a": "Your choice at checkout: the amounts are the same."
+      },
+      "4": {
+        "q": "Can I change plans?",
+        "a": "Any time, from Billing in the console. Gateways, URLs and secrets stay as they are."
+      },
+      "5": {
+        "q": "Do cloud agents need a gateway plan?",
+        "a": "They are billed separately. Their calls count in your gateway plan, like any agent’s."
+      },
+      "6": {
+        "q": "How do I cancel a cloud agent?",
+        "a": "From its page in the console, at any time: it keeps running until the end of the paid month, then the machine is wiped."
+      },
+      "7": {
+        "q": "How does the isolated browser work?",
+        "a": "Each gateway can attach a sandboxed Chromium browser. Sign in visually once (including SSO and 2FA) while agents pause automatically, then your agents browse through 13 semantic MCP tools. After 15 minutes idle, tabs and sessions sleep encrypted with AES-256-GCM at zero memory."
+      }
+    },
+    "cta": {
+      "title": "Create your <w>first</w> gateway.",
+      "start": "Start free",
+      "note": "Free to start, no card needed."
+    }
+  },
+  "securityPage": {
+    "meta": {
+      "title": "MCP gateway security: what we store, what your agent sees",
+      "description": "What Exorails stores, what your agent sees and what it never does: encryption, guarded outbound calls, access per gateway, and how to report a vulnerability."
+    },
+    "tag": "Security",
+    "title": "<l>What we store.</l> <l>What your agent <w>sees</w>.</l>",
+    "lead": "A gateway holds the credentials to your databases and SaaS accounts, so it has to be the most careful part of your stack. This page says exactly what Exorails stores, what the agent sees, what it never does, and how to report a vulnerability.",
+    "reviewed": "Last reviewed October 2026.",
+    "report": "Report a vulnerability",
+    "flow": {
+      "label": "What the agent sees",
+      "title": "The agent calls tools. It never holds the <w>keys</w>.",
+      "agent": {
+        "eyebrow": "Your agent",
+        "title": "Calls a tool",
+        "body": "Claude Code, Codex, Cursor… signed in with OAuth or a token, as one person."
+      },
+      "gateway": {
+        "eyebrow": "Exorails",
+        "title": "Checks access, adds the credential",
+        "body": "Finds the gateway and the person from the token, checks the access list and the allowed IPs, decrypts the credential for this call only, and forwards the call."
+      },
+      "systems": {
+        "eyebrow": "Your systems",
+        "title": "Databases, SaaS, internal APIs",
+        "body": "Receive an authenticated request: the shared account an admin authorized, or the calling person’s own account for mail and calendars."
+      },
+      "arrows": {
+        "call": "call",
+        "request": "request",
+        "result": "result"
+      },
+      "sees": {
+        "title": "The agent sees",
+        "items": {
+          "0": "The tools of the gateways it was given, with their names and schemas",
+          "1": "The results of the calls it makes",
+          "2": "Clean errors: no upstream address, no credential"
+        }
+      },
+      "nobody": {
+        "title": "Nobody sees",
+        "items": {
+          "0": "Secret values, OAuth grants or connection strings, not even admins",
+          "1": "Upstream addresses: tool descriptions and errors are cleaned before they leave",
+          "2": "Call arguments and results: not stored, unless an admin turns argument logging on, and then redacted"
+        }
+      }
+    },
+    "hosting": {
+      "label": "Hosting",
+      "title": "Run by us, or in your own <w>data center</w>.",
+      "cloud": {
+        "eyebrow": "Managed cloud",
+        "title": "Run by Exorails",
+        "body": "Gateway, API, vault and logs run on our servers. Backups are kept on those servers and, encrypted before they leave them, on another site. Exorails runs no AI model: tool results go back to the agent that called."
+      },
+      "self": {
+        "eyebrow": "Self-hosted",
+        "title": "Your network, your rules",
+        "body": "The same software, installed in your data center or your private cloud, on Enterprise. Updates ship as images you apply on your schedule."
+      },
+      "cards": {
+        "0": {
+          "title": "Encryption",
+          "body": "Encrypted in transit (TLS) between your agents and Cloudflare, and between Cloudflare and our servers; inside the server, services talk over a private network. Credentials and OAuth grants are encrypted with AES-256-GCM, one data key per gateway, wrapped by a master key kept outside the database and its backups."
+        },
+        "1": {
+          "title": "Credentials in a vault",
+          "body": "Pasted once, decrypted only for the call that needs them, then discarded. No screen or API ever returns a value; rotating replaces it, there is no read."
+        },
+        "2": {
+          "title": "Logs without content",
+          "body": "The call log keeps the tool, the person, the agent, the status and the latency, for as long as your plan says. Arguments and results are not stored unless argument logging is on, and then only after a secret redactor ran."
+        },
+        "3": {
+          "title": "Isolation",
+          "body": "Each company is a separate tenant and each gateway has its own data key: a credential serves only the gateway it was added to."
+        }
+      }
+    },
+    "network": {
+      "label": "Network",
+      "outbound": {
+        "title": "Guarded outbound calls",
+        "body": "Upstream servers are https only. Every connection goes through a guard that refuses private and internal address ranges and checks each redirect again, so a gateway cannot be turned against our network or yours."
+      },
+      "private": {
+        "title": "Private networks, outbound only",
+        "body": "Exorails Connect opens an outbound tunnel from a machine you run; nothing listens on your side. Only the routes you declare are reachable, and database TLS stays end-to-end: the agent relays encrypted bytes and never sees a credential."
+      },
+      "cases": {
+        "0": {
+          "title": "Someone leaves",
+          "body": "Remove them from the company. Their URLs and OAuth sign-ins stop the same minute, and the accounts they connected for themselves are forgotten."
+        },
+        "1": {
+          "title": "A credential leaks upstream",
+          "body": "Rotate it in the vault. Every tool using it follows. Nobody has to reconfigure an agent."
+        },
+        "2": {
+          "title": "A URL leaks",
+          "body": "Rotate it: the old token stops at once. Set an expiry and the allowed IP addresses so the next one is worth less."
+        }
+      },
+      "browser": {
+        "title": "Isolated browser sandboxes",
+        "body": "Each active browser runs in a hardened, non-root, read-only container with all outbound web traffic routed through an anti-SSRF egress proxy and optional domain allowlist or blacklist. Live viewing uses a separate origin and single-use five-minute tokens, pauses MCP agents while you are in control, and hibernates sessions encrypted with AES-256-GCM under a per-profile key — wiped immediately on reset or member removal."
+      }
+    },
+    "identity": {
+      "label": "Identity",
+      "cards": {
+        "0": {
+          "title": "Single sign-on",
+          "body": "On Team and Enterprise, owners can require members to sign in with Google (optionally from one Workspace domain), Microsoft or GitHub (optionally from one organization). Passwords, when used, are hashed with Argon2id."
+        },
+        "1": {
+          "title": "Roles",
+          "body": "Owner, admin, member. Members use the gateways shared with them; admins configure gateways, tools and access; only owners touch billing and deletion."
+        },
+        "2": {
+          "title": "Access review",
+          "body": "One list of every URL held in the company, with its holder, its gateway and its last use. Revoke from the list."
+        },
+        "3": {
+          "title": "One URL per person",
+          "body": "A URL or an OAuth sign-in is scoped to one person and one gateway. Rotating it does not affect anyone else."
+        }
+      }
+    },
+    "compliance": {
+      "label": "Compliance",
+      "items": {
+        "0": {
+          "title": "GDPR",
+          "body": "A data processing agreement on every plan, part of the Terms; sub-processors listed in the docs and announced to owners 30 days ahead. Exorails acts as processor; your company stays controller."
+        },
+        "1": {
+          "title": "AI providers",
+          "body": "Exorails runs no model and sends nothing to one. Your agents’ providers receive the tool results you ask for, under your own agreements with them."
+        },
+        "2": {
+          "title": "Certifications",
+          "body": "SOC 2 is on the roadmap. Until then, the self-hosted edition runs on a provider of your choice."
+        },
+        "3": {
+          "title": "Responsible disclosure",
+          "body": "Report through the contact page or to security@exorails.net. We acknowledge within two business days and publish fixes in the changelog."
+        }
+      }
+    },
+    "cta": {
+      "title": "Your keys, your <w>rules</w>.",
+      "start": "Start free",
+      "pricing": "Self-hosted and Enterprise"
+    }
+  },
+  "clientTabs": {
+    "label": "Choose your MCP client",
+    "terminal": "Terminal"
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contact Exorails: Enterprise and self-hosted MCP gateways",
+      "description": "Talk to us about Enterprise: self-hosted or dedicated MCP gateways, an SLA, custom retention, data residency. We come back to you within two business days."
+    },
+    "title": "Talk to <w>us</w>.",
+    "lead": "Enterprise is a conversation: self-hosted or dedicated gateways, an SLA, custom retention and data residency. Tell us what you run and we come back within two business days.",
+    "preferEmail": "Prefer email?",
+    "securityReports": "Security reports go to",
+    "form": {
+      "received": "Received",
+      "thanksNamed": "Thanks, {name}.",
+      "thanks": "Thanks.",
+      "back": "We come back to {email} within two business days with a proposal and the questions we still have.",
+      "name": "Name",
+      "email": "Work email",
+      "company": "Company",
+      "people": "People who will use it",
+      "sizes": {
+        "under50": "under 50",
+        "50to200": "50 to 200",
+        "200to1000": "200 to 1,000",
+        "1000to5000": "1,000 to 5,000",
+        "over5000": "more than 5,000"
+      },
+      "needs": "What you need",
+      "needOptions": {
+        "selfHosted": "Self-hosted or dedicated gateway",
+        "sla": "SLA and a shared support channel",
+        "residency": "Data residency or custom retention",
+        "agents": "Cloud agents, when they open"
+      },
+      "else": "Anything else",
+      "elsePlaceholder": "Which tools, which agents, how many people.",
+      "sending": "Sending…",
+      "send": "Send",
+      "answer": "We answer within two business days."
+    },
+    "eyebrow": "Enterprise"
+  },
+  "statusPage": {
+    "meta": {
+      "title": "Status of the Exorails MCP gateway, API and console",
+      "description": "Current status of the Exorails gateway, API, console and billing, component by component, with the recent incidents and their updates."
+    },
+    "eyebrow": "Status",
+    "normal": "All systems normal.",
+    "degraded": "Degraded performance.",
+    "unavailable": "Status unavailable.",
+    "components": {
+      "gateway": "Gateway",
+      "api": "API",
+      "dashboard": "Dashboard",
+      "billing": "Billing"
+    },
+    "affected": "affected",
+    "operational": "operational",
+    "incidents": "Incidents",
+    "none": "No incidents recorded."
+  },
+  "changelogPage": {
+    "meta": {
+      "title": "Changelog: what changed in the Exorails MCP gateway",
+      "description": "The Exorails changelog, newest first: releases, fixes and security notes for the MCP gateway, the vault, the connectors and the console."
+    },
+    "eyebrow": "Changelog",
+    "title": "What changed.",
+    "lede": "Releases, fixes and security notes, newest first.",
+    "empty": "The first entries appear with the public launch."
+  },
+  "notFound": {
+    "meta": {
+      "title": "Page not found",
+      "description": "Nothing lives at this address. Go back to the Exorails home page, read the docs or open the console."
+    },
+    "tag": "Error 404",
+    "title": "This page left the <w>rail</w>.",
+    "lead": "Nothing lives at this address: the page may have moved, or the link may be mistyped.",
+    "home": "Back to the home page",
+    "docs": "Read the docs",
+    "console": "Open the console",
+    "backToConsole": "Back to the console",
+    "site": "Exorails website"
+  },
+  "auth": {
+    "social": {
+      "or": "or",
+      "continue": "Continue with {provider}"
+    },
+    "login": {
+      "eyebrow": "Log in",
+      "magicEyebrow": "Magic link",
+      "checkInbox": "Check your inbox.",
+      "linkSentBefore": "If",
+      "linkSentAfter": "has an account, a sign-in link is on its way. It expires in 15 minutes.",
+      "differentEmail": "Use a different email",
+      "email": "Email",
+      "password": "Password",
+      "forgot": "Forgot it?",
+      "passwordPlaceholder": "Your password",
+      "validEmail": "Enter a valid email address.",
+      "enterPassword": "Enter your password.",
+      "sendLink": "Send me a link",
+      "logIn": "Log in",
+      "usePassword": "Use a password instead",
+      "emailLink": "Email me a link instead",
+      "noAccount": "No account yet?",
+      "createOne": "Create one"
+    },
+    "register": {
+      "eyebrow": "Create account",
+      "enterName": "Enter your name.",
+      "validEmail": "Enter a valid email address.",
+      "passwordLength": "Use 8 characters or more.",
+      "yourName": "Your name",
+      "company": "Company (optional)",
+      "password": "Password",
+      "passwordPlaceholder": "8 characters or more",
+      "create": "Create the account",
+      "terms": "By continuing you agree to the <terms>Terms</terms> and the <privacy>Privacy policy</privacy>.",
+      "haveAccount": "Already have an account?",
+      "logIn": "Log in",
+      "email": "Email",
+      "namePlaceholder": "Jamie Rivera",
+      "companyPlaceholder": "Acme (optional)",
+      "emailPlaceholder": "jamie@acme.com"
+    },
+    "token": {
+      "incomplete": "This link is incomplete.",
+      "back": "Back to log in"
+    },
+    "reset": {
+      "newPassword": "New password",
+      "password": "Password",
+      "passwordPlaceholder": "8 characters or more",
+      "saveLogin": "Save and log in",
+      "resetEyebrow": "Password reset",
+      "checkInbox": "Check your inbox.",
+      "resetSent": "If {email} has an account, a reset link is on its way. It expires in 15 minutes.",
+      "resetTitle": "Reset password",
+      "email": "Email",
+      "emailMeLink": "Email me a link",
+      "back": "Back to log in"
+    },
+    "totp": {
+      "eyebrow": "Two-factor authentication",
+      "code": "Authenticator code",
+      "hint": "Six digits from your authenticator app.",
+      "continue": "Continue"
+    },
+    "pages": {
+      "login": {
+        "meta": "Log in",
+        "title": "Welcome back.",
+        "body": "Log in to manage your gateways, or to get your own URL for the ones shared with you."
+      },
+      "totp": {
+        "meta": "Two-factor authentication",
+        "title": "One more step.",
+        "body": "This account uses two-factor authentication. Enter the code from your authenticator app."
+      },
+      "register": {
+        "meta": "Create your account",
+        "title": "Create your first gateway.",
+        "body": "One account, then one gateway: add its tools and paste its URL into your agent. No card needed."
+      },
+      "reset": {
+        "meta": "Reset your password",
+        "title": "New password.",
+        "body": "We email you a link. It expires in 15 minutes and signs you in once the password is set."
+      },
+      "verify": {
+        "title": "Almost there.",
+        "body": "Confirming your email address.",
+        "eyebrow": "Email confirmation",
+        "working": "Confirming…",
+        "failed": "This confirmation link did not work."
+      },
+      "magic": {
+        "title": "Welcome back.",
+        "body": "Signing you in from the link.",
+        "eyebrow": "Magic link",
+        "working": "Signing you in…",
+        "failed": "This link did not work."
+      },
+      "invite": {
+        "title": "Join the team.",
+        "body": "Accepting the invitation gives you access to the gateways your company shares with you.",
+        "eyebrow": "Invitation",
+        "working": "Joining…",
+        "failed": "This invitation did not work."
+      }
+    },
+    "consent": {
+      "meta": "Authorize an agent",
+      "title": "An agent asks for access.",
+      "body": "Approving gives this client its own access to one gateway: it sees the tools, never the keys. Revoke it any time from the access review or by rotating.",
+      "eyebrow": "Authorization",
+      "cannot": "This request cannot be completed.",
+      "unknown": "The client is unknown or the link is incomplete. Start again from the agent.",
+      "let": "Let <client>{name}</client> use a gateway?",
+      "explain": "The client will get an access token for the gateway you choose and will be redirected to <h>{host}</h>. It never sees your secrets.",
+      "callback": "its callback",
+      "none": "No gateway named <s>{slug}</s> in your companies. Create it in the console first, then retry from the agent.",
+      "assistant": "Gateway",
+      "authorize": "Authorize",
+      "deny": "Deny",
+      "footer": "client {kind} · token valid 24 h, refreshed automatically",
+      "cimd": "verified by its metadata document",
+      "dcr": "registered dynamically"
+    },
+    "layout": {
+      "terms": "Terms",
+      "privacy": "Privacy",
+      "security": "Security",
+      "signIn": "Sign in"
+    }
+  },
+  "sidebar": {
+    "company": "Company",
+    "gateways": "Gateways",
+    "newGateway": "+ New gateway",
+    "agents": "Agents",
+    "members": "Members",
+    "activity": "Activity",
+    "network": "Private network",
+    "billing": "Billing",
+    "settings": "Settings",
+    "staff": "Staff",
+    "logout": "Log out",
+    "usageLabel": "calls this month",
+    "usageOf": "{n} of {max}",
+    "roles": {
+      "owner": "Owner",
+      "admin": "Admin",
+      "member": "Member"
+    },
+    "menu": "Menu",
+    "closeMenu": "Close",
+    "approvals": "Approvals"
+  },
+  "gateways": {
+    "title": "Gateways",
+    "count": "{count, plural, one {# gateway} other {# gateways}}",
+    "of": "of {max}",
+    "new": "New gateway",
+    "strip": {
+      "title": "Last {n} days",
+      "all": "All gateways",
+      "calls": "calls",
+      "errors": "errors",
+      "active": "{n, plural, one {active gateway} other {active gateways}}"
+    },
+    "firstTitle": "Create your first gateway.",
+    "firstBody": "One gateway per project or team. It holds the tools and their secrets, and gets one URL that you paste into Claude Code, Codex, Cursor or any MCP client.",
+    "noneShared": "No gateway shared with you yet.",
+    "noneSharedBody": "An owner or an admin of your company adds you to a gateway’s access list; it then shows up here with your own URL.",
+    "newForm": {
+      "nameRequired": "Give the gateway a name.",
+      "created": "Gateway created. Add its tools.",
+      "eyebrow": "New gateway",
+      "name": "Name",
+      "namePlaceholder": "Acme API",
+      "identifier": "Identifier",
+      "identifierHint": "How you name it in the console and the API. The address agents use is separate and opaque: it is shown once the gateway exists.",
+      "creating": "Creating…",
+      "create": "Create gateway",
+      "cancel": "Cancel",
+      "next": "What goes in",
+      "nextBody": "Tools, their secrets, skills and the call log all belong to this gateway. Next step: pick tools from the catalogue or add your own server."
+    },
+    "cards": {
+      "people": "{n, plural, one {# person} other {# people}}",
+      "wholeCompany": "whole company",
+      "noUrl": "not shared with you",
+      "paused": "Paused",
+      "live": "Live",
+      "tools": "{n, plural, one {# tool} other {# tools}}",
+      "nothing": "No tool yet",
+      "credentials": "{n, plural, one {# credential} other {# credentials}}",
+      "calls": "calls, 30 d",
+      "lastCall": "Last call",
+      "copyUrl": "Copy the URL of {name}"
+    }
+  },
+  "envHeader": {
+    "gateways": "Gateways",
+    "peopleWhole": "{n, plural, one {<b>{n, number}</b> person, the whole company} other {<b>{n, number}</b> people, the whole company}}",
+    "people": "{n, plural, one {<b>{n, number}</b> person, admins included} other {<b>{n, number}</b> people, admins included}}",
+    "calls": "calls in 30 days",
+    "paused": "This gateway is paused ({reason}). Its URL answers 403 until it resumes.",
+    "suspended": "suspended",
+    "live": "Live",
+    "pausedChip": "Paused",
+    "tabsLabel": "Gateway sections",
+    "expires": "{n, plural, =0 {Your URL expires today} one {Your URL expires tomorrow} other {Your URL expires in # days}}: <link>open Connect</link> to change its lifetime, or rotate it now for a fresh one.",
+    "tabs": {
+      "overview": "Overview",
+      "tools": "Tools",
+      "credentials": "Credentials",
+      "connect": "Connect",
+      "access": "Access",
+      "activity": "Activity",
+      "browser": "Browser",
+      "skills": "Skills",
+      "network": "Private network"
+    }
+  },
+  "common": {
+    "copy": "Copy",
+    "copied": "Copied",
+    "status": {
+      "ok": "ok",
+      "needsAuth": "needs authorization",
+      "unreachable": "unreachable",
+      "unknown": "not probed"
+    },
+    "secret": "Hidden value",
+    "scenes": {
+      "hero": "Three agents send calls along a rail into the Exorails vault; the vault adds the key and the call goes on to a database, a SaaS and a server; results come back.",
+      "vault": "A call enters the vault without a key and leaves with one. The dial turns; the key never comes out.",
+      "gateway": "One agent, one rail, and five tools at the end of it: calls go to each tool in turn.",
+      "cloud": "A server works under a night sky: its lights blink, lines scroll on its screen, and calls leave along the rail."
+    }
+  },
+  "gatewayOverview": {
+    "notListed": "You are not on this gateway’s access list, so it has no URL for you. Ask an admin to add you.",
+    "connect": "Connect an agent",
+    "openConnect": "Open Connect",
+    "clients": "Claude Code · Codex · Cursor · VS Code",
+    "tools": "Tools in this gateway",
+    "manage": "Manage",
+    "see": "See all",
+    "tool": "Tool",
+    "key": "Key in vault",
+    "status": "Status",
+    "builtIn": "Runs on Exorails",
+    "mcpServer": "MCP server",
+    "ownAccount": "Each person’s own account",
+    "oauth": "OAuth sign-in",
+    "noKey": "No key",
+    "noTools": "No tools yet. Nothing shows up in the agent until you add one.",
+    "addTools": "Add tools",
+    "recent": "Recent calls",
+    "all": "All calls",
+    "noCalls": "No calls yet. Paste the URL into an agent and call a tool.",
+    "settings": "Settings",
+    "name": "Name",
+    "renamed": "Renamed",
+    "saving": "Saving…",
+    "rename": "Rename",
+    "moreSettings": "Tool prefixes, timeouts, the access policy, key expiry and allowed IPs are in <link>Connect</link>.",
+    "deleteHelp": "Deleting a gateway stops its URLs at once and wipes its secrets from the vault.",
+    "writeOnly": "Keys are write-only: no screen and no API ever returns one.",
+    "deleted": "Gateway deleted",
+    "confirmDelete": "Confirm delete",
+    "delete": "Delete gateway"
+  },
+  "access": {
+    "help": "Who may use this gateway. Everyone listed gets their own URL or signs in with OAuth, and calls its tools as themselves; owners and admins always may.",
+    "shareTitle": "Share this gateway",
+    "title": "People",
+    "openedAll": "Everyone in the company can use this gateway.",
+    "openedListed": "Only the people listed can use this gateway.",
+    "validEmail": "Enter a valid email address.",
+    "added": "Added. They see the gateway in their console, with their own URL.",
+    "invited": "Not in the company yet: an invitation to join is on its way. Share the gateway with them once they have joined.",
+    "share": "Share",
+    "placeholder": "colleague@acme.dev",
+    "emailLabel": "Email address",
+    "everyone": "Everyone in the company can use this gateway",
+    "closeNote": "People who are no longer on the list lose access at once, URLs and OAuth sign-ins included.",
+    "personalNote": "Tools set to each person’s own account (mail, calendars, personal files) use the account of whoever calls: each person connects theirs from the Connect tab.",
+    "person": "Person",
+    "role": "Role",
+    "roles": {
+      "owner": "Owner",
+      "admin": "Admin",
+      "member": "Member"
+    },
+    "since": "Added",
+    "you": "you",
+    "removed": "{name} removed from {gateway}",
+    "remove": "Remove",
+    "nobody": "Nobody listed yet. Share the gateway with someone, or open it to the whole company."
+  },
+  "connectPanel": {
+    "help": "Paste this URL into Claude Code, Codex, Cursor or any MCP client. Every tool of the gateway shows up in the agent, and its credentials stay in the vault. Each person gets their own token for this URL.",
+    "notListed": "You are not on this gateway’s access list, so it has no URL for you. Ask an admin to add you.",
+    "connectedToast": "Connected to {name}.",
+    "gateway": "Gateway settings",
+    "saved": "Saved",
+    "prefix": "Tool name prefix",
+    "prefixHint": "auto = prefix only with several servers",
+    "prefixAuto": "Auto",
+    "prefixAlways": "Always (server__tool)",
+    "prefixNever": "Never",
+    "timeout": "Call timeout (ms)",
+    "logArguments": "Log call arguments (redacted)",
+    "access": "Access",
+    "securing": "Securing the URL",
+    "saving": "Saving…",
+    "save": "Save settings",
+    "accounts": {
+      "title": "Your accounts",
+      "help": "These tools use the account of whoever calls them. Connect yours once: your agents then read your mail, calendar or files, and nobody else’s.",
+      "none": "not connected",
+      "connected": "connected",
+      "expired": "expired",
+      "scopes": "needs new permissions",
+      "missing": "not connected",
+      "reconnect": "Reconnect",
+      "disconnect": "Disconnect",
+      "disconnectConfirm": "Disconnect {account} from {gateway}? Your agents stop reading it through this gateway.",
+      "disconnected": "{account} disconnected",
+      "addAnother": "Add another account",
+      "connect": "Connect"
+    },
+    "dlp": {
+      "eyebrow": "Output DLP (redaction)",
+      "help": "Scan MCP tool responses before they reach the model to redact or block secrets, payment cards, IBANs, emails, or custom regexes.",
+      "enable": "Enable output DLP scanning on this gateway",
+      "mode": "When sensitive data matches",
+      "modeRedact": "Redact matches in-place",
+      "modeBlock": "Block the entire tool response",
+      "secrets": "Secrets, API keys, JWTs & private keys",
+      "creditCards": "Credit cards (Luhn verified)",
+      "ibans": "Bank IBANs (ISO 7064 Mod-97 verified)",
+      "emails": "Email addresses",
+      "custom": "Custom regex patterns (one RE2 pattern per line)",
+      "customHint": "Up to 20 linear-time RE2 patterns (256 chars max each)."
+    }
+  },
+  "envUrl": {
+    "title": "Gateway URL",
+    "copyFailed": "Copy failed — select the text and copy it by hand.",
+    "urlCopied": "URL copied",
+    "fullOnce": "The full URL is shown only at creation or rotation. Rotate to get a new one.",
+    "tokenOnce": "The token is shown only at creation or rotation. Rotate to get a new one.",
+    "tokenCopied": "Token copied",
+    "rotateConfirm": "Rotate the URL? The old one stops working immediately, on every laptop and agent that holds it.",
+    "tokenRotated": "Token rotated. The old token stopped working.",
+    "urlRotated": "URL rotated. The old URL stopped working.",
+    "hashed": "The token is stored hashed: the full URL is shown once, at creation or rotation. Rotate to get a fresh one.",
+    "headerNote": "The token goes in the Authorization header, never in the URL.",
+    "shownOnce": "It is shown once, at creation or rotation.",
+    "oauthNote": "OAuth sign-in: agents connect to this URL and sign in with their Exorails account. There is no token to copy.",
+    "copy": "Copy",
+    "copyToken": "Copy token",
+    "rotating": "Rotating…",
+    "rotate": "Rotate"
+  },
+  "connectAgent": {
+    "title": "Connect an agent",
+    "modesLabel": "How the agent presents the token",
+    "clientsLabel": "Client",
+    "modes": {
+      "oauth": {
+        "label": "Sign in",
+        "blurb": "No token at all: the client opens the browser and you sign in with your Exorails account (2FA or SSO). Access tokens last 24 hours and renew automatically for 90 days; revoke a client any time from the keys list."
+      },
+      "header": {
+        "label": "Header",
+        "blurb": "The token travels in the Authorization header. Nothing secret in the URL, so the URL can be logged or shared safely."
+      },
+      "url": {
+        "label": "URL",
+        "blurb": "The token is part of the URL. Quickest to paste, and the weakest: a URL ends up in shell history, proxy logs, screenshots and bug reports, and whoever reads it holds every tool of this gateway."
+      }
+    },
+    "urlIsPassword": "This URL is a password.",
+    "switchBack": "Switch this gateway back to Header or Sign in from <link>Settings</link> when you no longer need it.",
+    "copyToken": "Copy the token",
+    "copyUrl": "Copy the URL",
+    "copySnippet": "Copy the snippet",
+    "tokenOnce": "The token is shown once, at creation or rotation. Rotate the URL for a new one.",
+    "policyOAuth": "The <link>access policy</link> of this gateway requires OAuth sign-in.",
+    "policyHeader": "The <link>access policy</link> of this gateway refuses tokens in the URL.",
+    "note": "Every tool of this gateway shows up in the agent. Rotating the URL gives it a new token; the old one stops working immediately."
+  },
+  "authPolicy": {
+    "label": "Access policy",
+    "hints": {
+      "oauth": "OAuth sign-in only: every client signs in with an Exorails account. No token exists to leak; access is per person and revocable.",
+      "header": "The token is accepted in the Authorization header, or a client signs in with OAuth. A URL carrying a token is refused, so a leaked URL is worthless.",
+      "url": "Also accepts the token inside the URL. Convenient, and the weakest of the three."
+    },
+    "options": {
+      "oauth": "Sign in only (OAuth)",
+      "header": "Token in a header, or sign in — recommended",
+      "url": "Also allow the token in the URL"
+    },
+    "warnTitle": "A URL that carries a token is a password in plain sight.",
+    "warnBody": "It ends up in shell history, proxy logs, screenshots and bug reports, and whoever reads it holds every tool of this gateway, with no sign-in and no trace of who they are. Turn it on only for a client that cannot send a header, and turn it back off afterwards.",
+    "leaving": "URLs carrying a token stop working the moment you save, on every laptop and agent that holds one. Reconnect them from the Connect an agent block."
+  },
+  "keyExpiry": {
+    "label": "URL lifetime",
+    "hint": "Applies to every member’s URL of this gateway, counted from its creation. When a URL expires, opening the gateway issues a fresh one automatically; paste it into the agent. Holders get an email 14 and 3 days before.",
+    "days": "{n} days",
+    "year": "1 year",
+    "neverOption": "Never",
+    "expires": "Your current URL expires on {date}",
+    "today": " (today).",
+    "inDays": " (in {days, plural, one {# day} other {# days}}).",
+    "never": "Your current URL never expires."
+  },
+  "allowedIps": {
+    "label": "Allowed addresses",
+    "hint": "One IP or CIDR per line, IPv4 or IPv6, up to 50. Applies to agent calls through the gateway URL, whatever the token or OAuth session; your office egress or VPN address is the typical entry.",
+    "empty": "Empty: any address may use the URL.",
+    "bad": "{n, plural, one {# line} other {# lines}} not understood: {lines}",
+    "ranges": "{n, plural, one {# range} other {# ranges}} · any other address is refused (403)."
+  },
+  "tools": {
+    "closeCatalogue": "Close catalogue",
+    "title": "Tools",
+    "pickOne": "Pick one from the catalogue",
+    "notes": {
+      "probe": "A server joins only once it has answered our probe.",
+      "vault": "Credentials go into this gateway’s vault and are used at call time.",
+      "readOnly": "Database connectors are read-only by default."
+    },
+    "results": "{n, plural, one {# result} other {# results}}",
+    "firstSource": "Add the first tool",
+    "catalogue": "Catalogue",
+    "searching": "searching…",
+    "filterAll": "All",
+    "filterInternal": "Your internal systems",
+    "searchPlaceholder": "Search {curated} curated + {community} registry servers",
+    "searchSimple": "Search the catalogue",
+    "verified": "verified",
+    "customTitle": "Custom MCP server",
+    "customBody": "Any internal system with an API, wrapped by your developers.",
+    "yourServer": "Your server",
+    "noMatch": "Nothing in the catalogue matches. Add it as a custom server.",
+    "pageOf": "{from}–{to} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "runs": "Runs on Exorails",
+    "runsTitle": "Exorails runs this connector for you; nothing to install or host.",
+    "mcpServer": "MCP server",
+    "readOnly": "Read-only",
+    "tokenOrApp": "Token or your OAuth app",
+    "apiKey": "API key",
+    "keyIn": "Key in {header}",
+    "aHeader": "a header",
+    "noAuth": "No auth",
+    "probe": {
+      "answers": "answers · {n, plural, one {# tool} other {# tools}}",
+      "credentialAtCall": " · credential at call time",
+      "needsCredential": "answers · needs a credential",
+      "noAnswer": "did not answer at last check",
+      "notChecked": "not checked yet"
+    },
+    "connectedToast": "Connected to {name}. The grant is in this gateway’s vault.",
+    "addedVerified": "{name} added and verified: {n} tools.",
+    "runsForYou": " Exorails runs it for you.",
+    "keyInSecrets": " The key is in this gateway’s credentials.",
+    "probeOk": "{name}: {n} tools",
+    "renamed": "Renamed to {name}. Agents see the new name on their next tools/list.",
+    "removeConfirm": "Remove {name} from this gateway, for everyone?",
+    "removed": "Removed. A secret it used stays until you delete it.",
+    "sshDestination": {
+      "label": "Destination",
+      "manual": "Enter a host",
+      "private": "Choose from private network",
+      "search": "Search destinations",
+      "host": "Private host",
+      "empty": "No destination is declared on these machines yet: pick “Another address” above, or declare destinations in the private network.",
+      "manage": "Manage private network",
+      "hint": "Choose a machine and the address it reaches. SSH may use a port other than 22.",
+      "choose": "Choose a destination…",
+      "online": "Online",
+      "offline": "Offline",
+      "onlineHint": "Connected through {name}. The selected route supplies the host and port.",
+      "offlineHint": "{name} is offline. The connection can be saved and verified on first use after the machine reconnects.",
+      "noResults": "No destinations match your search.",
+      "self": "{name} itself",
+      "other": "Another address on {name}…",
+      "otherHint": "{name} connects to this address; the route is added to the gateway with the tool.",
+      "address": "Address on {name}'s network",
+      "addressHint": "Host and port as {name} sees them, e.g. 192.168.1.20:22 (port 22 when left out).",
+      "addressInvalid": "Enter an address such as 192.168.1.20:22, db.lan or [fd00::5]:22.",
+      "noMachine": "No machine is connected to this gateway's private network yet."
+    },
+    "reach": {
+      "private": "Is {target} on a private network, with no public address? Enrol a machine that can see it in the <link>Private network</link> tab, and it will show up here.",
+      "label": "Reach it from",
+      "gateway": "The gateway",
+      "onceOnline": "Once {name} is back online, the gateway",
+      "hintMachine": "{who} opens the connection from {name}, through the tunnel. The address below is resolved on that machine’s network, and TLS stays end to end.",
+      "hintPublic": "The public internet: the address must answer from the gateway’s egress address. Pick a machine to reach a private one instead.",
+      "publicInternet": "Public internet",
+      "offline": " · offline",
+      "addressOn": "Address on {name}",
+      "hintRoutes": "An address already declared on this machine, or another one — it is added as a route.",
+      "hintHostPort": "Host and port as seen from that machine, like 10.0.1.12:5432. It becomes a route you can manage later.",
+      "another": "Another address…"
+    },
+    "documentation": "Documentation",
+    "website": "Website",
+    "customTool": "Custom tool",
+    "customToolBody": "Any remote MCP server over Streamable HTTP or SSE.",
+    "name": "Name",
+    "nameHintCustom": "Short name your agent sees: refer to it in prompts, and tools are prefixed with it when the gateway has several servers.",
+    "nameHint": "Short name your agent sees (default {def}). Change it to refer to this server in prompts, like billing-db; tools are prefixed with it when the gateway has several servers.",
+    "catalogueId": "the catalogue id",
+    "runsBody": "Exorails runs {name} for you: no server to install or host. Paste your credential below; the gateway connects at call time and the agent never sees it.",
+    "firewall": "If your {name} sits behind a firewall, allow Exorails at <ip>{ips}</ip>.",
+    "selfHosted": "Exorails does not run this server. Point the entry at the https address of the {name} MCP server you host (its own configuration, such as a database connection string, stays on that server). Add a key below only if your server asks for one.",
+    "serverUrl": "Server URL",
+    "thisServer": "this server",
+    "transport": "Transport",
+    "authentication": "Authentication",
+    "authNone": "None",
+    "authBearer": "Bearer token",
+    "authHeader": "Custom header",
+    "optional": " (optional)",
+    "vaultNote": "Every value here is stored encrypted in this gateway’s vault. The agent never sees any of them.",
+    "secretOptionalHint": "Leave empty for a public API. Stored encrypted otherwise; the agent never sees it.",
+    "secretHint": "Stored encrypted in this gateway’s vault. The agent never sees it.",
+    "connecting": "Connecting…",
+    "connectVerify": "Connect and verify",
+    "cancel": "Cancel",
+    "authorization": "Authorization",
+    "oauthBody": "{name} uses OAuth. You authorize once; the gateway keeps the grant in its vault and refreshes it. The agent never sees it.",
+    "authorizeWith": "Authorize with {name}",
+    "needsTokenBefore": "{name} does not register OAuth clients automatically. Paste a personal token or API key from your {name} account",
+    "orUse": ", or ",
+    "useOwnApp": "use your own OAuth app",
+    "yourApp": "Your OAuth app",
+    "clientId": "Client id",
+    "clientSecret": "Client secret",
+    "clientSecretHint": "Stored encrypted in this gateway’s vault.",
+    "useToken": "Use a token instead",
+    "secretOptionalTitle": "Secret, optional",
+    "headerAndKey": "Header and key",
+    "apiKeyTitle": "API key",
+    "headerName": "Header name",
+    "secretName": "Secret name",
+    "value": "Value",
+    "valueHint": "Stored in this gateway’s credentials. Sent as {how}. Never shown again.",
+    "theHeader": "the header",
+    "tokenValue": "Token value",
+    "probing": "Probing…",
+    "addVerify": "Add and verify",
+    "table": {
+      "name": "Name",
+      "auth": "Auth",
+      "status": "Status",
+      "save": "Save",
+      "custom": "Custom",
+      "toolsCount": "{n, plural, one {# tool} other {# tools}}",
+      "via": "via {machine} → {route}",
+      "connector": "connector",
+      "none": "none",
+      "probingTitle": "Connecting to the server and listing its tools",
+      "probingShort": "probing…",
+      "connect": "Connect",
+      "rename": "Rename",
+      "probe": "Probe",
+      "remove": "Remove",
+      "label": "Name shown",
+      "approvals": "Approvals"
+    },
+    "empty": "No tool yet. Open the catalogue to add the first one.",
+    "oauthConnectorBody": "Exorails reads {name} through the account you authorize. Nothing to install, nothing to paste: the grant stays in this gateway’s vault and the gateway refreshes it. The agent never sees it.",
+    "notEnabledBody": "{name} is not enabled on this Exorails yet. Ask us to enable it",
+    "notEnabled": "Not enabled yet",
+    "options": "Options",
+    "urlOAuthHint": "{name} authorizes with an OAuth app of your own: paste the server URL, then",
+    "accounts": {
+      "label": "Accounts",
+      "shared": "Shared account",
+      "personal": "Per person",
+      "switchPersonal": "Each person will connect their own {name} account, and the shared authorization stops being used. Continue?",
+      "switchShared": "Everyone will use one {name} account that an admin authorizes, and every personal connection is removed. Continue?",
+      "people": "{n, plural, =0 {no account connected} one {# account connected} other {# accounts connected}}",
+      "connectMine": "Connect my account",
+      "mine": "Your account: {account}",
+      "addedPersonal": "{name} added. Each person connects their own account from the gateway’s Connect tab.",
+      "switched": "{name}: {mode}."
+    },
+    "oauthPersonalBody": "{name} is used with each person’s own account: everyone connects theirs from the gateway’s Connect tab, and a call only reads the account of the person who made it. Nothing to install, nothing to paste; each authorization stays in this gateway’s vault. You can choose one shared account instead in the table.",
+    "oauthPersonalNext": "Once {name} is added, each person connects their own account from the Connect tab, you included.",
+    "addName": "Add {name}",
+    "addAnother": "Added · add another",
+    "anotherOne": "{name} is already in this gateway: this one will be another tool, with its own account or credential. Its name tells the two apart for your agents.",
+    "addTool": "Add a tool",
+    "disconnect": "Disconnect",
+    "disconnectNamed": "Disconnect {account}",
+    "disconnectConfirm": "Disconnect {account} from {gateway}? Its authorization is deleted from this gateway’s vault; the tool stays and waits for another account.",
+    "disconnected": "{account} disconnected",
+    "approvalsSaved": "Approval policy updated.",
+    "approvalAllBadge": "Approval: all",
+    "approvalCountBadge": "Approval: {n}",
+    "approvalEditorTitle": "Human approval rules for {name}",
+    "approvalTimeout": "Wait timeout",
+    "approvalEditorHelp": "Selected tools pause on every call until an organization admin approves or denies execution in Approvals (or via Slack/Discord webhook alert).",
+    "approvalEveryTool": "Require approval for every tool on this server (*)"
+  },
+  "credentials": {
+    "intro": "Encrypted at rest, added to the upstream request at call time, never shown again. OAuth grants live here too. To renew one, create it at the provider and paste it here with Replace; nothing to reconfigure.",
+    "introLead": "Credentials belong to this gateway only.",
+    "title": "Credentials",
+    "add": "Add credential",
+    "both": "Both a name and a value are needed.",
+    "stored": "Stored. The value is not shown again.",
+    "name": "Name",
+    "value": "Value",
+    "valueHint": "Stored encrypted and never shown again. Multi-line values — a private key, a PEM, a service-account JSON — paste as they are.",
+    "valuePlaceholder": "Pasted once, stored encrypted",
+    "storing": "Storing…",
+    "addShort": "Add",
+    "cancel": "Cancel",
+    "credential": "Credential",
+    "created": "Created",
+    "lastUsed": "Last used",
+    "usedBy": "Used by",
+    "unused": "no tool yet",
+    "newValue": "Paste the new value",
+    "replaced": "Value replaced. Every tool using this secret picks it up on its next call.",
+    "saving": "Saving…",
+    "save": "Save",
+    "replaceTitle": "Paste a new value: create it at the provider, then replace it here. Every tool using this secret picks it up on its next call.",
+    "replace": "Replace",
+    "deleted": "Secret deleted",
+    "delete": "Delete",
+    "empty": "No credentials yet. Tools that need one add theirs here when you add them.",
+    "atCall": "At call time",
+    "flowAgent": "Agent",
+    "flowVault": "Vault",
+    "flowTool": "Your tool",
+    "flowNote": "The key is added here, and nowhere else."
+  },
+  "calls": {
+    "title": "Calls",
+    "kpiCalls": "calls in the last 24 hours",
+    "kpiErrors": "errors",
+    "kpiP95": "p95 latency",
+    "filter": "Filter by tool",
+    "all": "All tools",
+    "time": "Time",
+    "who": "Who",
+    "sourceOrAction": "Tool",
+    "status": "Status",
+    "latency": "Latency",
+    "ok": "OK",
+    "noArgs": "Arguments of calls are not stored.",
+    "loading": "Loading…",
+    "loadMore": "Load more",
+    "empty": "No calls yet. Every tool call is listed here with the person or agent behind it. Arguments are not stored unless argument logging is on."
+  },
+  "settings": {
+    "eyebrow": "Company and account",
+    "title": "Settings",
+    "linkedToast": "{provider} account linked",
+    "profile": "Profile",
+    "savedEmail": "Saved. Confirm the new email from your inbox.",
+    "saved": "Saved",
+    "name": "Name",
+    "email": "Email",
+    "notConfirmed": "Not confirmed yet.",
+    "save": "Save",
+    "confirmationSent": "Confirmation email sent",
+    "resend": "Resend confirmation",
+    "language": "Language",
+    "languageHint": "The site and the app in this language, on every device you sign in from.",
+    "langBrowser": "Browser language",
+    "languageSaved": "Language saved",
+    "password": "Password",
+    "passwordEmailed": "We emailed you a link to change your password.",
+    "changePassword": "Change password",
+    "passwordHelp": "We email you a link. It expires in 15 minutes.",
+    "signIn": "Sign-in methods",
+    "linked": "linked",
+    "link": "Link",
+    "twoFactor": "Two-factor authentication",
+    "enabled": "Enabled. Your authenticator app is required at sign-in{staff}.",
+    "mandatoryStaff": " (mandatory for staff)",
+    "confirmOff": "Confirm it is you before turning two-factor authentication off.",
+    "disabled": "Two-factor authentication disabled",
+    "turnOff": "Turn off",
+    "scan": "Scan the code with your authenticator app (1Password, Google Authenticator, Authy…), or add the key by hand, then enter the code it shows.",
+    "qrAlt": "QR code for your authenticator app",
+    "secretKey": "Secret key",
+    "copyKey": "Copy key",
+    "openAuth": "Open in authenticator",
+    "on": "Two-factor authentication is on.",
+    "code": "Code",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "enable": "Enable",
+    "enableHelp": "A code from your authenticator app at every sign-in.",
+    "requiredAdmin": " Required to use the admin.",
+    "apiToken": "API token",
+    "apiHelp": "For the Exorails CLI and CI. Manages gateways, tools and secrets; never returns secret values.",
+    "copyNow": "Copy it now. It is not shown again.",
+    "revoked": "Token revoked",
+    "revoke": "Revoke",
+    "tokenName": "Token name",
+    "generateNew": "Generate a new token",
+    "generate": "Generate token",
+    "sessions": "Sessions",
+    "thisDevice": "this device",
+    "unknownBrowser": "unknown browser",
+    "otherSignedOut": "Other sessions signed out",
+    "signOutOthers": "Sign out other sessions",
+    "advertising": "Advertising",
+    "advertisingHelp": "When turned off, your data is no longer sent to ad platforms. Already-captured data is erased.",
+    "advertisingOptedOut": "Opted out",
+    "advertisingOptedIn": "Personalization active",
+    "advertisingToggled": "Saved",
+    "deleteAccount": "Delete account",
+    "deleteConfirm": "Delete everything? Every gateway URL stops working and secrets are wiped from the vault. A company you are the only member of is deleted too, and its subscription canceled.",
+    "deleteGate": "Confirm it is you. Every gateway URL stops working. Secrets are wiped from the vault. A company you are the only member of is deleted with your account, and its subscription canceled at once.",
+    "deleteHelp": "Every gateway URL stops working. Secrets are wiped from the vault. A company you are the only member of is deleted with your account, and its subscription canceled at once.",
+    "memberSince": "Member since {date}",
+    "sudo": {
+      "code": "Authenticator code",
+      "password": "Your password",
+      "confirm": "Confirm"
+    }
+  },
+  "company": {
+    "company": "Company",
+    "saved": "Saved",
+    "name": "Name",
+    "save": "Save",
+    "data": "Data",
+    "region": "Hosting region",
+    "regionHint": "Gateway, vault and logs.",
+    "paris": "Paris, France",
+    "note": "Call arguments and results are not stored unless argument logging is on for a gateway, and then only after a secret redactor ran. Exorails runs no AI model."
+  },
+  "members": {
+    "title": "Members",
+    "count": "{count, plural, one {# member} other {# members}}",
+    "onPlan": " · {n} people on this plan",
+    "everyoneBilled": " · everyone is billed",
+    "full": "This plan covers {n} people and they are all here. Team bills every person and has no ceiling; nothing is lost when you move.",
+    "seePlans": "See plans",
+    "validEmail": "Enter a valid email address.",
+    "inviteSent": "Invite sent",
+    "inviteBy": "Invite by email",
+    "email": "Email",
+    "role": "Role",
+    "member": "Member",
+    "admin": "Admin",
+    "owner": "Owner",
+    "send": "Send invite",
+    "cols": {
+      "member": "Member",
+      "role": "Role",
+      "since": "Since",
+      "gateways": "Gateways"
+    },
+    "you": "you",
+    "roleUpdated": "Role updated",
+    "none": "none",
+    "removeConfirm": "Remove {email}? Their access stops immediately.",
+    "removed": "Member removed. Their access stopped immediately.",
+    "remove": "Remove",
+    "invited": "Invited",
+    "pending": "Pending",
+    "inviteCancelled": "Invite cancelled",
+    "cancel": "Cancel",
+    "accessReview": "Access review",
+    "everyUrl": "Every gateway URL held in the company",
+    "holder": "Holder",
+    "lastUsed": "Last used",
+    "urlRevoked": "URL revoked",
+    "revoke": "Revoke",
+    "noUrls": "No URLs held yet.",
+    "ssoTitle": "Enforced single sign-on",
+    "ssoHelp": "Require members to sign in with a Google Workspace domain, a Microsoft tenant or a GitHub organization. Leave empty to allow any method.",
+    "ssoOn": "Single sign-on enforced",
+    "ssoOff": "Single sign-on not enforced",
+    "provider": "Provider",
+    "notEnforced": "Not enforced",
+    "workspaceDomain": "Workspace domain",
+    "emailDomain": "Email domain",
+    "githubOrg": "GitHub organization",
+    "save": "Save",
+    "gateway": "Gateway",
+    "inviteLinkLabel": "Direct invite link:",
+    "copyLink": "Copy link",
+    "copiedLink": "Copied"
+  },
+  "activity": {
+    "eyebrow": "All gateways",
+    "title": "Activity",
+    "errors": "errors",
+    "callsWeek": "calls in the last {n} days",
+    "gateways": "{n, plural, one {gateway with calls} other {gateways with calls}}",
+    "perDay": "Calls per day",
+    "lastDays": "Last {n} days",
+    "dayCalls": "{day}: {n, plural, one {# call} other {# calls}}",
+    "audit": "Audit log",
+    "today": "Today {time}",
+    "yesterday": "Yesterday",
+    "member": "A member",
+    "system": "System",
+    "empty": "Nothing yet. Every change to a gateway, a tool, a credential or a member lands here with the person who made it.",
+    "aSource": "a tool",
+    "actions": {
+      "envCreate": "Created the gateway {name}",
+      "envUpdate": "Changed a gateway’s settings",
+      "envDelete": "Deleted the gateway {slug}",
+      "envRotate": "Rotated a gateway URL",
+      "envRevoke": "Revoked a gateway URL",
+      "toolAdd": "Added {alias}",
+      "toolRemove": "Removed {alias}",
+      "secretAdd": "Added the credential {name}",
+      "secretRotate": "Rotated the credential {name}",
+      "secretDelete": "Deleted the credential {name}",
+      "teamInvite": "Invited {email} as {role}",
+      "teamJoin": "Joined the company",
+      "teamRemove": "Removed a member",
+      "teamRole": "Changed a role to {role}",
+      "memberAdd": "Shared a gateway with someone",
+      "memberRemove": "Removed someone from a gateway",
+      "orgUpdate": "Changed the company settings",
+      "billingDowngrade": "Plan ended"
+    }
+  },
+  "billing": {
+    "eyebrow": "Current plan",
+    "title": "Billing",
+    "success": "Subscription active. Thanks!",
+    "cancelled": "Checkout cancelled. Nothing changed.",
+    "ownersOnly": "Only owners can change the plan.",
+    "perMonth": "<m>{money}</m> per month",
+    "perYear": "<m>{money}</m> per year",
+    "seatsIncluded": ", {n} seats",
+    "annualContract": "annual contract",
+    "noteFree": "Upgrade any time. Gateways and URLs stay as they are.",
+    "cancels": "Cancels on {date}.",
+    "nextInvoice": "Billed {interval}. Next invoice on {date}.",
+    "yearly": "yearly",
+    "monthly": "monthly",
+    "billedMonthly": "Billed monthly.",
+    "cards": {
+      "unitMonth": "per month",
+      "unitYear": "per month, billed yearly",
+      "throttled": "{calls, number} calls a month, then paused",
+      "gateways": "{n, plural, one {# gateway} other {# gateways}}",
+      "gatewaysUnlimited": "Unlimited gateways",
+      "tools": "{n} tools each",
+      "toolsUnlimited": "unlimited tools",
+      "logDays": "{n}-day call log",
+      "logHours": "{n}-hour call log",
+      "overage": "{calls, number} calls, then {money} per {block, number}",
+      "included": "{calls, number} calls included",
+      "spendCap": "Spend cap",
+      "sharing": "Shared gateways, one URL per person",
+      "sso": "SSO, roles, access review",
+      "extraSeat": "{money} per extra seat",
+      "quote": "Quote",
+      "contract": "annual contract",
+      "selfHosted": "Self-hosted or dedicated",
+      "unlimitedCalls": "Unlimited calls",
+      "sla": "99.9% SLA"
+    },
+    "pastDue": "The last payment failed. Update the payment method in the billing portal to avoid an interruption.",
+    "paused": "Calls are paused: {why}",
+    "allowanceUsed": "the monthly allowance is used up.",
+    "capReached": "the spend cap was reached.",
+    "manage": "Manage subscription",
+    "usage": "Usage",
+    "bars": {
+      "calls": "Calls this month",
+      "gateways": "Gateways",
+      "tools": "Tools, all gateways",
+      "seats": "Seats",
+      "of": "{n} of {max}",
+      "unlimited": "{n}, unlimited",
+      "toolsPer": "{n} ({max} per gateway)"
+    },
+    "blocks": "Overage blocks this month",
+    "projected": "Projected bill this month",
+    "spendCap": "Spend cap",
+    "spendCapHelp": "Set a monthly maximum. Past it the gateway answers 429 instead of billing more, and you get one email. Leave empty for no cap.",
+    "capOwners": "Only owners can change the cap.",
+    "capRemoved": "Spend cap removed",
+    "capSet": "Spend cap set to {money}",
+    "monthlyCap": "Monthly cap, {cur}",
+    "noCap": "no cap",
+    "save": "Save",
+    "plans": "Plans",
+    "currency": "Currency",
+    "toggleMonthly": "Monthly",
+    "toggleYearly": "Yearly, two months free",
+    "talk": "Talk to us",
+    "current": "Current plan",
+    "downgradePortal": "Downgrade in the portal",
+    "opening": "Opening Stripe…",
+    "switchTo": "Switch to {name}",
+    "notEnabled": "Payments are not enabled on this deployment yet.",
+    "pricesNote": "Prices in {cur}, excluding VAT; the same amounts in USD and EUR. Overage is billed per started block, monthly.",
+    "invoices": "Invoices",
+    "noInvoices": "No invoices yet."
+  },
+  "machines": {
+    "title": "Machines",
+    "subtitle": "Exorails Connect · outbound agents",
+    "intro": "A machine runs the Exorails Connect agent inside your network and keeps an outbound tunnel open. Declare the <b>routes</b> it may reach (host and port of a database, a cache, a server); nothing else is reachable. Attach a machine to gateways from each gateway’s Private network tab, and enrol a new machine from there too.",
+    "empty": "No machine yet. Open a gateway, tab Private network, and click “Add a machine”.",
+    "routeAdded": "Route added",
+    "renamed": "Renamed",
+    "save": "Save",
+    "cancel": "Cancel",
+    "pending": "pending",
+    "seen": "seen {ago}",
+    "attachedTo": "Attached to",
+    "notAttached": "Not attached to any gateway yet.",
+    "rename": "Rename",
+    "enabled": "Machine enabled",
+    "disabledToast": "Machine disabled: its tunnel is cut",
+    "enable": "Enable",
+    "disable": "Disable",
+    "hideEvents": "Hide events",
+    "events": "Events",
+    "deleteConfirm": "Delete {name}? Its tunnel is cut and every tool reaching through it stops working.",
+    "deleted": "Machine deleted",
+    "delete": "Delete",
+    "noEvents": "No events yet.",
+    "routes": "Routes",
+    "noRoutes": "No route yet. A route is a host and port this machine may reach for you, e.g. prod-db → 10.0.0.5:5432.",
+    "removeRoute": "Remove route",
+    "removeRouteConfirm": "Remove route {name}? Tools using it stop working.",
+    "routeRemoved": "Route removed",
+    "name": "Name",
+    "host": "Host",
+    "hostHint": "Private IPs and internal names are fine here; loopback is refused.",
+    "port": "Port",
+    "addRoute": "Add route",
+    "stats": {
+      "cpu": "CPU",
+      "ram": "RAM",
+      "disk": "Disk",
+      "cpuSub": "{cores} cores · {load}",
+      "loadOnly": "load {load}",
+      "gb": "GB",
+      "mb": "MB",
+      "waiting": "CPU · RAM · Disk — waiting for agent metrics…"
+    }
+  },
+  "network": {
+    "dot": {
+      "disabled": "disabled",
+      "online": "online",
+      "offline": "offline"
+    },
+    "attached": "Machine attached",
+    "detachConfirm": "Detach {name} from this gateway? Tools reaching through it will stop working.",
+    "detached": "Machine detached",
+    "intro": "Install a small agent on a machine inside your network. It opens an <b>outbound</b> tunnel to Exorails; nothing listens on your side and no port is opened. Tools of this gateway can then reach the <b>routes</b> you declare on that machine (a database, a cache, a server), and only those. Database TLS stays end-to-end: the agent only moves encrypted bytes and never sees a credential. You no longer need to allow-list the gateway’s egress address.",
+    "addMachine": "Add a machine",
+    "linuxOnly": "Linux only for now (macOS next). The machine appears here as soon as it connects.",
+    "tokenOnce": "One-time enrolment token · shown once",
+    "closePanel": "Close",
+    "runThis": "Run this on the machine",
+    "runThisHint": "One command: it installs the agent, enrols the machine and starts its tunnel.",
+    "waiting": "Waiting for the machine. This page updates by itself the moment it connects.",
+    "stalled": "Exorails cannot be reached to check on the machine. Still trying.",
+    "already": "The agent is already on this machine? Run this instead:",
+    "tokenNote": "The token works once, until {time}. The machine joins this gateway by itself.",
+    "expired": "This token expired before a machine used it. Get a new one and run its command.",
+    "newToken": "New token",
+    "joinedTitle": "New machine",
+    "joined": "<b>{name}</b> is connected and attached to this gateway.",
+    "joinedStarting": "<b>{name}</b> is enrolled and attached to this gateway. Its tunnel is not up yet: this page shows it online once it is. If it stays offline, run <code>exorails-connect status</code> on the machine.",
+    "otherJoined": "{name} joined this gateway",
+    "nextRoute": "Next: say what it may reach",
+    "routesTitle": "What it may reach",
+    "whyRoute": "The agent only opens the addresses you declare here. Until you add a route, nothing is reachable through {name}.",
+    "routesReady": "{n, plural, one {This route is} other {These routes are}} reachable from this gateway through {name}. Add another below, or go to <link>Tools</link> and add the tool that uses it.",
+    "addTool": "Add a tool",
+    "done": "Done",
+    "attachedTitle": "Machines attached to this gateway",
+    "attachExisting": "Attach an existing machine…",
+    "attach": "Attach",
+    "empty": "No machine yet. Add one above, or attach one you already enrolled from the Machines page.",
+    "seen": "seen {ago}",
+    "noRoute": "No route declared yet: nothing is reachable through this machine.",
+    "addRoutes": "Add a route",
+    "addRoute": "add a route",
+    "reachable": "reachable from this gateway",
+    "notAllowed": "not allowed for this gateway",
+    "restrict": "restrict routes",
+    "editRoutes": "edit routes",
+    "save": "Save",
+    "cancel": "Cancel",
+    "detach": "Detach"
+  },
+  "skills": {
+    "yours": "Yours",
+    "title": "Skills",
+    "included": "Included",
+    "includedTitle": "Comes with the connector; nothing to attach.",
+    "asAgentSees": "As the agent sees it",
+    "untitled": "Untitled",
+    "procedure": "Procedure: {description} Call this to load the full instructions before starting a matching task, then follow them.",
+    "wentWrong": "Something went wrong.",
+    "couldNotLoad": "Could not load this skill.",
+    "alreadyIn": "{name} is already in this gateway",
+    "planAllows": "The {plan} plan allows {limit} skills per gateway.",
+    "addedToast": "{name} added. Agents see skill__{slug} at their next session.",
+    "createdToast": "Skill added. Agents see it at their next session.",
+    "savedToast": "Saved. Every gateway using this skill sees the new text.",
+    "removeConfirm": "Remove {name} from this gateway?",
+    "removeCustomNote": "If no other gateway uses it, the skill is deleted.",
+    "removedToast": "Skill removed. Agents stop seeing it at their next session.",
+    "guidesOn": "Connector guides are served again.",
+    "guidesOff": "Connector guides are no longer served.",
+    "results": "{n, plural, one {# result} other {# results}}",
+    "addFirst": "Add the first skill",
+    "catalogue": "Catalogue",
+    "installCopied": "Install command copied",
+    "intro": "A skill is a procedure the agent loads when a task matches. Each one here is served through this gateway’s URL as a tool named <code>skill__name</code>: nothing to install, and loading one is free.",
+    "downloadTitle": "A folder for npx skills add, with your own skills included",
+    "download": "Download for local install",
+    "closeCatalogue": "Close catalogue",
+    "addSkill": "Add skill",
+    "searching": "searching…",
+    "fullOn": "{limit} of {limit} on {plan}",
+    "searchPlaceholder": "Search {shown} shown + {community} public skills",
+    "searchSimple": "Search the catalogue",
+    "verified": "verified",
+    "added": "Added",
+    "adding": "Adding…",
+    "writeOwn": "Write your own",
+    "writeOwnBody": "Your conventions, your systems, your rules. Private to your organization.",
+    "noMatch": "Nothing matches. Write it as your own skill.",
+    "pageOf": "{from}–{to} of {total}",
+    "previous": "Previous",
+    "next": "Next",
+    "alreadyHere": "Already in this gateway",
+    "addTo": "Add to gateway",
+    "copyInstall": "Copy local install command",
+    "close": "Close",
+    "planAllowsUpgrade": "The {plan} plan allows {limit} skills per gateway. Remove one, or upgrade.",
+    "whatAgentReads": "What the agent reads when it calls the tool",
+    "loading": "Loading…",
+    "edit": "Edit {name}",
+    "yourOwn": "Your own skill",
+    "name": "Name",
+    "namePlaceholder": "Reconcile invoices",
+    "slug": "Slug",
+    "slugHint": "Becomes the tool name, skill__<slug>. Lowercase, digits and hyphens.",
+    "description": "Description · {n}/{max}",
+    "descriptionHint": "One line the agent reads in every session to decide whether this skill applies. Say when, not how.",
+    "descriptionPlaceholder": "How to reconcile Stripe invoices against the accounting database, and what to check before marking one paid.",
+    "instructions": "Instructions · {kb} KB of {max}",
+    "instructionsHint": "Markdown. What the agent reads after calling the tool: steps, which tools in which order, what to confirm with the user.",
+    "instructionsPlaceholder": "# Reconcile invoices\n\n1. Call stripe__list_invoices for the period…\n2. For each invoice, query prod-db__query…",
+    "saving": "Saving…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "privateNote": "Private to your organization. Any of its gateways can attach it; editing it here changes it everywhere.",
+    "includedTools": "Included with your tools",
+    "includedHelp": "Every connector comes with its guide, written by Exorails: how to inspect a schema first, keep results small, confirm before a write. They take no slot and follow the connectors you add.",
+    "serveGuides": "Serve the guides",
+    "noGuides": "Add a connector in the Tools tab and its guide appears here.",
+    "cols": {
+      "skill": "Skill",
+      "description": "Description",
+      "source": "Source",
+      "status": "Status"
+    },
+    "served": "served",
+    "paused": "paused",
+    "serveSkill": "Serve {name}",
+    "updateInReview": "update in review",
+    "hide": "Hide",
+    "read": "Read",
+    "editShort": "Edit",
+    "installLocally": "Install locally",
+    "pause": "Pause",
+    "resume": "Resume",
+    "remove": "Remove",
+    "empty": "No skill yet. Open the catalogue to add one, or write the first procedure your agent should follow here.",
+    "byExorails": "By Exorails"
+  },
+  "agents": {
+    "title": "Computer agents",
+    "count": "{count, plural, =0 {No agent yet} one {# agent} other {# agents}}",
+    "rentCta": "Rent an agent",
+    "rent": {
+      "eyebrow": "Rent an agent",
+      "currency": "Currency",
+      "size": "Size",
+      "perMonth": "per month",
+      "taxes": "Per month, taxes included, the same amount in USD and EUR. Your Claude, ChatGPT and Google subscriptions are billed by their providers.",
+      "regionLabel": "Region",
+      "regionHint": {
+        "eu": "A datacenter in Europe (France, Germany, Poland, the United Kingdom or Italy), wherever a machine is free.",
+        "ca": "A datacenter in Québec, near Montreal.",
+        "us": "A datacenter in the United States (Virginia or Oregon), wherever a machine is free."
+      },
+      "stock": {
+        "available": "available now",
+        "availableIn": "available now {where}",
+        "none": "no machine right now",
+        "noneIn": "no machine {where} right now",
+        "unknown": "availability not known"
+      },
+      "noStock": {
+        "title": "No {plan} machine is free {where} right now.",
+        "body": "You can still rent it: your agent waits until a machine is free {where}, then sets itself up. It never moves to another region. The subscription starts when you pay: pick another region if you need the agent now."
+      },
+      "name": "Name",
+      "nameHint": "To tell your agents apart in the console.",
+      "gateways": "Gateways",
+      "gatewaysHint": "Plugged into Claude Code, Codex and Antigravity on the machine, each with a key of its own for this agent, revoked when you remove the gateway or end the rental.",
+      "noGateways": "No gateway yet: you can add some to the agent later.",
+      "createGateway": "Create a gateway",
+      "selectAll": "Select all",
+      "selectNone": "Select none",
+      "accountsNote": "Claude Code, Codex and Antigravity come preinstalled. Once the agent is ready, you connect your own Claude, ChatGPT and Google accounts on the machine: Exorails bills the machine, never their usage.",
+      "terms": "By renting, you accept the <terms>terms for computer agents</terms>: no crypto mining, spam, attacks or illegal content.",
+      "summary": "{plan} · {region} · {money} per month, taxes included",
+      "pay": "Continue to payment",
+      "payWait": "Rent and wait for a machine",
+      "redirecting": "Opening checkout…",
+      "cancel": "Cancel",
+      "checkoutSuccess": "Payment received: your agent is being set up.",
+      "checkoutCancelled": "Checkout cancelled: nothing was charged."
+    },
+    "intro": "A computer agent is a server rented by the month, with Claude Code, Codex and Antigravity preinstalled and your gateways already plugged in. You connect your own Claude, ChatGPT and Google accounts on the machine itself, then drive it from the Claude or ChatGPT app, claude.ai/code, the Antigravity dashboard or a terminal in your browser.",
+    "loadError": "Your agents could not be loaded right now. Reload the page in a moment.",
+    "offerError": "The offer could not be loaded right now. Reload the page in a moment.",
+    "membersEmpty": "No agent yet. The owners and admins of the company rent them.",
+    "membersNote": "Owners and admins rent and manage agents; you can use the ones of your company.",
+    "status": {
+      "pending_payment": "Awaiting payment",
+      "allocating": "Finding a machine",
+      "waiting_stock": "Waiting for a machine",
+      "ordering": "Ordering the server",
+      "delivering": "Server on its way",
+      "provisioning": "Installing",
+      "ready": "Ready",
+      "sleeping": "Sleeping",
+      "not_responding": "Not responding",
+      "suspended": "Suspended",
+      "terminating": "Shutting down",
+      "terminated": "Ended",
+      "needs_attention": "We’re on it"
+    },
+    "accounts": {
+      "claude": "Claude",
+      "codex": "ChatGPT",
+      "antigravity": "Antigravity",
+      "state": {
+        "none": "not connected",
+        "pending": "connecting",
+        "connected": "connected",
+        "error": "to reconnect"
+      }
+    },
+    "region": {
+      "eu": "Europe",
+      "ca": "Canada",
+      "us": "United States",
+      "in": "{region, select, eu {in Europe} ca {in Canada} us {in the United States} other {in the chosen region}}"
+    },
+    "location": {
+      "fr": "France",
+      "de": "Germany",
+      "gb": "United Kingdom",
+      "pl": "Poland",
+      "it": "Italy",
+      "ca_qc": "Québec",
+      "us_va": "Virginia",
+      "us_or": "Oregon"
+    },
+    "specs": {
+      "vcores": "{n} vCores",
+      "ram": "{n} GB RAM",
+      "disk": "{n} GB disk"
+    },
+    "card": {
+      "perMonth": "per month",
+      "gateways": "{n, plural, =0 {no gateway} one {# gateway} other {# gateways}}",
+      "renews": "renews {date}",
+      "ends": "ends {date}",
+      "ended": "ended",
+      "noContact": "No contact",
+      "since": "since {date}",
+      "seen": "seen {ago}"
+    },
+    "soon": {
+      "badge": "Coming soon",
+      "body": "The offer opens soon, in the sizes below. Join the waiting list and we will write to you as soon as you can rent one.",
+      "perMonth": "per month",
+      "taxes": "Taxes included, the same amount in USD and EUR.",
+      "cta": "Join the waiting list"
+    },
+    "timeline": {
+      "payment": {
+        "title": "Payment",
+        "body": "Waiting for the checkout to complete.",
+        "eta": "1 min"
+      },
+      "machine": {
+        "title": "Finding a machine",
+        "body": "A machine from our reserve, or a new one {where}.",
+        "waiting": "No machine is free {where} right now: your agent waits until one is, and never moves to another region.",
+        "eta": "minutes"
+      },
+      "ordering": {
+        "title": "Reserving your server",
+        "body": "Usually a few minutes, sometimes a few hours.",
+        "eta": "minutes to hours"
+      },
+      "delivering": {
+        "title": "Starting your server",
+        "body": "Usually a few minutes, sometimes a few hours.",
+        "eta": "minutes to hours"
+      },
+      "provisioning": {
+        "title": "Installation",
+        "body": "The system, Claude Code, Codex, Antigravity and your gateways: about 10 minutes.",
+        "eta": "≈ 10 min"
+      },
+      "ready": {
+        "title": "Ready"
+      },
+      "done": "done",
+      "now": "in progress",
+      "paused": "on hold"
+    },
+    "detail": {
+      "back": "Agents",
+      "setup": "Setting up",
+      "refreshing": "This page updates itself every 10 seconds.",
+      "accounts": {
+        "title": "Accounts",
+        "note": "Signed in on the machine itself: Exorails never sees their credentials."
+      },
+      "rename": {
+        "button": "Rename",
+        "label": "Name",
+        "save": "Save",
+        "cancel": "Cancel",
+        "done": "Renamed"
+      },
+      "attention": {
+        "title": "We’re on it",
+        "down": "This agent’s machine has a problem and may not respond. Our team has been alerted and is fixing it: there is nothing for you to do, and this page returns to normal by itself.",
+        "body": "Setting up your agent hit a snag on our side. Our team has been alerted and is fixing it: there is nothing for you to do, and this page moves on by itself."
+      },
+      "notResponding": {
+        "title": "Not responding since {date}",
+        "titleNoDate": "Not responding",
+        "body": "This agent’s machine has stopped contacting Exorails, so this page shows it as it was at its last contact. A short cut clears by itself, and the page then returns to normal. If it lasts, our team is alerted automatically.",
+        "alerted": "This agent’s machine has stopped contacting Exorails, so this page shows it as it was at its last contact. Our team has been alerted and is finding out why. This page returns to normal by itself as soon as the machine is back."
+      },
+      "suspended": {
+        "title": "Suspended",
+        "body": "The last payment failed, so the machine is stopped. Its data is kept for 7 days: once the invoice is paid, the agent starts again as it was."
+      },
+      "terminating": {
+        "title": "Shutting down",
+        "body": "The rental has ended: the machine is being wiped."
+      },
+      "terminated": {
+        "title": "Ended",
+        "body": "This rental has ended and the machine was wiped: nothing that was on it was kept."
+      },
+      "open": {
+        "title": "Your agent",
+        "button": "Open the agent page",
+        "opening": "Opening…",
+        "body": "Connect your Claude and ChatGPT accounts there, on the machine itself, and use its terminal. The sign-in goes straight from your browser to your agent: your credentials stay on the machine and Exorails never sees them.",
+        "bodyAntigravity": "Connect your Claude, ChatGPT and Google accounts there, on the machine itself, and use its terminal. The sign-in goes straight from your browser to your agent: your credentials stay on the machine and Exorails never sees them.",
+        "note": "The link works once, for 5 minutes; the page then keeps you signed in for 12 hours. Each person of the company opens it with a link of their own.",
+        "noHost": "The agent page is not available yet: its address is being set up.",
+        "downBody": "The agent page is served by the machine itself, so it may not open while the machine is not responding. You can still try: if it opens, the machine is running and only its link to Exorails is down; restarting it from its terminal (sudo reboot) may bring it back.",
+        "try": "Try to open the agent page",
+        "blocked": "Your browser blocked the new tab.",
+        "failed": "The agent page could not be opened."
+      },
+      "claude": {
+        "title": "Claude Remote Control",
+        "body": "Drive this agent from the Claude app, in the Code tab, or from claude.ai/code, where its session is listed. Scan the code to open it on your phone.",
+        "openSession": "Open the session",
+        "qr": "QR code of the Remote Control link",
+        "scan": "scan with your phone",
+        "starting": "Your Claude account is connected: the Remote Control session is starting, and its link appears here within a minute.",
+        "notYet": "Connect your Claude account on the agent page: the Remote Control link then appears here, with a QR code for your phone.",
+        "plan": "Remote Control needs a Claude Pro, Max, Team or Enterprise subscription."
+      },
+      "codex": {
+        "title": "Codex in the ChatGPT app",
+        "connect": "Connect your ChatGPT account on the agent page: it shows a code to enter on the ChatGPT sign-in page. Then pair the ChatGPT app from the same page.",
+        "pair": "Your ChatGPT account is connected. To drive Codex from your phone, open the agent page and pair the ChatGPT app: the page shows a code to enter in the app.",
+        "note": "Driving Codex from the ChatGPT app is still experimental, and works from the app only, not from the ChatGPT website."
+      },
+      "antigravity": {
+        "title": "Antigravity Remote Control",
+        "connect": "Connect your Google account on the agent page: it opens the Google sign-in page, which shows a code to paste back. Remote Control then starts on its own.",
+        "dashboard": "Your Google account is connected. Drive this agent from the Antigravity dashboard: sign in there with the same Google account and pick {name}.",
+        "open": "Open the dashboard",
+        "note": "Remote Control needs a Google plan that includes it for Antigravity.",
+        "addTitle": "Add Antigravity",
+        "addBody": "Antigravity, Google’s coding agent, is not installed on this agent’s machine. To add it, open the agent page and paste this command in its terminal:",
+        "addNote": "It installs Antigravity from Google’s official installer; nothing else changes on the machine. The agent page then offers to connect your Google account."
+      },
+      "gateways": {
+        "title": "Gateways",
+        "edit": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "saved": "Gateways updated: the agent picks them up within a minute.",
+        "none": "No gateway on this agent.",
+        "noneInCompany": "The company has no gateway yet.",
+        "hint": "Preconfigured in Claude Code and Codex on the machine, each with a key of its own for this agent; removing a gateway revokes its key.",
+        "hintAntigravity": "Preconfigured in Claude Code, Codex and Antigravity on the machine, each with a key of its own for this agent; removing a gateway revokes its key."
+      },
+      "machine": {
+        "title": "Machine",
+        "size": "Size",
+        "region": "Region",
+        "address": "Address",
+        "notYet": "not yet",
+        "ip": "IPv4",
+        "seen": "Last contact",
+        "never": "not yet",
+        "readySince": "Ready since",
+        "preinstalled": "Ubuntu 24.04 with Claude Code and Codex preinstalled from their official installers. You are its administrator (user agent, with sudo).",
+        "preinstalledAntigravity": "Ubuntu 24.04 with Claude Code, Codex and Antigravity preinstalled from their official installers. You are its administrator (user agent, with sudo)."
+      },
+      "sleep": {
+        "sleepingTitle": "Sleeping",
+        "sleepingBody": "This agent is paused to save resources; your disk and files stay intact. Wake it up or open its page to resume in ~10 seconds.",
+        "powerLabel": "Power",
+        "put": "Put to sleep",
+        "putting": "Pausing…",
+        "slept": "Agent is going to sleep.",
+        "wake": "Wake up",
+        "waking": "Waking…",
+        "woke": "Agent is waking up (~10 s).",
+        "wakingToast": "Waking up your agent — it will respond in ~10 seconds.",
+        "autoLabel": "Idle auto-sleep",
+        "autoOff": "Off (24/7)",
+        "autoHours": "After {n} h",
+        "autoSaved": "Auto-sleep updated."
+      },
+      "rental": {
+        "title": "Rental",
+        "perMonth": "per month, taxes included",
+        "renews": "Renews on {date}.",
+        "ends": "Ends on {date}: the machine is wiped then.",
+        "ended": "This rental has ended.",
+        "unpaid": "Waiting for the payment.",
+        "invoiceUnpaid": "The last invoice is unpaid.",
+        "resume": "Keep the agent",
+        "resumed": "The rental continues",
+        "ownersOnly": "Owners and admins manage the rental.",
+        "cancelTitle": "End the rental",
+        "cancelBody": "The agent keeps running until the end of the paid period. The machine is then wiped with everything on it: copy what you want to keep first.",
+        "cancel": "Cancel at the end of the period",
+        "cancelConfirm": "Cancel {name}? It keeps running until {date}, then the machine is wiped with everything on it.",
+        "cancelConfirmNoDate": "Cancel {name}? It keeps running until the end of the paid period, then the machine is wiped with everything on it.",
+        "cancelled": "Rental cancelled at the end of the period"
+      },
+      "history": {
+        "title": "History",
+        "none": "Nothing yet."
+      },
+      "usage": {
+        "title": "Usage",
+        "rangeLabel": "Period",
+        "ranges": {
+          "1h": "1 h",
+          "24h": "24 h",
+          "7d": "7 days"
+        },
+        "cpu": "CPU",
+        "memory": "Memory",
+        "disk": "Disk",
+        "cpuSub": "{vcores} vCores · load {load}",
+        "ofGb": "{used} of {total} GB",
+        "pct": "{n}%",
+        "empty": "No measurements yet: the agent sends one a minute while it runs.",
+        "loadError": "Usage could not be loaded right now.",
+        "hint": {
+          "1h": "One point a minute; the large figures are the last measurement.",
+          "24h": "Averages over 10 minutes, disk at its highest; the large figures are the last measurement.",
+          "7d": "Hourly averages, disk at its highest; the large figures are the last measurement."
+        }
+      }
+    },
+    "events": {
+      "created": "Rental started",
+      "renamed": "Renamed",
+      "gateways_changed": "Gateways changed",
+      "cancel_requested": "Cancellation requested",
+      "resumed": "Rental continued",
+      "agent_slept": "Put to sleep",
+      "agent_woke": "Woken up",
+      "claude_connected": "Claude account connected",
+      "codex_connected": "ChatGPT account connected",
+      "claude_disconnected": "Claude account disconnected",
+      "codex_disconnected": "ChatGPT account disconnected",
+      "antigravity_connected": "Google account connected to Antigravity",
+      "antigravity_disconnected": "Google account disconnected from Antigravity"
+    }
+  },
+  "agentsPage": {
+    "meta": {
+      "title": "Cloud machine for Claude Code, Codex and Antigravity",
+      "description": "Rent a cloud machine for your coding agent: Claude Code, Codex and Antigravity preinstalled, your tools connected, driven from your phone.",
+      "from": "From {price} a month."
+    },
+    "tag": "Cloud agents",
+    "badge": "Coming soon",
+    "title": "Your coding agent, on its own <w>cloud</w> machine.",
+    "lead": "Claude Code, Codex and Antigravity run around the clock on your own server, with your tools already connected. Start a task from your phone, close the app, and find the work done.",
+    "cta": "Start your agent",
+    "runs": "Claude Code, Codex and Antigravity",
+    "from": "From <b>{price}</b> a month.",
+    "cancel": "Cancel any time.",
+    "why": {
+      "tag": "Around the clock",
+      "title": "<l>Leave it running.</l> <l>Come back to <w>finished</w> work.</l>",
+      "items": {
+        "0": {
+          "title": "Ready in minutes",
+          "body": "Claude Code and Codex are preinstalled and kept up to date; Antigravity is preinstalled too."
+        },
+        "1": {
+          "title": "Runs while you sleep",
+          "body": "Long tasks keep going when you close your laptop."
+        },
+        "2": {
+          "title": "Driven from your phone",
+          "body": "Remote control from the Claude and ChatGPT apps, Google’s Antigravity dashboard, or a terminal in the browser."
+        },
+        "3": {
+          "title": "Your accounts, your tools",
+          "body": "Connect your own Claude, ChatGPT and Google accounts; your gateways come plugged in, with no key on the machine."
+        }
+      }
+    },
+    "console": {
+      "tag": "Console",
+      "title": "Watch it <w>work</w>.",
+      "lead": "The machine, your accounts, your gateways and a terminal, on one page."
+    },
+    "sizes": {
+      "tag": "Sizes",
+      "title": "Pick a <w>size</w>.",
+      "label": "Cloud machine sizes and prices per month",
+      "size": "Size",
+      "vcores": "vCores",
+      "ram": "RAM",
+      "disk": "Disk",
+      "stock": "Availability",
+      "price": "Per month",
+      "gb": "{n} GB",
+      "taxes": "Taxes included, the same amount in USD or EUR. Cancel any time.",
+      "regions": "Pick a region when you start it: {list}.",
+      "region": "{region, select, eu {Europe} ca {Canada} us {the United States} other {{region}}}",
+      "billed": "Your Claude, ChatGPT and Google subscriptions are billed by their providers.",
+      "unpriced": "Prices could not be loaded right now. They are shown in the console before you pay anything."
+    },
+    "signIn": {
+      "tag": "Sign-in",
+      "title": "Your accounts <w>never</w> pass through us.",
+      "lead": "You sign in to Claude, ChatGPT and Google on the machine itself: the sign-in goes from your browser to your server, and Exorails never sees it.",
+      "alt": "The sign-in goes from your browser to your cloud machine, which runs Claude Code, Codex and Antigravity. Exorails stays to the side, behind a dashed line: it bills the machine only.",
+      "browser": "Your browser",
+      "label": "sign-in",
+      "machine": "Your cloud machine",
+      "bills": "bills the machine only"
+    },
+    "close": {
+      "title": "<l>Start a task.</l> <l><w>Close</w> the laptop.</l>"
+    },
+    "shot": {
+      "alt": "The page of the cloud agent build-01 in the Exorails console: an Agent M machine, status Ready. On the left, the Claude, ChatGPT and Antigravity accounts connected on the machine itself, the Production and Staging gateways plugged in with no key on the machine, and the usage of its processor, memory and disk. On the right, a terminal in the browser where Claude Code queries Postgres through the gateway, edits files, runs the tests and opens a pull request.",
+      "ready": "Ready",
+      "spec": "Agent M · {vcores} vCores · {ram} GB RAM · {disk} GB disk",
+      "accounts": "Accounts",
+      "connected": "Connected",
+      "signedIn": "Signed in on the machine.",
+      "neverSeen": "Exorails never sees them.",
+      "pluggedIn": "Plugged in",
+      "noKey": "Every tool, no key on the machine.",
+      "usage": "Usage",
+      "cpu": "CPU",
+      "memory": "Memory",
+      "disk": "Disk",
+      "pct": "{n}%",
+      "load": "{vcores} vCores · load {load}",
+      "diskOf": "of {n} GB",
+      "terminal": "Terminal in the browser",
+      "prompt": "Add rate limiting to the public API and open a PR",
+      "done": "Done. Pull request #218 is ready for review.",
+      "phone": "Also from your phone: Claude, ChatGPT and Antigravity"
+    }
+  },
+  "browser": {
+    "title": "Isolated browser",
+    "workerUnavailable": "Isolated browser workers are not configured on this deployment yet.",
+    "checkout": {
+      "success": "Isolated Browser add-on is now active on your workspace. Enable it on this gateway below.",
+      "cancel": "Checkout was canceled. No charges were made."
+    },
+    "gate": {
+      "upgradeChip": "Pro add-on / Team",
+      "intro": "Attach a dedicated, sandboxed Chromium browser to this gateway. Sign in visually once to your sites (including 2FA and SSO), and your MCP agents can navigate, read pages, click, fill forms and take screenshots inside that isolated session.",
+      "bulletLogin": "Interactive live window in your browser — agents automatically pause while you are in control.",
+      "bulletSleep": "Automatic scale-to-zero after 15 minutes idle — your tabs, cookies and sessions are saved encrypted with AES-256-GCM and restored on wake-up.",
+      "bulletSecurity": "Hardened container isolation, anti-SSRF egress proxy, optional domain allowlist/blacklist, and zero raw cookie or JS eval exposure.",
+      "upgradeCta": "Compare plans",
+      "compareTeam": "Or upgrade to Team (included for all seats)",
+      "teamNote": "Available as an optional add-on on Pro, or included for every member on Team (with optional shared team browser)."
+    },
+    "addon": {
+      "priceChip": "+{price}/mo",
+      "cta": "Add Isolated Browser (+{price}/mo)",
+      "redirecting": "Opening Stripe Checkout…",
+      "ownerOnly": "Ask an organization owner to enable the Isolated Browser add-on.",
+      "allowanceNote": "Includes {hours}/month of active browser time ({concurrent} active session at a time), encrypted hibernation and automatic scale-to-zero.",
+      "activeLabel": "Pro Isolated Browser add-on active ({price}/mo).",
+      "renewsOn": "Pro Isolated Browser add-on ({price}/mo) renews on {date}.",
+      "cancelingOn": "Pro Isolated Browser add-on ends on {date}.",
+      "cancel": "Cancel add-on",
+      "resume": "Resume add-on"
+    },
+    "status": {
+      "disabled": "Disabled",
+      "running": "Running",
+      "human": "Human in control",
+      "sleeping": "Sleeping · 0 RAM"
+    },
+    "enable": {
+      "label": "Isolated browser on this gateway",
+      "onHint": "Exposed as 13 browser_* tools on this gateway’s MCP URL.",
+      "offHint": "Enable to expose browser_* MCP tools and launch a private Chromium session.",
+      "turnOn": "Enable",
+      "turnOff": "Disable",
+      "adminOnly": "Admins only"
+    },
+    "actions": {
+      "open": "Open browser",
+      "opening": "Waking browser…",
+      "hibernate": "Put to sleep",
+      "hibernating": "Saving session…",
+      "reset": "Reset session",
+      "confirmReset": "Confirm wipe",
+      "resetting": "Wiping…",
+      "cancel": "Cancel",
+      "refresh": "Refresh",
+      "save": "Save changes",
+      "saving": "Saving…"
+    },
+    "popupBlocked": "Your browser blocked the new tab.",
+    "openManually": "Open the live browser window",
+    "meta": {
+      "mode": "Isolation mode",
+      "modePersonal": "Personal (private to your account)",
+      "modeShared": "Shared (team browser for this gateway)",
+      "archive": "Encrypted profile archive",
+      "noSessionYet": "No saved session yet"
+    },
+    "usage": {
+      "label": "Active browser time this month",
+      "fraction": "{used} / {limit}",
+      "unlimited": "{used} (unlimited)",
+      "concurrent": "Up to {count, plural, one {# active browser} other {# active browsers}} at a time across the organization."
+    },
+    "sleepNote": "After 15 minutes without activity, Chromium cleanly closes and saves your open tabs, cookies and sessions encrypted (AES-256-GCM) so it consumes 0 RAM while sleeping. Opening the live window pauses MCP agents until you close it.",
+    "access": {
+      "title": "Isolation & access",
+      "modeLabel": "Browser isolation mode",
+      "personal": "Personal",
+      "shared": "Shared",
+      "personalHint": "Each person with access to this gateway gets their own private browser, cookies and logins. Nobody else can view or drive it.",
+      "sharedHint": "All agents on this gateway share one team browser session (ideal for a shared back-office or ops account).",
+      "sharedTeamOnly": "Shared team browsers are included on the Team and Enterprise plans.",
+      "viewerLabel": "Who can open the live viewer",
+      "viewerHint": "Choose who may open the interactive window to sign in or take control of the shared team browser.",
+      "adminsOnly": "Owners & admins",
+      "allMembers": "All gateway members",
+      "viewerAdminsOnlyNote": "Only organization owners and admins can open the live window of this shared browser."
+    },
+    "policy": {
+      "title": "Domain policy",
+      "modeLabel": "Allowed websites",
+      "open": "Open",
+      "blacklist": "Blacklist",
+      "allowlist": "Allowlist",
+      "openHint": "Agents and users can browse any public website (private networks and dangerous schemes stay blocked).",
+      "blacklistHint": "Block specific sensitive domains while keeping the rest of the web reachable.",
+      "allowlistHint": "Restrict browsing exclusively to the domains listed below.",
+      "blacklistDomainsLabel": "Blocked domains (one per line)",
+      "allowlistDomainsLabel": "Allowed domains (one per line)",
+      "domainsHint": "{count, plural, =0 {Enter exact hosts or wildcard subdomains like *.bank.example} one {# domain configured} other {# domains configured}}",
+      "domainsPlaceholder": "*.bank.example\nadmin.internal.example",
+      "invariantsNote": "Always blocked regardless of policy: chrome://, file://, javascript:, devtools://, data:, private/loopback/metadata IPs, raw cookie reads, and arbitrary JavaScript evaluation."
+    },
+    "tools": {
+      "title": "Exposed MCP tools",
+      "hint": "These semantic browser tools are automatically available on this gateway’s MCP URL and counted as standard MCP calls."
+    },
+    "toasts": {
+      "enabled": "Isolated browser enabled on this gateway.",
+      "disabled": "Isolated browser disabled on this gateway.",
+      "hibernated": "Session saved encrypted and put to sleep.",
+      "reset": "Browser session wiped.",
+      "saved": "Browser access settings saved.",
+      "policySaved": "Domain policy saved and applied live.",
+      "addonCancelScheduled": "Isolated Browser add-on will end at the close of the billing period.",
+      "addonResumed": "Isolated Browser add-on resumed."
+    },
+    "errors": {
+      "generic": "Action failed. Please try again.",
+      "openFailed": "Could not open the isolated browser."
+    }
+  },
+  "approvals": {
+    "eyebrow": "Governance",
+    "title": "Approvals",
+    "subtitle": "Review and approve or deny sensitive MCP tool calls paused by your gateway policies.",
+    "filterPending": "Pending",
+    "filterAll": "All history",
+    "waitingCount": "{n} call(s) waiting for review",
+    "livePolling": "Listening for incoming requests",
+    "refresh": "Refresh",
+    "emptyPendingTitle": "No pending approval requests",
+    "emptyAllTitle": "No approval requests yet",
+    "emptyHelp": "Enable human approval on sensitive tools (such as SSH, email sending, or database writes) under any gateway’s Tools tab.",
+    "server": "Server",
+    "caller": "Requested by",
+    "agent": "Agent",
+    "arguments": "Arguments (redacted)",
+    "notePlaceholder": "Optional reason or note…",
+    "approve": "Approve & run",
+    "deny": "Deny",
+    "approvedToast": "Approved {tool}.",
+    "deniedToast": "Denied {tool}.",
+    "decidedBy": "Decided by {email}",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "denied": "Denied",
+      "expired": "Expired",
+      "canceled": "Canceled"
+    }
+  },
+  "webhooks": {
+    "title": "Audit & alert webhooks",
+    "help": "Receive instant notifications in Slack, Discord, or any HMAC-SHA256 webhook when tool approvals are requested, calls are denied, DLP redacts sensitive data, or OAuth grants expire.",
+    "add": "Add webhook",
+    "cancel": "Cancel",
+    "save": "Save webhook",
+    "saved": "Webhook saved.",
+    "deleted": "Webhook deleted.",
+    "deleteConfirm": "Delete webhook “{name}”?",
+    "name": "Name",
+    "format": "Payload format",
+    "formatGeneric": "Generic JSON (HMAC-SHA256)",
+    "url": "Endpoint URL",
+    "secret": "Signing secret (optional)",
+    "secretHint": "Sealed in the vault. Sent as X-Exorails-Signature-256: sha256=…",
+    "secretKeepHint": "Leave empty to keep the existing signing secret.",
+    "events": "Subscribed events",
+    "empty": "No webhooks configured yet.",
+    "disabled": "Disabled",
+    "test": "Send test",
+    "testOk": "Test delivered (HTTP {code}).",
+    "testFailed": "Delivery failed: {err}",
+    "enable": "Enable",
+    "disable": "Disable",
+    "edit": "Edit",
+    "delete": "Delete",
+    "lastOk": "Last delivery HTTP {code} · {when}",
+    "lastErr": "Last delivery failed ({err}) · {when}"
+  }
+}

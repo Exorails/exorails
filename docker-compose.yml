@@ -1,0 +1,21 @@
+# Local infrastructure for development (machines with Docker):
+#   docker compose up -d
+# Postgres :55432, Redis :6379, Mailpit UI :8025 (catches every email).
+services:
+  postgres:
+    # The production image: Postgres 17 Alpine with pgvector.
+    build: ./deploy/postgres
+    environment:
+      POSTGRES_USER: exorails
+      POSTGRES_PASSWORD: exorails
+      POSTGRES_DB: exorails
+    ports: ["55432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+  mailpit:
+    image: axllent/mailpit:latest
+    ports: ["8025:8025", "1025:1025"]
+volumes:
+  pgdata:

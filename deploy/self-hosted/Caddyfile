@@ -1,0 +1,30 @@
+# Single-domain Exorails reverse proxy.
+# - Local testing: set SITE_ADDRESS=:80 and open http://localhost:8080
+# - Public HTTPS:  set SITE_ADDRESS=exorails.yourdomain.com (ports 80/443)
+{$SITE_ADDRESS::80} {
+	# Exorails Connect tunnel WebSocket (agent -> relay)
+	@connectAgent path /connect/agent
+	handle @connectAgent {
+		reverse_proxy relay:4200
+	}
+
+	# MCP Gateway endpoints + OAuth 2.1 authorization server metadata & token endpoints
+	# (Note: /oauth/consent belongs to the Console frontend and falls through below.)
+	@gateway path /e/* /.well-known/oauth-protected-resource* /.well-known/oauth-authorization-server /.well-known/openid-configuration /oauth/register /oauth/authorize /oauth/token
+	handle @gateway {
+		reverse_proxy gateway:4100 {
+			flush_interval -1
+		}
+	}
+
+	# REST API + Connect installer/binary downloads + Client ID Metadata Document (CIMD)
+	@api path /v1/* /connect/install.sh /connect/dist/* /.well-known/oauth-client /health
+	handle @api {
+		reverse_proxy api:4000
+	}
+
+	# Console frontend (Next.js)
+	handle {
+		reverse_proxy frontend:3000
+	}
+}

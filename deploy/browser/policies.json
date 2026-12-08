@@ -1,0 +1,32 @@
+{
+  "URLBlocklist": [
+    "chrome://*",
+    "chrome-extension://*",
+    "file://*",
+    "view-source:*",
+    "javascript:*",
+    "devtools://*",
+    "chrome-search://*",
+    "chrome-untrusted://*"
+  ],
+  "URLAllowlist": [
+    "about:blank"
+  ],
+  "PasswordManagerEnabled": false,
+  "AutofillAddressEnabled": false,
+  "AutofillCreditCardEnabled": false,
+  "DownloadRestrictions": 3,
+  "ExtensionInstallBlocklist": ["*"],
+  "DefaultNotificationsSetting": 2,
+  "DefaultGeolocationSetting": 2,
+  "DefaultMediaStreamSetting": 2,
+  "RestoreOnStartup": 1,
+  "BrowserSignin": 0,
+  "SyncDisabled": true,
+  "MetricsReportingEnabled": false,
+  "TranslateEnabled": false,
+  "DefaultBrowserSettingEnabled": false,
+  "PromotionalTabsEnabled": false,
+  "WelcomePageOnOSLaunchEnabled": false,
+  "BackgroundModeEnabled": false
+}

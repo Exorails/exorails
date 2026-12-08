@@ -1,0 +1,43 @@
+# Secrets — never commit credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.key
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# Go
+backend/bin/
+backend/dist/
+*.test
+*.out
+coverage.*
+
+# Tooling
+.DS_Store
+.idea/
+.vscode/
+*.log
+.pnpm-store/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/next-env.d.ts
+
+# Local binaries built in backend/ by go build ./cmd/...
+/backend/connect
+/backend/browserd
+/backend/api
+/backend/gateway
+/backend/worker
+/backend/migrate
+/backend/relay

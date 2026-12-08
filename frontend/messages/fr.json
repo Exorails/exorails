@@ -1,0 +1,2586 @@
+{
+  "meta": {
+    "title": "Exorails : passerelle MCP et coffre pour les clés de vos agents IA",
+    "description": "Exorails est une passerelle MCP hébergée avec un coffre : ajoutez vos serveurs MCP et vos outils une fois, donnez une seule URL à Claude Code, Codex ou Cursor."
+  },
+  "nav": {
+    "label": "Principale",
+    "home": "Accueil Exorails",
+    "vault": "Coffre",
+    "gateway": "Passerelle",
+    "agents": "Agents cloud",
+    "pricing": "Tarifs",
+    "docs": "Docs",
+    "login": "Se connecter",
+    "start": "Essayer gratuitement"
+  },
+  "footer": {
+    "tagline": "Des passerelles MCP : une URL pour tous vos outils.",
+    "home": "Accueil Exorails",
+    "normal": "Tous les systèmes fonctionnent",
+    "degraded": "Performances dégradées",
+    "cols": {
+      "product": "Produit",
+      "developers": "Développeurs",
+      "company": "Société"
+    },
+    "links": {
+      "vault": "Coffre",
+      "gateway": "Passerelle",
+      "browser": "Navigateur isolé",
+      "agents": "Agents cloud",
+      "pricing": "Tarifs",
+      "security": "Sécurité",
+      "changelog": "Nouveautés",
+      "docs": "Docs",
+      "clients": "Claude Code, Codex, Cursor",
+      "connectorsDocs": "Connecteurs intégrés",
+      "api": "Référence de l’API",
+      "spec": "Spécification MCP",
+      "privacy": "Confidentialité",
+      "dpa": "Accord de traitement des données",
+      "subprocessors": "Sous-traitants",
+      "terms": "Conditions",
+      "legal": "Mentions légales",
+      "contact": "Contact"
+    }
+  },
+  "theme": {
+    "label": "Thème",
+    "auto": "Auto",
+    "light": "Clair",
+    "dark": "Sombre"
+  },
+  "lang": {
+    "label": "Langue"
+  },
+  "consent": {
+    "title": "Choix des cookies",
+    "body": "Avec votre accord, nous mesurons les visites (Google Analytics) et suivons les conversions (pixel X Ads, partage de votre email haché et IP avec X). Chaque choix est séparé : vous pouvez accepter seulement la mesure, seulement la publicité, les deux, ou aucun. Vous pouvez changer d'avis à tout moment depuis « Cookies », en bas de chaque page.",
+    "more": "Politique de confidentialité",
+    "measurement": "Mesure d'audience (Google Analytics)",
+    "advertising": "Publicité X (suivi des conversions, email haché partagé avec X)",
+    "refuseAll": "Tout refuser",
+    "confirm": "Confirmer mes choix",
+    "acceptAll": "Tout accepter",
+    "link": "Cookies",
+    "titleSimple": "Mesure des visites",
+    "bodySimple": "Avec votre accord, Google Analytics compte les pages que vous consultez sur ce site, et le chat d'assistance se charge avec la page. Refuser ne change rien d'autre : le chat s'ouvre toujours quand vous cliquez dessus. Vous pouvez changer d'avis à tout moment depuis « Cookies », en bas de chaque page.",
+    "refuse": "Refuser",
+    "accept": "Accepter",
+    "bodyShort": "Google Analytics compte les visites si vous acceptez."
+  },
+  "support": {
+    "open": "Discuter avec nous"
+  },
+  "console": {
+    "confirmEmail": "Confirmez votre adresse e-mail pour conserver ce compte : le lien est dans votre boîte de réception."
+  },
+  "landing": {
+    "meta": {
+      "title": "Passerelle MCP et coffre pour les clés de vos agents IA",
+      "description": "Exorails est une passerelle MCP hébergée avec un coffre : ajoutez vos serveurs MCP et vos outils une fois, donnez une seule URL à Claude Code, Codex ou Cursor."
+    },
+    "hero": {
+      "tag": "Passerelle MCP + coffre",
+      "title": "Vos agents ont les outils. Jamais les clés.",
+      "line1": "Vos agents ont les outils.",
+      "line2": "Jamais les <nw><w>clés</w>.</nw>",
+      "lead": "Exorails est une passerelle MCP avec un coffre : ajoutez vos outils une fois, donnez une seule URL à Claude Code, Codex ou Cursor, et gardez chaque clé hors de portée de l’agent.",
+      "start": "Essayer gratuitement",
+      "see": "Comment ça marche",
+      "note": "Gratuit pour commencer, sans carte bancaire.",
+      "legendCall": "un appel, sans clé",
+      "legendKey": "le coffre a ajouté la clé"
+    },
+    "vault": {
+      "tag": "Coffre",
+      "title": "Vos clés restent au <w>coffre</w>.",
+      "lead": "Les clés sont chiffrées et ajoutées à l’appel seulement quand un outil s’exécute ; aucun écran, aucune API et aucun agent n’en récupère jamais une.",
+      "link": "Comment fonctionne le coffre"
+    },
+    "gateway": {
+      "tag": "Passerelle MCP",
+      "title": "Une seule <w>URL</w> pour tous vos outils.",
+      "lead": "Combinez {n} connecteurs intégrés, les serveurs MCP que vous utilisez déjà et les vôtres ; changez d’agent, tous vos outils sont toujours là.",
+      "link": "Voir la passerelle",
+      "urlLabel": "L’URL de votre passerelle"
+    },
+    "shot": {
+      "alt": "L’onglet Vue d’ensemble de la passerelle Production dans la console Exorails. En haut, l’URL de la passerelle avec un bouton Copier et les agents qui s’y connectent : Claude Code, Codex, Cursor et VS Code. En dessous, ses six outils, Postgres, GitHub, Linear, Sentry, Gmail et Stripe, chacun avec son type, sa clé masquée et l’heure de son dernier appel, à côté de la liste en direct des derniers appels avec leur statut, leur latence et leur auteur.",
+      "gateways": "Passerelles",
+      "newGateway": "+ Nouvelle passerelle",
+      "agents": "Agents",
+      "members": "Membres",
+      "activity": "Activité",
+      "network": "Réseau privé",
+      "billing": "Facturation",
+      "settings": "Paramètres",
+      "callsThisMonth": "appels ce mois-ci",
+      "usage": "{used} sur {max}",
+      "owner": "Propriétaire",
+      "live": "En ligne",
+      "people": "<b>{n}</b> personnes, admins compris",
+      "calls": "<b>{n}</b> appels sur 30 jours",
+      "tabs": {
+        "overview": "Vue d’ensemble",
+        "tools": "Outils",
+        "credentials": "Identifiants",
+        "connect": "Connexion",
+        "access": "Accès",
+        "activity": "Activité",
+        "skills": "Skills",
+        "network": "Réseau privé"
+      },
+      "url": "URL de la passerelle",
+      "connectAgent": "Connecter un agent",
+      "copy": "Copier",
+      "copied": "Copié",
+      "toolsTitle": "Outils de cette passerelle",
+      "manage": "Gérer",
+      "colTool": "Outil",
+      "colKey": "Clé au coffre",
+      "colLast": "Dernier appel",
+      "builtIn": "Connecteur intégré",
+      "mcpServer": "Serveur MCP",
+      "readOnly": "Lecture seule",
+      "ownAccount": "Le compte de chaque personne",
+      "justNow": "à l’instant",
+      "secondsAgo": "il y a {n} s",
+      "yesterday": "Hier",
+      "recent": "Derniers appels",
+      "allCalls": "Tous les appels",
+      "note": "Les clés sont en écriture seule : aucun écran ni aucune API n’en renvoie jamais une."
+    },
+    "browser": {
+      "tag": "Navigateur isolé",
+      "title": "Un <w>navigateur</w> pour les sites sans API.",
+      "lead": "Attachez un Chrome isolé à n’importe quelle passerelle. Connectez-vous vous-même depuis la console, passez la 2FA, puis laissez vos agents MCP agir sur le web sans jamais voir vos mots de passe.",
+      "points": {
+        "p1Title": "Connectez-vous d’abord.",
+        "p1Body": "Ouvrez Chrome en direct depuis la console pour vos SSO, 2FA ou portails clients ; tant que vous avez la main, les agents sont en pause.",
+        "p2Title": "Pilotable via MCP.",
+        "p2Body": "Les agents branchés à la passerelle disposent de 13 outils pour naviguer, cliquer, remplir des formulaires et lire vos sessions déjà connectées.",
+        "p3Title": "Veille chiffrée, réveil intact.",
+        "p3Body": "Après 15 minutes d’inactivité, onglets et cookies sont archivés en AES-256-GCM et restaurés en quelques secondes. Mode personnel ou partagé en équipe."
+      },
+      "link": "Comment fonctionne le navigateur isolé",
+      "note": "Option sur Pro, inclus sur Team.",
+      "shot": {
+        "tabsLabel": "Cycle du navigateur isolé",
+        "badgeHuman": "Vous avez la main",
+        "badgeAgent": "Agent actif via MCP",
+        "badgeSleep": "En veille",
+        "steps": {
+          "signIn": "1. Connexion",
+          "mcp": "2. Action MCP",
+          "sleep": "3. Veille"
+        },
+        "humanBanner": "Agents en pause pendant votre navigation",
+        "humanSub": "Verrou humain exclusif",
+        "twoFaOk": "2FA validée",
+        "twoFaWaiting": "Code 2FA",
+        "twoFaLabel": "Code de vérification à deux facteurs",
+        "signInBtn": "Valider",
+        "accountLabel": "Connecté en tant que",
+        "sessionLabel": "Identifiants",
+        "sessionLocal": "Restent dans le sandbox",
+        "humanNote": "Fermez l’onglet du navigateur une fois connecté : vos agents reprennent automatiquement avec votre session ouverte.",
+        "exportBtn": "Export CSV",
+        "syncedBadge": "Synchronisé",
+        "mcpNote": "Chaque appel passe par votre passerelle et s’enregistre dans le journal ; cookies et mots de passe ne quittent jamais Chrome.",
+        "sleepTitle": "Profil chiffré au repos",
+        "encrypting": "Chiffrement des onglets et cookies…",
+        "tab1": "Factures",
+        "tab2": "Portail",
+        "tab3": "CRM",
+        "sleepBody": "Les conteneurs inactifs s’arrêtent après 15 minutes pour ne rien consommer quand vous ne les utilisez pas.",
+        "tabsSaved": "onglets gardés",
+        "idleRam": "RAM en veille",
+        "wakeTime": "réveil à chaud",
+        "sleepNote": "Dès que vous le rouvrez ou qu’un agent l’appelle, vos onglets et sites connectés repartent exactement où vous les aviez laissés.",
+        "footIsolated": "Conteneur durci",
+        "footPrivateIp": "IP privées bloquées",
+        "footPolicy": "Liste de domaines"
+      }
+    },
+    "agents": {
+      "tag": "Agents cloud",
+      "badge": "Bientôt",
+      "title": "Une machine <w>cloud</w> pour Claude Code, Codex et Antigravity.",
+      "lead": "Louez un serveur où ils tournent jour et nuit, avec vos passerelles branchées et aucune clé sur la machine ; pilotez-le depuis votre téléphone.",
+      "sizes": "Tailles de machine",
+      "spec": "{vcores} vCores, {ram} Go de RAM",
+      "link": "Voir les agents cloud",
+      "note": "Par mois, TTC.",
+      "unpriced": "Les prix n’ont pas pu être chargés pour l’instant. Ils sont affichés dans la console avant tout paiement.",
+      "soon": "bientôt",
+      "perMonth": "par mois",
+      "vcores": "{n} vCores",
+      "ram": "{n} Go de RAM",
+      "disk": "{n} Go de disque",
+      "stockYes": "{region, select, eu {Europe} ca {Canada} us {États-Unis} other {{region}}} : disponible maintenant",
+      "stockNo": "{region, select, eu {Europe} ca {Canada} us {États-Unis} other {{region}}} : en rupture",
+      "stockUnknown": "{region, select, eu {Europe} ca {Canada} us {États-Unis} other {{region}}} : disponibilité inconnue"
+    },
+    "pricing": {
+      "title": "Commencez gratuitement. Payez les <w>appels</w>.",
+      "lead": "Chaque offre a tous les connecteurs, le coffre et le réseau privé.",
+      "perMonth": "par mois",
+      "free": "{calls} appels par mois",
+      "pro": "{calls} appels",
+      "team": "{seats} sièges et des passerelles partagées",
+      "teamPlain": "Passerelles partagées",
+      "unpriced": "Les prix n’ont pas pu être chargés pour l’instant.",
+      "link": "Voir les tarifs"
+    },
+    "cta": {
+      "title": "Donnez <w>une seule URL</w> à vos agents.",
+      "start": "Essayer gratuitement",
+      "note": "Collez l’URL dans votre agent en deux minutes."
+    }
+  },
+  "gatewayPage": {
+    "meta": {
+      "title": "Passerelle MCP : une seule URL pour tous vos serveurs MCP",
+      "description": "Passerelle MCP hébergée : {n} connecteurs intégrés, les serveurs MCP que vous utilisez déjà et les vôtres, derrière une URL pour Claude Code, Codex ou Cursor."
+    },
+    "hero": {
+      "tag": "Passerelle MCP",
+      "title": "Une seule <w>URL</w> pour tous vos outils.",
+      "sub": "Changez d’agent. Gardez vos outils.",
+      "lead": "Vos serveurs MCP, vos connecteurs et leurs clés vivent dans Exorails, pas dans votre agent : une seule URL sert Claude Code, Codex, Cursor ou n’importe quel client MCP.",
+      "start": "Créer une passerelle",
+      "docs": "Lire la documentation",
+      "legendCall": "un appel, sans clé",
+      "legendKey": "la passerelle a ajouté la clé"
+    },
+    "tools": {
+      "tag": "Outils",
+      "title": "Tous les <w>outils</w> dont vos agents ont besoin.",
+      "lead": "{n} connecteurs que la passerelle exécute elle-même, les serveurs MCP que vous utilisez déjà, et n’importe quel serveur à vous.",
+      "link": "Parcourir tous les connecteurs",
+      "builtIn": "Connecteurs intégrés",
+      "count": "{shown} sur {total}",
+      "catalogue": "Du catalogue",
+      "yours": "Les vôtres",
+      "any": "N’importe quel serveur MCP",
+      "transports": "Streamable HTTP ou SSE",
+      "note": "Les connecteurs intégrés sont en lecture seule par défaut, et chaque outil est vérifié avant d’être gardé."
+    },
+    "connect": {
+      "tag": "Connexion",
+      "title": "Collez-la dans <w>n’importe quel</w> client MCP.",
+      "lead": "Connectez-vous avec OAuth ou envoyez un jeton ; renouvelez une URL et l’ancienne s’arrête aussitôt.",
+      "note": "La même URL fonctionne dans VS Code, Windsurf et tout autre client MCP."
+    },
+    "console": {
+      "tag": "Console",
+      "title": "Tout sur <w>une seule</w> page.",
+      "lead": "Chaque passerelle montre ses outils, ses clés au coffre, son URL et ses derniers appels.",
+      "logTitle": "Chaque appel est consigné",
+      "logBody": "Chaque appel consigne son outil, la personne, l’agent, le statut et la latence ; arguments et résultats ne sont pas stockés, sauf si vous activez la journalisation des arguments."
+    },
+    "share": {
+      "tag": "Offre Team",
+      "title": "Partagez une passerelle, pas un <w>mot de passe</w>.",
+      "lead": "Chaque personne de la liste d’accès d’une passerelle a sa propre URL, et retirer quelqu’un ne révoque que la sienne.",
+      "alt": "La liste d’accès d’une passerelle : une responsable technique, un analyste de données et un prestataire ont chacun leur propre URL. L’URL du prestataire est révoquée, puis rétablie ; les deux autres restent actives du début à la fin.",
+      "access": "Accès",
+      "each": "Une URL chacun",
+      "people": {
+        "0": "Responsable technique",
+        "1": "Analyste de données",
+        "2": "Prestataire"
+      },
+      "active": "Actif",
+      "revoked": "Révoqué"
+    },
+    "network": {
+      "tag": "Réseau privé",
+      "title": "Atteignez ce qui ne quitte jamais votre <w>réseau</w>.",
+      "lead": "Exorails Connect garde un tunnel sortant ouvert depuis une machine de votre réseau : rien n’écoute de votre côté.",
+      "alt": "Dans un cadre en pointillés, votre réseau : une base de données et la machine qui fait tourner Exorails Connect. Un rail part de la machine, franchit le bord du cadre et rejoint Exorails ; les paquets ne voyagent que vers l’extérieur.",
+      "yours": "Votre réseau",
+      "outbound": "En sortie seulement"
+    },
+    "browser": {
+      "tag": "Navigateur isolé",
+      "title": "Un <w>Chrome</w> isolé quand il n’y a pas d’API.",
+      "lead": "Associez un navigateur Chromium dédié à une passerelle. Ouvrez la fenêtre en direct pour vous connecter une fois — SSO et 2FA compris — pendant que les agents se mettent en pause, puis laissez vos agents naviguer, lire, cliquer et remplir des formulaires via 13 outils MCP sémantiques. Les onglets et sessions passent en veille chiffrés après 15 minutes d’inactivité, avec liste blanche ou noire de domaines en option.",
+      "link": "Comment fonctionne le navigateur isolé →"
+    },
+    "cta": {
+      "title": "Donnez <w>une seule URL</w> à vos agents.",
+      "alt": "Claude Code, Codex et Cursor se branchent tous sur la même URL de passerelle.",
+      "start": "Créer une passerelle",
+      "note": "Gratuit pour commencer, sans carte bancaire."
+    }
+  },
+  "vaultPage": {
+    "meta": {
+      "title": "Coffre-fort pour les secrets et identifiants des agents IA",
+      "description": "Un coffre pour les secrets de vos agents IA : chiffrés en AES-256-GCM, en écriture seule, ajoutés à chaque appel par la passerelle. L’agent n’a jamais la clé."
+    },
+    "hero": {
+      "tag": "Coffre et sécurité",
+      "title": "Vos clés restent au <w>coffre</w>.",
+      "lead": "Une passerelle détient les identifiants de vos bases de données et de vos comptes SaaS : votre agent appelle des outils et ne détient jamais une clé.",
+      "start": "Essayer gratuitement",
+      "report": "Signaler une vulnérabilité",
+      "legendCall": "un appel, sans clé",
+      "legendKey": "le coffre a ajouté la clé"
+    },
+    "flow": {
+      "tag": "Visibilité",
+      "title": "L’agent appelle des outils. Il ne détient <w>jamais</w> les clés.",
+      "agent": {
+        "alt": "Claude Code, Codex et Cursor",
+        "title": "Votre agent",
+        "body": "Appelle un outil"
+      },
+      "toExorails": "L’appel part vers Exorails sans clé, le résultat revient à l’agent",
+      "call": "appel",
+      "result": "résultat",
+      "exorails": {
+        "title": "Exorails",
+        "body": "Vérifie l’accès, ajoute la clé pour cet appel seulement"
+      },
+      "toSystems": "Exorails envoie la requête avec la clé, le résultat revient à Exorails",
+      "request": "requête",
+      "systems": {
+        "alt": "Postgres, GitHub et Gmail",
+        "title": "Vos systèmes",
+        "body": "Reçoivent une requête authentifiée"
+      },
+      "sees": {
+        "title": "L’agent voit",
+        "items": {
+          "0": "<b>Les outils de ses passerelles</b>, avec leurs noms et leurs schémas",
+          "1": "<b>Les résultats de ses appels</b>",
+          "2": "<b>Des erreurs propres</b>, sans adresse distante ni identifiant"
+        }
+      },
+      "nobody": {
+        "title": "Personne ne voit",
+        "items": {
+          "0": "<b>La valeur des secrets, des autorisations OAuth ou des chaînes de connexion</b>, pas même les admins",
+          "1": "<b>Les arguments et les résultats des appels</b>, qui ne sont pas stockés sauf si un admin active la journalisation des arguments"
+        }
+      }
+    },
+    "storage": {
+      "tag": "Stockage",
+      "title": "Chiffré, en <w>écriture seule</w>, une clé par passerelle.",
+      "encrypted": {
+        "title": "Chiffré",
+        "body": "Les secrets sont chiffrés en AES-256-GCM, et chaque passerelle a sa propre clé de données.",
+        "alt": "Ce qui est stocké : des données brouillées, jamais le secret lui-même"
+      },
+      "writeOnly": {
+        "title": "En écriture seule",
+        "body": "Un secret est collé une fois et déchiffré seulement pour l’appel qui en a besoin ; le renouveler le remplace, il n’y a pas de lecture.",
+        "alt": "Un secret est saisi, enregistré, puis affiché seulement sous forme de carrés masqués",
+        "save": "Enregistrer",
+        "saved": "Enregistré"
+      },
+      "logs": {
+        "title": "Des journaux sans contenu",
+        "body": "Le journal des appels garde l’outil, la personne, l’agent, le statut et la latence.",
+        "alt": "Une ligne du journal des appels : statut, outil, agent et latence, sans arguments ni résultats"
+      }
+    },
+    "isolation": {
+      "tag": "Isolation et réseau",
+      "title": "Ce qu’il sépare, et ce qu’il peut <w>atteindre</w>.",
+      "tenant": {
+        "title": "Un locataire par entreprise",
+        "body": "Chaque entreprise est un locataire séparé, et chaque passerelle a sa propre clé de données. Le trafic est chiffré en TLS.",
+        "alt": "La passerelle, le coffre et les journaux, séparés pour chaque entreprise",
+        "yours": "À vous"
+      },
+      "guard": {
+        "title": "Appels surveillés",
+        "body": "Les serveurs distants sont en https uniquement, et les plages d’adresses privées sont refusées. Les systèmes de votre réseau sont joints par Exorails Connect, un tunnel sortant sans rien qui écoute de votre côté.",
+        "alt": "Un appel vers une adresse privée est arrêté à la barrière ; un appel https passe"
+      }
+    },
+    "cta": {
+      "title": "Conçu pour que l’agent ne détienne <w>jamais</w> une clé.",
+      "start": "Essayer gratuitement",
+      "note": "Sans carte bancaire."
+    }
+  },
+  "plans": {
+    "toggle": {
+      "monthly": "Mensuel",
+      "yearly": "Annuel, deux mois offerts"
+    },
+    "currency": "Devise",
+    "period": "Rythme de facturation",
+    "unit": {
+      "monthly": "par mois",
+      "yearly": "par mois, facturé à l’année",
+      "seats": ", {n} sièges"
+    },
+    "tagline": {
+      "free": "Pour essayer, ou pour un projet perso.",
+      "pro": "Plusieurs projets, plusieurs agents, une personne.",
+      "team": "Une équipe qui partage ses passerelles.",
+      "enterprise": "Votre infrastructure, ou une passerelle rien que pour vous."
+    },
+    "usage": {
+      "throttled": "{calls} appels par mois, puis pause jusqu’au mois suivant",
+      "overage": "{calls} appels inclus, puis {money} par tranche de {block}",
+      "included": "{calls} appels inclus",
+      "unpriced": "Des appels inclus chaque mois"
+    },
+    "items": {
+      "gateways": "{n, plural, one {# passerelle} other {# passerelles}}",
+      "gatewaysUnlimited": "Passerelles illimitées",
+      "tools": "{n} outils chacune",
+      "toolsUnlimited": "outils illimités",
+      "skills": "{n} skills par passerelle",
+      "skillsUnlimited": "Skills illimités",
+      "seat": "1 siège",
+      "logDays": "Journal des appels sur {n} jours",
+      "logHours": "Journal des appels sur {n} heures",
+      "spendCap": "Plafond de dépense",
+      "email": "Support par e-mail",
+      "sharing": "Passerelles partagées, une URL par personne",
+      "sso": "SSO, rôles, revue des accès",
+      "audit": "Journal d’audit sur {n} jours",
+      "auditPlain": "Journal d’audit",
+      "extraSeat": "{money} par siège supplémentaire",
+      "catalogue": "Tous les connecteurs et tout le catalogue",
+      "vault": "Secrets au coffre",
+      "browserAddon": "Navigateur isolé en option (+{money}/mois)",
+      "browserTeam": "Navigateur isolé inclus (personnel et partagé)"
+    },
+    "free": {
+      "tag": "Sans carte",
+      "cta": "Créer une passerelle"
+    },
+    "pro": {
+      "cta": "Commencer avec Pro"
+    },
+    "team": {
+      "cta": "Commencer avec Team"
+    },
+    "enterprise": {
+      "price": "Parlons-en",
+      "unit": "contrat annuel",
+      "usage": "Appels illimités",
+      "items": {
+        "hosting": "Auto-hébergé ou passerelle dédiée",
+        "network": "Sièges et appels au contrat",
+        "retention": "Rétention et résidence des données sur mesure",
+        "sla": "SLA à 99,9 %, canal de support partagé"
+      },
+      "cta": "Parlons-en"
+    },
+    "note": "Prix en {cur}, hors TVA ; les mêmes montants en USD et en EUR. Les dépassements sont facturés par tranche entamée, chaque mois, quel que soit le rythme de facturation.",
+    "unpriced": "Les prix n’ont pas pu être chargés pour l’instant. Ils sont affichés dans la console avant tout paiement.",
+    "calculator": {
+      "perMonth": "par mois",
+      "billedYearly": ", facturé à l’année",
+      "annualContract": "contrat annuel",
+      "quote": "Sur devis",
+      "quoted": "sur devis",
+      "unlimited": "illimités",
+      "selfHostedLine": "Passerelle auto-hébergée ou dédiée",
+      "callsLine": "{n} appels",
+      "seatsLine": "{n, plural, one {# siège} other {# sièges}}",
+      "entNoteVolume": "Au-delà de 5 M d’appels par mois, un contrat forfaitaire coûte moins cher que les dépassements. Nous le chiffrons avec vous.",
+      "entNote": "Tourne dans votre réseau ou sur une passerelle rien que pour vous. Le même logiciel, à vos conditions.",
+      "talk": "Parlons-en",
+      "teamBase": "Base Team, {n} sièges",
+      "extraSeats": "{n, plural, one {# siège supplémentaire} other {# sièges supplémentaires}}",
+      "callsIncluded": "{n} appels, {inc} inclus",
+      "included": "inclus",
+      "teamNote": "Passerelles partagées, une URL par personne, SSO, rôles et revue des accès.",
+      "startTeam": "Commencer avec Team",
+      "within": "dans les {n} inclus",
+      "freeLimits": "{envs} passerelles, {tools} outils chacune",
+      "freeNote": "Au-delà de {n} appels, la passerelle répond 429 jusqu’au mois suivant. Rien n’est facturé.",
+      "startFree": "Créer une passerelle",
+      "proBase": "Base Pro",
+      "proNoteCap": "Fixez un plafond de dépense à {money} et la passerelle s’arrête là au lieu de facturer davantage.",
+      "proNote": "Passerelles et outils illimités. Les dépassements ne commencent qu’au-delà de {n} appels.",
+      "startPro": "Commencer avec Pro",
+      "callsLabel": "Appels par mois",
+      "seatsLabel": "Sièges",
+      "seatsHint": "Les personnes qui gèrent ou utilisent les passerelles, pas les agents.",
+      "fewer": "Moins de sièges",
+      "more": "Plus de sièges",
+      "optSharing": "Partager des passerelles en équipe",
+      "optSelfHosted": "Auto-hébergé ou dédié",
+      "recommended": "Recommandé"
+    }
+  },
+  "pricingPage": {
+    "meta": {
+      "title": "Tarifs de la passerelle MCP : gratuit, puis à l’appel",
+      "description": "Tarifs de la passerelle MCP : gratuit au départ, puis vous payez les appels d’outils. Pro pour un développeur, Team pour partager, Enterprise sur vos serveurs."
+    },
+    "tag": "Tarifs",
+    "title": "<l>Commencez gratuitement.</l> <l>Payez les <w>appels</w>.</l>",
+    "lead": "Chaque offre a tous les connecteurs, le catalogue, le coffre et le réseau privé ; les offres diffèrent par les appels, le partage et le support.",
+    "plans": "Offres",
+    "meter": {
+      "alt": "Les appels arrivent un par un sur un rail et remplissent une jauge de dix cases. Quand la jauge est pleine, elle se vide et recommence.",
+      "calls": "Appels",
+      "month": "Ce mois-ci"
+    },
+    "estimate": "Estimation",
+    "estimateTitle": "Estimez votre <w>facture</w>.",
+    "compareTitle": "Comparez les <w>offres</w>",
+    "compare": {
+      "label": "Comparatif des offres",
+      "feature": "Fonctionnalité",
+      "included": "Inclus",
+      "notIncluded": "Non inclus",
+      "browserAddon": "En option (+{money}/mois, {hours}h/mois)",
+      "browserTeam": "Inclus ({hours}h/mois, personnel et partagé)",
+      "browserUnlimited": "Inclus (illimité)",
+      "notApplicable": "Sans objet",
+      "groups": {
+        "gateways": "Passerelles",
+        "team": "Équipe",
+        "security": "Sécurité et données",
+        "support": "Support et hébergement"
+      },
+      "rows": {
+        "calls": "Appels inclus par mois",
+        "overage": "Au-delà des appels inclus",
+        "gateways": "Passerelles",
+        "tools": "Outils par passerelle",
+        "skills": "Skills par passerelle",
+        "catalogue": "Catalogue, registre MCP, connecteurs intégrés",
+        "connect": "Réseau privé (Exorails Connect)",
+        "browser": "Navigateur isolé",
+        "seats": "Sièges",
+        "sharing": "Passerelles partagées, une URL par personne",
+        "sso": "Authentification unique imposée",
+        "review": "Revue des accès",
+        "vault": "Coffre à secrets",
+        "policies": "Connexion OAuth, durée de vie des clés, IP autorisées",
+        "log": "Journal des appels",
+        "audit": "Journal d’audit",
+        "spendCap": "Plafond de dépense",
+        "email": "Support par e-mail",
+        "selfHosted": "Auto-hébergé ou dédié",
+        "sla": "SLA à 99,9 %"
+      },
+      "unlimited": "Illimité",
+      "custom": "Sur mesure",
+      "perBlock": "{money} par tranche de {n}",
+      "paused": "En pause jusqu’au mois suivant",
+      "seatsPlus": "{n}, puis {money} chacun",
+      "days": "{n} jours",
+      "hours": "{n} heures"
+    },
+    "agents": {
+      "tag": "Agents cloud",
+      "badge": "Bientôt",
+      "badgeOpen": "Disponible",
+      "title": "Une machine cloud pour votre agent, à partir de <w>{price}</w>.",
+      "titlePlain": "Une <w>machine</w> cloud pour votre agent.",
+      "lead": "Louée au mois, un abonnement par agent, TTC.",
+      "note": "Le même montant en USD ou en EUR. Vos abonnements Claude, ChatGPT et Google sont facturés par leurs fournisseurs.",
+      "unpriced": "Les prix n’ont pas pu être chargés pour l’instant. Ils sont affichés dans la console avant tout paiement.",
+      "rent": "Louer un agent",
+      "waitlist": "Prévenez-moi à l’ouverture",
+      "link": "Voir les agents cloud"
+    },
+    "questions": "Questions",
+    "faq": {
+      "0": {
+        "q": "Qu’est-ce qui compte comme un appel ?",
+        "a": "Un appel d’outil qui s’est réellement exécuté. Lister les outils, la découverte et les connexions refusées sont gratuits."
+      },
+      "1": {
+        "q": "Que se passe-t-il sur Free au-delà des appels inclus ?",
+        "a": "La passerelle se met en pause jusqu’au mois suivant, et rien n’est jamais facturé. Changez d’offre à tout moment et les appels reprennent aussitôt."
+      },
+      "2": {
+        "q": "Comment les dépassements sont-ils facturés ?",
+        "a": "Par tranche entamée de {block} appels, chaque mois. Un plafond de dépense arrête la passerelle à la place.",
+        "aPlain": "Par tranche d’appels entamée, chaque mois. Un plafond de dépense arrête la passerelle à la place."
+      },
+      "3": {
+        "q": "USD ou EUR ?",
+        "a": "Au choix, au moment du paiement : les montants sont les mêmes."
+      },
+      "4": {
+        "q": "Puis-je changer d’offre ?",
+        "a": "À tout moment, depuis Facturation dans la console. Les passerelles, les URL et les secrets restent tels quels."
+      },
+      "5": {
+        "q": "Les agents cloud demandent-ils une offre de passerelle ?",
+        "a": "Ils sont facturés à part. Leurs appels comptent dans votre offre de passerelle, comme ceux de n’importe quel agent."
+      },
+      "6": {
+        "q": "Comment résilier un agent cloud ?",
+        "a": "Depuis sa page dans la console, à tout moment : il tourne jusqu’à la fin du mois payé, puis la machine est effacée."
+      },
+      "7": {
+        "q": "Comment fonctionne le navigateur isolé ?",
+        "a": "Chaque passerelle peut disposer d’un navigateur Chromium isolé. Connectez-vous visuellement une fois (SSO et 2FA compris) pendant que les agents se mettent en pause, puis vos agents naviguent via 13 outils MCP sémantiques. Après 15 minutes d’inactivité, les onglets et sessions passent en veille chiffrés en AES-256-GCM à 0 RAM."
+      }
+    },
+    "cta": {
+      "title": "Créez votre <w>première</w> passerelle.",
+      "start": "Essayer gratuitement",
+      "note": "Gratuit pour commencer, sans carte bancaire."
+    }
+  },
+  "securityPage": {
+    "meta": {
+      "title": "Sécurité : ce qu’Exorails stocke, ce que voit votre agent",
+      "description": "Ce qu’Exorails stocke, ce que voit l’agent, ce qui n’arrive jamais : chiffrement, appels sortants surveillés, accès par passerelle, signalement d’une faille."
+    },
+    "tag": "Sécurité",
+    "title": "<l>Ce que nous stockons.</l> <l>Ce que voit votre <w>agent</w>.</l>",
+    "lead": "Une passerelle détient les identifiants de vos bases de données et de vos comptes SaaS : elle doit être la partie la plus soignée de votre infrastructure. Cette page dit exactement ce qu’Exorails stocke, ce que l’agent voit, ce qui n’arrive jamais, et comment signaler une vulnérabilité.",
+    "reviewed": "Dernière revue en octobre 2026.",
+    "report": "Signaler une vulnérabilité",
+    "flow": {
+      "label": "Ce que voit l’agent",
+      "title": "L’agent appelle des outils. Il ne détient jamais les <w>clés</w>.",
+      "agent": {
+        "eyebrow": "Votre agent",
+        "title": "Appelle un outil",
+        "body": "Claude Code, Codex, Cursor… connecté avec OAuth ou un jeton, au nom d’une personne."
+      },
+      "gateway": {
+        "eyebrow": "Exorails",
+        "title": "Vérifie l’accès, ajoute l’identifiant",
+        "body": "Retrouve la passerelle et la personne à partir du jeton, vérifie la liste d’accès et les IP autorisées, déchiffre l’identifiant pour cet appel seulement, et transmet l’appel."
+      },
+      "systems": {
+        "eyebrow": "Vos systèmes",
+        "title": "Bases de données, SaaS, API internes",
+        "body": "Reçoivent une requête authentifiée : le compte partagé qu’un admin a autorisé, ou le propre compte de la personne qui appelle pour le mail et les agendas."
+      },
+      "arrows": {
+        "call": "appel",
+        "request": "requête",
+        "result": "résultat"
+      },
+      "sees": {
+        "title": "L’agent voit",
+        "items": {
+          "0": "Les outils des passerelles qui lui ont été données, avec leurs noms et leurs schémas",
+          "1": "Les résultats des appels qu’il fait",
+          "2": "Des erreurs propres : aucune adresse distante, aucun identifiant"
+        }
+      },
+      "nobody": {
+        "title": "Personne ne voit",
+        "items": {
+          "0": "La valeur des secrets, des autorisations OAuth ou des chaînes de connexion, pas même les admins",
+          "1": "Les adresses des serveurs distants : descriptions d’outils et erreurs sont nettoyées avant de partir",
+          "2": "Les arguments et les résultats des appels : non stockés, sauf si un admin active la journalisation des arguments, et alors masqués"
+        }
+      }
+    },
+    "hosting": {
+      "label": "Hébergement",
+      "title": "Géré par nous, ou dans votre propre <w>datacenter</w>.",
+      "cloud": {
+        "eyebrow": "Cloud géré",
+        "title": "Géré par Exorails",
+        "body": "Passerelle, API, coffre et journaux tournent sur nos serveurs. Les sauvegardes sont conservées sur ces serveurs et, chiffrées avant de les quitter, sur un autre site. Exorails n’exécute aucun modèle d’IA : les résultats des outils repartent vers l’agent qui a appelé."
+      },
+      "self": {
+        "eyebrow": "Auto-hébergé",
+        "title": "Votre réseau, vos règles",
+        "body": "Le même logiciel, installé dans votre datacenter ou votre cloud privé, avec l’offre Enterprise. Les mises à jour arrivent sous forme d’images que vous appliquez à votre rythme."
+      },
+      "cards": {
+        "0": {
+          "title": "Chiffrement",
+          "body": "Chiffré en transit (TLS) entre vos agents et Cloudflare, et entre Cloudflare et nos serveurs ; dans le serveur, les services se parlent sur un réseau privé. Identifiants et autorisations OAuth sont chiffrés en AES-256-GCM, une clé de données par passerelle, elle-même protégée par une clé maîtresse conservée hors de la base de données et de ses sauvegardes."
+        },
+        "1": {
+          "title": "Identifiants au coffre",
+          "body": "Collés une fois, déchiffrés seulement pour l’appel qui en a besoin, puis oubliés. Aucun écran ni aucune API ne renvoie jamais une valeur ; renouveler la remplace, il n’y a pas de lecture."
+        },
+        "2": {
+          "title": "Des journaux sans contenu",
+          "body": "Le journal des appels garde l’outil, la personne, l’agent, le statut et la latence, aussi longtemps que votre offre le prévoit. Arguments et résultats ne sont pas stockés, sauf si la journalisation des arguments est activée, et alors seulement après passage d’un masqueur de secrets."
+        },
+        "3": {
+          "title": "Isolation",
+          "body": "Chaque entreprise est un locataire séparé et chaque passerelle a sa propre clé de données : un identifiant ne sert que la passerelle où il a été ajouté."
+        }
+      }
+    },
+    "network": {
+      "label": "Réseau",
+      "outbound": {
+        "title": "Appels sortants surveillés",
+        "body": "Les serveurs distants sont en https uniquement. Chaque connexion passe par un garde qui refuse les plages d’adresses privées et internes et revérifie chaque redirection : une passerelle ne peut pas être retournée contre notre réseau ni contre le vôtre."
+      },
+      "private": {
+        "title": "Réseaux privés, en sortie seulement",
+        "body": "Exorails Connect ouvre un tunnel sortant depuis une machine que vous gérez ; rien n’écoute de votre côté. Seules les routes que vous déclarez sont joignables, et le TLS des bases de données reste de bout en bout : l’agent relaie des octets chiffrés et ne voit jamais un identifiant."
+      },
+      "cases": {
+        "0": {
+          "title": "Quelqu’un part",
+          "body": "Retirez-le de l’entreprise. Ses URL et ses connexions OAuth s’arrêtent dans la minute, et les comptes qu’il avait connectés pour lui-même sont oubliés."
+        },
+        "1": {
+          "title": "Un identifiant fuit chez un fournisseur",
+          "body": "Renouvelez-le dans le coffre. Chaque outil qui l’utilise suit. Personne n’a d’agent à reconfigurer."
+        },
+        "2": {
+          "title": "Une URL fuit",
+          "body": "Renouvelez-la : l’ancien jeton s’arrête aussitôt. Fixez une durée de vie et les adresses IP autorisées pour que la suivante vaille moins."
+        }
+      },
+      "browser": {
+        "title": "Navigateurs isolés en bac à sable",
+        "body": "Chaque navigateur actif tourne dans un conteneur durci, non-root et en lecture seule, dont tout le trafic sortant passe par un proxy anti-SSRF avec liste blanche ou noire de domaines en option. L’affichage en direct utilise une origine séparée et des jetons à usage unique de cinq minutes, met en pause les agents MCP quand vous avez la main, et sauvegarde les sessions en veille chiffrées en AES-256-GCM avec une clé par profil — effacées immédiatement en cas de réinitialisation ou de départ d’un membre."
+      }
+    },
+    "identity": {
+      "label": "Identité",
+      "cards": {
+        "0": {
+          "title": "Authentification unique",
+          "body": "Avec Team et Enterprise, les propriétaires peuvent imposer la connexion avec Google (éventuellement d’un seul domaine Workspace), Microsoft ou GitHub (éventuellement d’une seule organisation). Les mots de passe, quand il y en a, sont hachés avec Argon2id."
+        },
+        "1": {
+          "title": "Rôles",
+          "body": "Propriétaire, admin, membre. Les membres utilisent les passerelles partagées avec eux ; les admins configurent les passerelles, les outils et les accès ; seuls les propriétaires touchent à la facturation et aux suppressions."
+        },
+        "2": {
+          "title": "Revue des accès",
+          "body": "Une seule liste de chaque URL détenue dans l’entreprise, avec son détenteur, sa passerelle et sa dernière utilisation. Révocation depuis la liste."
+        },
+        "3": {
+          "title": "Une URL par personne",
+          "body": "Une URL ou une connexion OAuth vaut pour une personne et une passerelle. La renouveler ne touche personne d’autre."
+        }
+      }
+    },
+    "compliance": {
+      "label": "Conformité",
+      "items": {
+        "0": {
+          "title": "RGPD",
+          "body": "Un accord de traitement des données dans chaque offre, intégré aux Conditions ; les sous-traitants listés dans la documentation et annoncés aux propriétaires 30 jours à l’avance. Exorails agit comme sous-traitant ; votre entreprise reste responsable du traitement."
+        },
+        "1": {
+          "title": "Fournisseurs d’IA",
+          "body": "Exorails n’exécute aucun modèle et ne lui envoie rien. Les fournisseurs de vos agents reçoivent les résultats d’outils que vous demandez, selon vos propres accords avec eux."
+        },
+        "2": {
+          "title": "Certifications",
+          "body": "SOC 2 est prévu. D’ici là, l’édition auto-hébergée tourne chez l’hébergeur de votre choix."
+        },
+        "3": {
+          "title": "Divulgation responsable",
+          "body": "Signalez via la page contact ou à security@exorails.net. Nous accusons réception sous deux jours ouvrés et publions les correctifs dans les nouveautés."
+        }
+      }
+    },
+    "cta": {
+      "title": "Vos clés, vos <w>règles</w>.",
+      "start": "Essayer gratuitement",
+      "pricing": "Auto-hébergé et Enterprise"
+    }
+  },
+  "clientTabs": {
+    "label": "Choisissez votre client MCP",
+    "terminal": "Terminal"
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contacter Exorails : Enterprise, passerelle auto-hébergée",
+      "description": "Parlons d’Enterprise : passerelles MCP auto-hébergées ou dédiées, SLA, rétention sur mesure, résidence des données. Réponse sous deux jours ouvrés."
+    },
+    "title": "<w>Parlons</w>-en.",
+    "lead": "Enterprise, c’est une conversation : passerelles auto-hébergées ou dédiées, un SLA, une rétention sur mesure et la résidence des données. Dites-nous ce que vous faites tourner et nous revenons vers vous sous deux jours ouvrés.",
+    "preferEmail": "Vous préférez l’e-mail ?",
+    "securityReports": "Les signalements de sécurité vont à",
+    "form": {
+      "received": "Bien reçu",
+      "thanksNamed": "Merci, {name}.",
+      "thanks": "Merci.",
+      "back": "Nous revenons vers {email} sous deux jours ouvrés avec une proposition et les questions qu’il nous reste.",
+      "name": "Nom",
+      "email": "E-mail professionnel",
+      "company": "Entreprise",
+      "people": "Personnes qui l’utiliseront",
+      "sizes": {
+        "under50": "moins de 50",
+        "50to200": "50 à 200",
+        "200to1000": "200 à 1 000",
+        "1000to5000": "1 000 à 5 000",
+        "over5000": "plus de 5 000"
+      },
+      "needs": "Ce dont vous avez besoin",
+      "needOptions": {
+        "selfHosted": "Passerelle auto-hébergée ou dédiée",
+        "sla": "SLA et canal de support partagé",
+        "residency": "Résidence des données ou rétention sur mesure",
+        "agents": "Agents cloud, à leur ouverture"
+      },
+      "else": "Autre chose",
+      "elsePlaceholder": "Quels outils, quels agents, combien de personnes.",
+      "sending": "Envoi…",
+      "send": "Envoyer",
+      "answer": "Nous répondons sous deux jours ouvrés."
+    },
+    "eyebrow": "Enterprise"
+  },
+  "statusPage": {
+    "meta": {
+      "title": "État de la passerelle MCP Exorails, de l’API, de la console",
+      "description": "État actuel de la passerelle, de l’API, de la console et de la facturation Exorails, composant par composant, avec les incidents récents et leurs mises à jour."
+    },
+    "eyebrow": "Statut",
+    "normal": "Tous les systèmes fonctionnent.",
+    "degraded": "Performances dégradées.",
+    "unavailable": "Statut indisponible.",
+    "components": {
+      "gateway": "Passerelle",
+      "api": "API",
+      "dashboard": "Console",
+      "billing": "Facturation"
+    },
+    "affected": "affecté",
+    "operational": "opérationnel",
+    "incidents": "Incidents",
+    "none": "Aucun incident enregistré."
+  },
+  "changelogPage": {
+    "meta": {
+      "title": "Nouveautés : ce qui change dans la passerelle MCP Exorails",
+      "description": "Les nouveautés d’Exorails, de la plus récente à la plus ancienne : versions, correctifs et notes de sécurité de la passerelle MCP, du coffre et de la console."
+    },
+    "eyebrow": "Nouveautés",
+    "title": "Ce qui a changé.",
+    "lede": "Versions, correctifs et notes de sécurité, les plus récents d’abord.",
+    "empty": "Les premières entrées arrivent avec le lancement public."
+  },
+  "notFound": {
+    "meta": {
+      "title": "Page introuvable",
+      "description": "Il n’y a rien à cette adresse. Revenez à l’accueil d’Exorails, lisez la documentation ou ouvrez la console."
+    },
+    "tag": "Erreur 404",
+    "title": "Cette page a quitté le <w>rail</w>.",
+    "lead": "Il n’y a rien à cette adresse : la page a peut-être été déplacée, ou le lien est mal écrit.",
+    "home": "Retour à l’accueil",
+    "docs": "Lire la documentation",
+    "console": "Ouvrir la console",
+    "backToConsole": "Retour à la console",
+    "site": "Site Exorails"
+  },
+  "auth": {
+    "social": {
+      "or": "ou",
+      "continue": "Continuer avec {provider}"
+    },
+    "login": {
+      "eyebrow": "Connexion",
+      "magicEyebrow": "Lien de connexion",
+      "checkInbox": "Regardez votre boîte de réception.",
+      "linkSentBefore": "Si",
+      "linkSentAfter": "a un compte, un lien de connexion est en route. Il expire dans 15 minutes.",
+      "differentEmail": "Utiliser une autre adresse",
+      "email": "E-mail",
+      "password": "Mot de passe",
+      "forgot": "Oublié ?",
+      "passwordPlaceholder": "Votre mot de passe",
+      "validEmail": "Entrez une adresse e-mail valide.",
+      "enterPassword": "Entrez votre mot de passe.",
+      "sendLink": "M’envoyer un lien",
+      "logIn": "Se connecter",
+      "usePassword": "Utiliser un mot de passe",
+      "emailLink": "Recevoir un lien par e-mail",
+      "noAccount": "Pas encore de compte ?",
+      "createOne": "Créer un compte"
+    },
+    "register": {
+      "eyebrow": "Créer un compte",
+      "enterName": "Entrez votre nom.",
+      "validEmail": "Entrez une adresse e-mail valide.",
+      "passwordLength": "Utilisez au moins 8 caractères.",
+      "yourName": "Votre nom",
+      "company": "Entreprise (facultatif)",
+      "password": "Mot de passe",
+      "passwordPlaceholder": "8 caractères ou plus",
+      "create": "Créer le compte",
+      "terms": "En continuant, vous acceptez les <terms>Conditions</terms> et la <privacy>Politique de confidentialité</privacy>.",
+      "haveAccount": "Déjà un compte ?",
+      "logIn": "Se connecter",
+      "email": "E-mail",
+      "namePlaceholder": "Léa Marchand",
+      "companyPlaceholder": "Acme (facultatif)",
+      "emailPlaceholder": "lea@acme.fr"
+    },
+    "token": {
+      "incomplete": "Ce lien est incomplet.",
+      "back": "Retour à la connexion"
+    },
+    "reset": {
+      "newPassword": "Nouveau mot de passe",
+      "password": "Mot de passe",
+      "passwordPlaceholder": "8 caractères ou plus",
+      "saveLogin": "Enregistrer et se connecter",
+      "resetEyebrow": "Réinitialisation",
+      "checkInbox": "Regardez votre boîte de réception.",
+      "resetSent": "Si {email} a un compte, un lien de réinitialisation est en route. Il expire dans 15 minutes.",
+      "resetTitle": "Réinitialiser le mot de passe",
+      "email": "E-mail",
+      "emailMeLink": "M’envoyer un lien",
+      "back": "Retour à la connexion"
+    },
+    "totp": {
+      "eyebrow": "Authentification à deux facteurs",
+      "code": "Code de l’application",
+      "hint": "Les six chiffres de votre application d’authentification.",
+      "continue": "Continuer"
+    },
+    "pages": {
+      "login": {
+        "meta": "Connexion",
+        "title": "Bon retour.",
+        "body": "Connectez-vous pour gérer vos passerelles, ou pour obtenir votre propre URL de celles qui sont partagées avec vous."
+      },
+      "totp": {
+        "meta": "Authentification à deux facteurs",
+        "title": "Une dernière étape.",
+        "body": "Ce compte utilise l’authentification à deux facteurs. Entrez le code de votre application d’authentification."
+      },
+      "register": {
+        "meta": "Créer votre compte",
+        "title": "Créez votre première passerelle.",
+        "body": "Un compte, puis une passerelle : ajoutez ses outils et collez son URL dans votre agent. Sans carte bancaire."
+      },
+      "reset": {
+        "meta": "Réinitialiser votre mot de passe",
+        "title": "Nouveau mot de passe.",
+        "body": "Nous vous envoyons un lien par e-mail. Il expire dans 15 minutes et vous connecte une fois le mot de passe défini."
+      },
+      "verify": {
+        "title": "Presque fini.",
+        "body": "Confirmation de votre adresse e-mail.",
+        "eyebrow": "Confirmation d’e-mail",
+        "working": "Confirmation…",
+        "failed": "Ce lien de confirmation n’a pas fonctionné."
+      },
+      "magic": {
+        "title": "Bon retour.",
+        "body": "Connexion depuis le lien.",
+        "eyebrow": "Lien de connexion",
+        "working": "Connexion…",
+        "failed": "Ce lien n’a pas fonctionné."
+      },
+      "invite": {
+        "title": "Rejoignez l’équipe.",
+        "body": "Accepter l’invitation vous donne accès aux passerelles que votre entreprise partage avec vous.",
+        "eyebrow": "Invitation",
+        "working": "Adhésion…",
+        "failed": "Cette invitation n’a pas fonctionné."
+      }
+    },
+    "consent": {
+      "meta": "Autoriser un agent",
+      "title": "Un agent demande l’accès.",
+      "body": "Approuver donne à ce client son propre accès à une passerelle : il voit les outils, jamais les clés. Révoquez-le à tout moment depuis la revue des accès ou en renouvelant.",
+      "eyebrow": "Autorisation",
+      "cannot": "Cette demande ne peut pas aboutir.",
+      "unknown": "Le client est inconnu ou le lien est incomplet. Recommencez depuis l’agent.",
+      "let": "Laisser <client>{name}</client> utiliser une passerelle ?",
+      "explain": "Le client recevra un jeton d’accès pour la passerelle choisie et sera redirigé vers <h>{host}</h>. Il ne voit jamais vos secrets.",
+      "callback": "son adresse de retour",
+      "none": "Aucune passerelle nommée <s>{slug}</s> dans vos entreprises. Créez-la d’abord dans la console, puis réessayez depuis l’agent.",
+      "assistant": "Passerelle",
+      "authorize": "Autoriser",
+      "deny": "Refuser",
+      "footer": "client {kind} · jeton valable 24 h, renouvelé automatiquement",
+      "cimd": "vérifié par son document de métadonnées",
+      "dcr": "enregistré dynamiquement"
+    },
+    "layout": {
+      "terms": "Conditions",
+      "privacy": "Confidentialité",
+      "security": "Sécurité",
+      "signIn": "Se connecter"
+    }
+  },
+  "sidebar": {
+    "company": "Entreprise",
+    "gateways": "Passerelles",
+    "newGateway": "+ Nouvelle passerelle",
+    "agents": "Agents",
+    "members": "Membres",
+    "activity": "Activité",
+    "network": "Réseau privé",
+    "billing": "Facturation",
+    "settings": "Paramètres",
+    "staff": "Staff",
+    "logout": "Se déconnecter",
+    "usageLabel": "appels ce mois-ci",
+    "usageOf": "{n} sur {max}",
+    "roles": {
+      "owner": "Propriétaire",
+      "admin": "Admin",
+      "member": "Membre"
+    },
+    "menu": "Menu",
+    "closeMenu": "Fermer",
+    "approvals": "Approbations"
+  },
+  "gateways": {
+    "title": "Passerelles",
+    "count": "{count, plural, one {# passerelle} other {# passerelles}}",
+    "of": "sur {max}",
+    "new": "Nouvelle passerelle",
+    "strip": {
+      "title": "{n} derniers jours",
+      "all": "Toutes les passerelles",
+      "calls": "appels",
+      "errors": "erreurs",
+      "active": "{n, plural, one {passerelle active} other {passerelles actives}}"
+    },
+    "firstTitle": "Créez votre première passerelle.",
+    "firstBody": "Une passerelle par projet ou par équipe. Elle contient les outils et leurs secrets, et reçoit une seule URL à coller dans Claude Code, Codex, Cursor ou n’importe quel client MCP.",
+    "noneShared": "Aucune passerelle partagée avec vous pour l’instant.",
+    "noneSharedBody": "Un propriétaire ou un admin de votre entreprise vous ajoute à la liste d’accès d’une passerelle ; elle apparaît alors ici, avec votre propre URL.",
+    "newForm": {
+      "nameRequired": "Donnez un nom à la passerelle.",
+      "created": "Passerelle créée. Ajoutez ses outils.",
+      "eyebrow": "Nouvelle passerelle",
+      "name": "Nom",
+      "namePlaceholder": "API Acme",
+      "identifier": "Identifiant",
+      "identifierHint": "Son nom dans la console et dans l’API. L’adresse qu’utilisent les agents est distincte et opaque : elle s’affiche une fois la passerelle créée.",
+      "creating": "Création…",
+      "create": "Créer la passerelle",
+      "cancel": "Annuler",
+      "next": "Ce qu’elle contient",
+      "nextBody": "Les outils, leurs secrets, les skills et le journal des appels appartiennent tous à cette passerelle. Étape suivante : choisir des outils dans le catalogue ou ajouter votre propre serveur."
+    },
+    "cards": {
+      "people": "{n, plural, one {# personne} other {# personnes}}",
+      "wholeCompany": "toute l’entreprise",
+      "noUrl": "non partagée avec vous",
+      "paused": "En pause",
+      "live": "En service",
+      "tools": "{n, plural, one {# outil} other {# outils}}",
+      "nothing": "Aucun outil pour l’instant",
+      "credentials": "{n, plural, one {# identifiant} other {# identifiants}}",
+      "calls": "appels, 30 j",
+      "lastCall": "Dernier appel",
+      "copyUrl": "Copier l’URL de {name}"
+    }
+  },
+  "envHeader": {
+    "gateways": "Passerelles",
+    "peopleWhole": "{n, plural, one {<b>{n, number}</b> personne, toute l’entreprise} other {<b>{n, number}</b> personnes, toute l’entreprise}}",
+    "people": "{n, plural, one {<b>{n, number}</b> personne, admins compris} other {<b>{n, number}</b> personnes, admins compris}}",
+    "calls": "appels sur 30 jours",
+    "paused": "Cette passerelle est en pause ({reason}). Son URL répond 403 jusqu’à sa reprise.",
+    "suspended": "suspendue",
+    "live": "En service",
+    "pausedChip": "En pause",
+    "tabsLabel": "Sections de la passerelle",
+    "expires": "{n, plural, =0 {Votre URL expire aujourd’hui} one {Votre URL expire demain} other {Votre URL expire dans # jours}} : <link>ouvrez Connexion</link> pour changer sa durée de vie, ou renouvelez-la maintenant.",
+    "tabs": {
+      "overview": "Vue d’ensemble",
+      "tools": "Outils",
+      "credentials": "Identifiants",
+      "connect": "Connexion",
+      "access": "Accès",
+      "activity": "Activité",
+      "browser": "Navigateur",
+      "skills": "Skills",
+      "network": "Réseau privé"
+    }
+  },
+  "common": {
+    "copy": "Copier",
+    "copied": "Copié",
+    "status": {
+      "ok": "ok",
+      "needsAuth": "autorisation requise",
+      "unreachable": "injoignable",
+      "unknown": "non vérifié"
+    },
+    "secret": "Valeur masquée",
+    "scenes": {
+      "hero": "Trois agents envoient des appels sur un rail vers le coffre Exorails ; le coffre ajoute la clé et l’appel continue vers une base de données, un SaaS et un serveur ; les résultats reviennent.",
+      "vault": "Un appel entre dans le coffre sans clé et en ressort avec une clé. Le cadran tourne ; la clé ne sort jamais.",
+      "gateway": "Un agent, un rail et cinq outils au bout : les appels vont à chaque outil, tour à tour.",
+      "cloud": "Un serveur travaille sous un ciel de nuit : ses voyants clignotent, des lignes défilent sur son écran et des appels partent sur le rail."
+    }
+  },
+  "gatewayOverview": {
+    "notListed": "Vous n’êtes pas sur la liste d’accès de cette passerelle : elle n’a donc pas d’URL pour vous. Demandez à un admin de vous ajouter.",
+    "connect": "Connecter un agent",
+    "openConnect": "Ouvrir Connexion",
+    "clients": "Claude Code · Codex · Cursor · VS Code",
+    "tools": "Outils de cette passerelle",
+    "manage": "Gérer",
+    "see": "Tout voir",
+    "tool": "Outil",
+    "key": "Clé au coffre",
+    "status": "Statut",
+    "builtIn": "Exécuté par Exorails",
+    "mcpServer": "Serveur MCP",
+    "ownAccount": "Le compte de chaque personne",
+    "oauth": "Connexion OAuth",
+    "noKey": "Aucune clé",
+    "noTools": "Aucun outil pour l’instant. Rien n’apparaît dans l’agent tant que vous n’en ajoutez pas.",
+    "addTools": "Ajouter des outils",
+    "recent": "Derniers appels",
+    "all": "Tous les appels",
+    "noCalls": "Aucun appel pour l’instant. Collez l’URL dans un agent et appelez un outil.",
+    "settings": "Réglages",
+    "name": "Nom",
+    "renamed": "Renommée",
+    "saving": "Enregistrement…",
+    "rename": "Renommer",
+    "moreSettings": "Les préfixes d’outils, les délais, la politique d’accès, la durée de vie des clés et les IP autorisées sont dans <link>Connexion</link>.",
+    "deleteHelp": "Supprimer une passerelle arrête aussitôt ses URL et efface ses secrets du coffre.",
+    "writeOnly": "Les clés sont en écriture seule : aucun écran ni aucune API ne les renvoie jamais.",
+    "deleted": "Passerelle supprimée",
+    "confirmDelete": "Confirmer la suppression",
+    "delete": "Supprimer la passerelle"
+  },
+  "access": {
+    "help": "Qui peut utiliser cette passerelle. Chaque personne listée reçoit sa propre URL ou se connecte avec OAuth, et appelle ses outils en son nom ; les propriétaires et les admins le peuvent toujours.",
+    "shareTitle": "Partager cette passerelle",
+    "title": "Personnes",
+    "openedAll": "Toute l’entreprise peut utiliser cette passerelle.",
+    "openedListed": "Seules les personnes listées peuvent utiliser cette passerelle.",
+    "validEmail": "Entrez une adresse e-mail valide.",
+    "added": "Ajouté. La passerelle apparaît dans sa console, avec sa propre URL.",
+    "invited": "Pas encore dans l’entreprise : une invitation à la rejoindre est partie. Partagez la passerelle avec cette personne une fois qu’elle l’a rejointe.",
+    "share": "Partager",
+    "placeholder": "collegue@acme.fr",
+    "emailLabel": "Adresse e-mail",
+    "everyone": "Toute l’entreprise peut utiliser cette passerelle",
+    "closeNote": "Les personnes qui ne sont plus sur la liste perdent l’accès aussitôt, URL et connexions OAuth comprises.",
+    "personalNote": "Les outils réglés sur le compte de chaque personne (mail, agendas, fichiers personnels) utilisent le compte de qui appelle : chacun connecte le sien depuis l’onglet Connexion.",
+    "person": "Personne",
+    "role": "Rôle",
+    "roles": {
+      "owner": "Propriétaire",
+      "admin": "Admin",
+      "member": "Membre"
+    },
+    "since": "Ajoutée le",
+    "you": "vous",
+    "removed": "{name} retiré(e) de {gateway}",
+    "remove": "Retirer",
+    "nobody": "Personne n’est listé pour l’instant. Partagez la passerelle avec quelqu’un, ou ouvrez-la à toute l’entreprise."
+  },
+  "connectPanel": {
+    "help": "Collez cette URL dans Claude Code, Codex, Cursor ou n’importe quel client MCP. Chaque outil de la passerelle apparaît dans l’agent, et ses identifiants restent au coffre. Chaque personne a son propre jeton pour cette URL.",
+    "notListed": "Vous n’êtes pas sur la liste d’accès de cette passerelle : elle n’a donc pas d’URL pour vous. Demandez à un admin de vous ajouter.",
+    "connectedToast": "Connecté à {name}.",
+    "gateway": "Réglages de la passerelle",
+    "saved": "Enregistré",
+    "prefix": "Préfixe des noms d’outils",
+    "prefixHint": "auto = préfixe seulement avec plusieurs serveurs",
+    "prefixAuto": "Auto",
+    "prefixAlways": "Toujours (serveur__outil)",
+    "prefixNever": "Jamais",
+    "timeout": "Délai d’appel (ms)",
+    "logArguments": "Journaliser les arguments des appels (masqués)",
+    "access": "Accès",
+    "securing": "Sécuriser l’URL",
+    "saving": "Enregistrement…",
+    "save": "Enregistrer les réglages",
+    "accounts": {
+      "title": "Vos comptes",
+      "help": "Ces outils utilisent le compte de la personne qui les appelle. Connectez le vôtre une fois : vos agents lisent alors votre mail, votre agenda ou vos fichiers, et ceux de personne d’autre.",
+      "none": "non connecté",
+      "connected": "connecté",
+      "expired": "expiré",
+      "scopes": "demande de nouvelles autorisations",
+      "missing": "non connecté",
+      "reconnect": "Reconnecter",
+      "disconnect": "Déconnecter",
+      "disconnectConfirm": "Déconnecter {account} de {gateway} ? Vos agents cessent de le lire via cette passerelle.",
+      "disconnected": "{account} déconnecté",
+      "addAnother": "Ajouter un autre compte",
+      "connect": "Connecter"
+    },
+    "dlp": {
+      "eyebrow": "DLP en sortie (masquage automatique)",
+      "help": "Analyse les réponses des outils MCP avant qu’elles n’atteignent le modèle afin de masquer ou bloquer les secrets, cartes bancaires, IBAN, e-mails ou regex personnalisées.",
+      "enable": "Activer le filtrage DLP en sortie sur cette passerelle",
+      "mode": "En cas de détection sensible",
+      "modeRedact": "Masquer les données détectées sur place",
+      "modeBlock": "Bloquer toute la réponse de l’outil",
+      "secrets": "Secrets, clés API, JWT et clés privées",
+      "creditCards": "Cartes bancaires (vérification Luhn)",
+      "ibans": "IBAN bancaires (vérification ISO 7064 Mod-97)",
+      "emails": "Adresses e-mail",
+      "custom": "Expressions régulières personnalisées (une regex RE2 par ligne)",
+      "customHint": "Jusqu’à 20 motifs RE2 temps linéaire (256 caractères max par motif)."
+    }
+  },
+  "envUrl": {
+    "title": "URL de la passerelle",
+    "copyFailed": "Copie impossible — sélectionnez le texte et copiez-le à la main.",
+    "urlCopied": "URL copiée",
+    "fullOnce": "L’URL complète n’est affichée qu’à la création ou au renouvellement. Renouvelez pour en obtenir une nouvelle.",
+    "tokenOnce": "Le jeton n’est affiché qu’à la création ou au renouvellement. Renouvelez pour en obtenir un nouveau.",
+    "tokenCopied": "Jeton copié",
+    "rotateConfirm": "Renouveler l’URL ? L’ancienne cesse de fonctionner immédiatement, sur chaque poste et agent qui la détient.",
+    "tokenRotated": "Jeton renouvelé. L’ancien jeton ne fonctionne plus.",
+    "urlRotated": "URL renouvelée. L’ancienne URL ne fonctionne plus.",
+    "hashed": "Le jeton est stocké haché : l’URL complète n’est affichée qu’une fois, à la création ou au renouvellement. Renouvelez pour en obtenir une nouvelle.",
+    "headerNote": "Le jeton va dans l’en-tête Authorization, jamais dans l’URL.",
+    "shownOnce": "Il n’est affiché qu’une fois, à la création ou au renouvellement.",
+    "oauthNote": "Connexion OAuth : les agents se connectent à cette URL et s’identifient avec leur compte Exorails. Il n’y a pas de jeton à copier.",
+    "copy": "Copier",
+    "copyToken": "Copier le jeton",
+    "rotating": "Renouvellement…",
+    "rotate": "Renouveler"
+  },
+  "connectAgent": {
+    "title": "Connecter un agent",
+    "modesLabel": "Comment l’agent présente le jeton",
+    "clientsLabel": "Client",
+    "modes": {
+      "oauth": {
+        "label": "Connexion",
+        "blurb": "Aucun jeton : le client ouvre le navigateur et vous vous connectez avec votre compte Exorails (2FA ou SSO). Les jetons d’accès durent 24 heures et se renouvellent automatiquement pendant 90 jours ; révoquez un client à tout moment depuis la liste des clés."
+      },
+      "header": {
+        "label": "En-tête",
+        "blurb": "Le jeton voyage dans l’en-tête Authorization. Rien de secret dans l’URL, qui peut donc être journalisée ou partagée sans risque."
+      },
+      "url": {
+        "label": "URL",
+        "blurb": "Le jeton fait partie de l’URL. Le plus rapide à coller, et le plus faible : une URL finit dans l’historique du shell, les journaux de proxy, les captures d’écran et les rapports de bug, et quiconque la lit détient tous les outils de cette passerelle."
+      }
+    },
+    "urlIsPassword": "Cette URL est un mot de passe.",
+    "switchBack": "Repassez cette passerelle en En-tête ou Connexion depuis les <link>Réglages</link> quand vous n’en avez plus besoin.",
+    "copyToken": "Copier le jeton",
+    "copyUrl": "Copier l’URL",
+    "copySnippet": "Copier l’extrait",
+    "tokenOnce": "Le jeton n’est affiché qu’une fois, à la création ou au renouvellement. Renouvelez l’URL pour en obtenir un nouveau.",
+    "policyOAuth": "La <link>politique d’accès</link> de cette passerelle exige la connexion OAuth.",
+    "policyHeader": "La <link>politique d’accès</link> de cette passerelle refuse les jetons dans l’URL.",
+    "note": "Chaque outil de cette passerelle apparaît dans l’agent. Renouveler l’URL lui donne un nouveau jeton ; l’ancien cesse de fonctionner immédiatement."
+  },
+  "authPolicy": {
+    "label": "Politique d’accès",
+    "hints": {
+      "oauth": "Connexion OAuth uniquement : chaque client s’identifie avec un compte Exorails. Aucun jeton ne peut fuir ; l’accès est par personne et révocable.",
+      "header": "Le jeton est accepté dans l’en-tête Authorization, ou un client se connecte en OAuth. Une URL portant un jeton est refusée : une URL qui fuit ne vaut rien.",
+      "url": "Accepte aussi le jeton dans l’URL. Pratique, et la plus faible des trois."
+    },
+    "options": {
+      "oauth": "Connexion uniquement (OAuth)",
+      "header": "Jeton dans un en-tête, ou connexion — recommandé",
+      "url": "Autoriser aussi le jeton dans l’URL"
+    },
+    "warnTitle": "Une URL qui porte un jeton est un mot de passe en clair.",
+    "warnBody": "Elle finit dans l’historique du shell, les journaux de proxy, les captures d’écran et les rapports de bug, et quiconque la lit détient tous les outils de cette passerelle, sans connexion ni trace de qui il est. Activez-la seulement pour un client qui ne peut pas envoyer d’en-tête, et désactivez-la ensuite.",
+    "leaving": "Les URL portant un jeton cessent de fonctionner dès l’enregistrement, sur chaque poste et agent qui en détient une. Reconnectez-les depuis le bloc Connecter un agent."
+  },
+  "keyExpiry": {
+    "label": "Durée de vie des URL",
+    "hint": "S’applique à l’URL de chaque membre de cette passerelle, comptée depuis sa création. Quand une URL expire, ouvrir la passerelle en émet automatiquement une nouvelle ; collez-la dans l’agent. Les détenteurs reçoivent un e-mail 14 et 3 jours avant.",
+    "days": "{n} jours",
+    "year": "1 an",
+    "neverOption": "Jamais",
+    "expires": "Votre URL actuelle expire le {date}",
+    "today": " (aujourd’hui).",
+    "inDays": " (dans {days, plural, one {# jour} other {# jours}}).",
+    "never": "Votre URL actuelle n’expire jamais."
+  },
+  "allowedIps": {
+    "label": "Adresses autorisées",
+    "hint": "Une IP ou un CIDR par ligne, IPv4 ou IPv6, jusqu’à 50. S’applique aux appels d’agents via l’URL de la passerelle, quel que soit le jeton ou la session OAuth ; l’adresse de sortie de votre bureau ou de votre VPN est l’entrée typique.",
+    "empty": "Vide : n’importe quelle adresse peut utiliser l’URL.",
+    "bad": "{n, plural, one {# ligne non comprise} other {# lignes non comprises}} : {lines}",
+    "ranges": "{n, plural, one {# plage} other {# plages}} · toute autre adresse est refusée (403)."
+  },
+  "tools": {
+    "closeCatalogue": "Fermer le catalogue",
+    "title": "Outils",
+    "pickOne": "Choisissez-en un dans le catalogue",
+    "notes": {
+      "probe": "Un serveur n’est ajouté qu’une fois qu’il a répondu à notre vérification.",
+      "vault": "Les identifiants vont dans le coffre de cette passerelle et servent au moment de l’appel.",
+      "readOnly": "Les connecteurs de bases de données sont en lecture seule par défaut."
+    },
+    "results": "{n, plural, one {# résultat} other {# résultats}}",
+    "firstSource": "Ajoutez le premier outil",
+    "catalogue": "Catalogue",
+    "searching": "recherche…",
+    "filterAll": "Tout",
+    "filterInternal": "Vos systèmes internes",
+    "searchPlaceholder": "Chercher parmi {curated} sélectionnés + {community} serveurs du registre",
+    "searchSimple": "Chercher dans le catalogue",
+    "verified": "vérifié",
+    "customTitle": "Serveur MCP sur mesure",
+    "customBody": "Tout système interne avec une API, enveloppé par vos développeurs.",
+    "yourServer": "Votre serveur",
+    "noMatch": "Rien ne correspond dans le catalogue. Ajoutez-le comme serveur sur mesure.",
+    "pageOf": "{from}–{to} sur {total}",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "runs": "Exécuté par Exorails",
+    "runsTitle": "Exorails exécute ce connecteur pour vous ; rien à installer ni à héberger.",
+    "mcpServer": "Serveur MCP",
+    "readOnly": "Lecture seule",
+    "tokenOrApp": "Jeton ou votre app OAuth",
+    "apiKey": "Clé API",
+    "keyIn": "Clé dans {header}",
+    "aHeader": "un en-tête",
+    "noAuth": "Sans authentification",
+    "probe": {
+      "answers": "répond · {n, plural, one {# outil} other {# outils}}",
+      "credentialAtCall": " · identifiant à l’appel",
+      "needsCredential": "répond · identifiant requis",
+      "noAnswer": "n’a pas répondu au dernier contrôle",
+      "notChecked": "pas encore vérifié"
+    },
+    "connectedToast": "Connecté à {name}. L’autorisation est dans le coffre de cette passerelle.",
+    "addedVerified": "{name} ajouté et vérifié : {n} outils.",
+    "runsForYou": " Exorails l’exécute pour vous.",
+    "keyInSecrets": " La clé est dans les identifiants de cette passerelle.",
+    "probeOk": "{name} : {n} outils",
+    "renamed": "Renommé en {name}. Les agents voient le nouveau nom à leur prochain tools/list.",
+    "removeConfirm": "Retirer {name} de cette passerelle, pour tout le monde ?",
+    "removed": "Retiré. Un secret qu’il utilisait reste jusqu’à ce que vous le supprimiez.",
+    "sshDestination": {
+      "label": "Destination",
+      "manual": "Saisir un host",
+      "private": "Choisir dans le réseau privé",
+      "search": "Rechercher une destination",
+      "host": "Host privé",
+      "empty": "Aucune destination n’est encore déclarée sur ces machines : choisissez « Autre adresse » ci-dessus, ou déclarez des destinations dans le réseau privé.",
+      "manage": "Gérer le réseau privé",
+      "hint": "Choisissez une machine et l’adresse qu’elle atteint. SSH peut utiliser un autre port que 22.",
+      "choose": "Choisissez une destination…",
+      "online": "En ligne",
+      "offline": "Hors ligne",
+      "onlineHint": "Connexion via {name}. La route sélectionnée fournit le host et le port.",
+      "offlineHint": "{name} est hors ligne. Vous pouvez enregistrer la connexion ; elle sera vérifiée au premier appel après le retour en ligne de la machine.",
+      "noResults": "Aucune destination ne correspond à votre recherche.",
+      "self": "{name} elle-même",
+      "other": "Autre adresse sur {name}…",
+      "otherHint": "{name} se connecte à cette adresse ; la route est ajoutée à la passerelle avec l’outil.",
+      "address": "Adresse sur le réseau de {name}",
+      "addressHint": "Hôte et port tels que {name} les voit, par exemple 192.168.1.20:22 (port 22 si omis).",
+      "addressInvalid": "Saisissez une adresse comme 192.168.1.20:22, db.lan ou [fd00::5]:22.",
+      "noMachine": "Aucune machine n’est encore connectée au réseau privé de cette passerelle."
+    },
+    "reach": {
+      "private": "{target} est sur un réseau privé, sans adresse publique ? Enrôlez une machine qui le voit dans l’onglet <link>Réseau privé</link>, et elle apparaîtra ici.",
+      "label": "L’atteindre depuis",
+      "gateway": "La passerelle",
+      "onceOnline": "Une fois {name} de retour en ligne, la passerelle",
+      "hintMachine": "{who} ouvre la connexion depuis {name}, via le tunnel. L’adresse ci-dessous est résolue sur le réseau de cette machine, et TLS reste de bout en bout.",
+      "hintPublic": "L’internet public : l’adresse doit répondre depuis l’adresse de sortie de la passerelle. Choisissez une machine pour atteindre une adresse privée.",
+      "publicInternet": "Internet public",
+      "offline": " · hors ligne",
+      "addressOn": "Adresse sur {name}",
+      "hintRoutes": "Une adresse déjà déclarée sur cette machine, ou une autre — elle est ajoutée comme route.",
+      "hintHostPort": "Hôte et port vus depuis cette machine, comme 10.0.1.12:5432. Cela devient une route que vous pourrez gérer ensuite.",
+      "another": "Une autre adresse…"
+    },
+    "documentation": "Documentation",
+    "website": "Site web",
+    "customTool": "Outil sur mesure",
+    "customToolBody": "Tout serveur MCP distant en Streamable HTTP ou SSE.",
+    "name": "Nom",
+    "nameHintCustom": "Nom court que voit votre agent : citez-le dans les prompts ; les outils en sont préfixés quand la passerelle a plusieurs serveurs.",
+    "nameHint": "Nom court que voit votre agent (par défaut {def}). Changez-le pour désigner ce serveur dans les prompts, comme billing-db ; les outils en sont préfixés quand la passerelle a plusieurs serveurs.",
+    "catalogueId": "l’identifiant du catalogue",
+    "runsBody": "Exorails exécute {name} pour vous : aucun serveur à installer ni à héberger. Collez votre identifiant ci-dessous ; la passerelle se connecte au moment de l’appel et l’agent ne le voit jamais.",
+    "firewall": "Si votre {name} est derrière un pare-feu, autorisez Exorails depuis <ip>{ips}</ip>.",
+    "selfHosted": "Exorails n’exécute pas ce serveur. Indiquez l’adresse https du serveur MCP {name} que vous hébergez (sa propre configuration, comme une chaîne de connexion, reste sur ce serveur). Ajoutez une clé ci-dessous seulement si votre serveur en demande une.",
+    "serverUrl": "URL du serveur",
+    "thisServer": "ce serveur",
+    "transport": "Transport",
+    "authentication": "Authentification",
+    "authNone": "Aucune",
+    "authBearer": "Jeton Bearer",
+    "authHeader": "En-tête personnalisé",
+    "optional": " (facultatif)",
+    "vaultNote": "Chaque valeur ici est stockée chiffrée dans le coffre de cette passerelle. L’agent n’en voit aucune.",
+    "secretOptionalHint": "Laissez vide pour une API publique. Sinon stocké chiffré ; l’agent ne le voit jamais.",
+    "secretHint": "Stocké chiffré dans le coffre de cette passerelle. L’agent ne le voit jamais.",
+    "connecting": "Connexion…",
+    "connectVerify": "Connecter et vérifier",
+    "cancel": "Annuler",
+    "authorization": "Autorisation",
+    "oauthBody": "{name} utilise OAuth. Vous autorisez une fois ; la passerelle garde l’autorisation dans son coffre et la renouvelle. L’agent ne la voit jamais.",
+    "authorizeWith": "Autoriser avec {name}",
+    "needsTokenBefore": "{name} n’enregistre pas les clients OAuth automatiquement. Collez un jeton personnel ou une clé API de votre compte {name}",
+    "orUse": ", ou ",
+    "useOwnApp": "utilisez votre propre app OAuth",
+    "yourApp": "Votre app OAuth",
+    "clientId": "Client id",
+    "clientSecret": "Client secret",
+    "clientSecretHint": "Stocké chiffré dans le coffre de cette passerelle.",
+    "useToken": "Utiliser un jeton",
+    "secretOptionalTitle": "Secret, facultatif",
+    "headerAndKey": "En-tête et clé",
+    "apiKeyTitle": "Clé API",
+    "headerName": "Nom de l’en-tête",
+    "secretName": "Nom du secret",
+    "value": "Valeur",
+    "valueHint": "Stocké dans les identifiants de cette passerelle. Envoyé comme {how}. Plus jamais affiché.",
+    "theHeader": "l’en-tête",
+    "tokenValue": "Valeur du jeton",
+    "probing": "Vérification…",
+    "addVerify": "Ajouter et vérifier",
+    "table": {
+      "name": "Nom",
+      "auth": "Auth",
+      "status": "Statut",
+      "save": "Enregistrer",
+      "custom": "Sur mesure",
+      "toolsCount": "{n, plural, one {# outil} other {# outils}}",
+      "via": "via {machine} → {route}",
+      "connector": "connecteur",
+      "none": "aucune",
+      "probingTitle": "Connexion au serveur et liste de ses outils",
+      "probingShort": "vérification…",
+      "connect": "Connecter",
+      "rename": "Renommer",
+      "probe": "Vérifier",
+      "remove": "Retirer",
+      "label": "Nom affiché",
+      "approvals": "Approbations"
+    },
+    "empty": "Aucun outil pour l’instant. Ouvrez le catalogue pour ajouter le premier.",
+    "oauthConnectorBody": "Exorails lit {name} via le compte que vous autorisez. Rien à installer, rien à coller : l’autorisation reste dans le coffre de cette passerelle et la passerelle la renouvelle. L’agent ne la voit jamais.",
+    "notEnabledBody": "{name} n’est pas encore activé sur cet Exorails. Demandez-nous de l’activer",
+    "notEnabled": "Pas encore activé",
+    "options": "Options",
+    "urlOAuthHint": "{name} s’autorise avec une app OAuth à vous : collez l’URL du serveur, puis",
+    "accounts": {
+      "label": "Comptes",
+      "shared": "Compte partagé",
+      "personal": "Par personne",
+      "switchPersonal": "Chaque personne connectera son propre compte {name}, et l’autorisation partagée ne sera plus utilisée. Continuer ?",
+      "switchShared": "Tout le monde utilisera un seul compte {name}, autorisé par un admin, et les connexions personnelles seront supprimées. Continuer ?",
+      "people": "{n, plural, =0 {aucun compte connecté} one {# compte connecté} other {# comptes connectés}}",
+      "connectMine": "Connecter mon compte",
+      "mine": "Votre compte : {account}",
+      "addedPersonal": "{name} ajouté. Chaque personne connecte son propre compte depuis l’onglet Connexion de la passerelle.",
+      "switched": "{name} : {mode}."
+    },
+    "oauthPersonalBody": "{name} s’utilise avec le compte de chaque personne : chacun connecte le sien depuis l’onglet Connexion de la passerelle, et un appel ne lit que le compte de la personne qui l’a fait. Rien à installer, rien à coller ; chaque autorisation reste dans le coffre de cette passerelle. Vous pouvez choisir un compte partagé à la place dans le tableau.",
+    "oauthPersonalNext": "Une fois {name} ajouté, chaque personne connecte son propre compte depuis l’onglet Connexion, vous compris.",
+    "addName": "Ajouter {name}",
+    "addAnother": "Ajouté · en ajouter un autre",
+    "anotherOne": "{name} est déjà dans cette passerelle : celui-ci sera un autre outil, avec son propre compte ou identifiant. Son nom distingue les deux pour vos agents.",
+    "addTool": "Ajouter un outil",
+    "disconnect": "Déconnecter",
+    "disconnectNamed": "Déconnecter {account}",
+    "disconnectConfirm": "Déconnecter {account} de {gateway} ? Son autorisation est supprimée du coffre de cette passerelle ; l’outil reste et attend un autre compte.",
+    "disconnected": "{account} déconnecté",
+    "approvalsSaved": "Politique d’approbation mise à jour.",
+    "approvalAllBadge": "Approbation : tous",
+    "approvalCountBadge": "Approbation : {n}",
+    "approvalEditorTitle": "Règles d’approbation humaine pour {name}",
+    "approvalTimeout": "Délai d’attente",
+    "approvalEditorHelp": "Les outils cochés mettent l’appel MCP en pause jusqu’à ce qu’un administrateur approuve ou refuse l’exécution dans Approbations (ou via alerte Slack/Discord).",
+    "approvalEveryTool": "Exiger une approbation pour tous les outils de ce serveur (*)"
+  },
+  "credentials": {
+    "intro": "Chiffrés au repos, ajoutés à la requête sortante au moment de l’appel, jamais réaffichés. Les autorisations OAuth vivent ici aussi. Pour en renouveler un, créez-le chez le fournisseur et collez-le ici avec Remplacer ; rien à reconfigurer.",
+    "introLead": "Les identifiants n’appartiennent qu’à cette passerelle.",
+    "title": "Identifiants",
+    "add": "Ajouter un identifiant",
+    "both": "Un nom et une valeur sont nécessaires.",
+    "stored": "Enregistré. La valeur ne sera plus affichée.",
+    "name": "Nom",
+    "value": "Valeur",
+    "valueHint": "Stocké chiffré et plus jamais affiché. Les valeurs multi-lignes — clé privée, PEM, JSON de compte de service — se collent telles quelles.",
+    "valuePlaceholder": "Collé une fois, stocké chiffré",
+    "storing": "Enregistrement…",
+    "addShort": "Ajouter",
+    "cancel": "Annuler",
+    "credential": "Identifiant",
+    "created": "Créé",
+    "lastUsed": "Dernière utilisation",
+    "usedBy": "Utilisé par",
+    "unused": "aucun outil",
+    "newValue": "Collez la nouvelle valeur",
+    "replaced": "Valeur remplacée. Chaque outil qui utilise ce secret la prend à son prochain appel.",
+    "saving": "Enregistrement…",
+    "save": "Enregistrer",
+    "replaceTitle": "Collez une nouvelle valeur : créez-la chez le fournisseur, puis remplacez-la ici. Chaque outil qui utilise ce secret la prend à son prochain appel.",
+    "replace": "Remplacer",
+    "deleted": "Secret supprimé",
+    "delete": "Supprimer",
+    "empty": "Pas encore d’identifiant. Les outils qui en ont besoin ajoutent le leur ici quand vous les ajoutez.",
+    "atCall": "Au moment de l’appel",
+    "flowAgent": "Agent",
+    "flowVault": "Coffre",
+    "flowTool": "Votre outil",
+    "flowNote": "La clé est ajoutée ici, et nulle part ailleurs."
+  },
+  "calls": {
+    "title": "Appels",
+    "kpiCalls": "appels sur les dernières 24 heures",
+    "kpiErrors": "erreurs",
+    "kpiP95": "latence p95",
+    "filter": "Filtrer par outil",
+    "all": "Tous les outils",
+    "time": "Heure",
+    "who": "Qui",
+    "sourceOrAction": "Outil",
+    "status": "Statut",
+    "latency": "Latence",
+    "ok": "OK",
+    "noArgs": "Les arguments des appels ne sont pas stockés.",
+    "loading": "Chargement…",
+    "loadMore": "Charger plus",
+    "empty": "Aucun appel pour l’instant. Chaque appel d’outil est listé ici avec la personne ou l’agent derrière. Les arguments ne sont pas stockés, sauf si la journalisation des arguments est activée."
+  },
+  "settings": {
+    "eyebrow": "Entreprise et compte",
+    "title": "Paramètres",
+    "linkedToast": "Compte {provider} lié",
+    "profile": "Profil",
+    "savedEmail": "Enregistré. Confirmez la nouvelle adresse depuis votre boîte de réception.",
+    "saved": "Enregistré",
+    "name": "Nom",
+    "email": "E-mail",
+    "notConfirmed": "Pas encore confirmée.",
+    "save": "Enregistrer",
+    "confirmationSent": "E-mail de confirmation envoyé",
+    "resend": "Renvoyer la confirmation",
+    "language": "Langue",
+    "languageHint": "Le site et l’app dans cette langue, sur chaque appareil où vous vous connectez.",
+    "langBrowser": "Langue du navigateur",
+    "languageSaved": "Langue enregistrée",
+    "password": "Mot de passe",
+    "passwordEmailed": "Nous vous avons envoyé un lien pour changer votre mot de passe.",
+    "changePassword": "Changer le mot de passe",
+    "passwordHelp": "Nous vous envoyons un lien. Il expire dans 15 minutes.",
+    "signIn": "Méthodes de connexion",
+    "linked": "lié",
+    "link": "Lier",
+    "twoFactor": "Authentification à deux facteurs",
+    "enabled": "Activée. Votre application d’authentification est requise à la connexion{staff}.",
+    "mandatoryStaff": " (obligatoire pour le staff)",
+    "confirmOff": "Confirmez que c’est bien vous avant de désactiver l’authentification à deux facteurs.",
+    "disabled": "Authentification à deux facteurs désactivée",
+    "turnOff": "Désactiver",
+    "scan": "Scannez le code avec votre application d’authentification (1Password, Google Authenticator, Authy…), ou ajoutez la clé à la main, puis entrez le code affiché.",
+    "qrAlt": "QR code pour votre application d’authentification",
+    "secretKey": "Clé secrète",
+    "copyKey": "Copier la clé",
+    "openAuth": "Ouvrir dans l’application",
+    "on": "L’authentification à deux facteurs est activée.",
+    "code": "Code",
+    "confirm": "Confirmer",
+    "cancel": "Annuler",
+    "enable": "Activer",
+    "enableHelp": "Un code de votre application d’authentification à chaque connexion.",
+    "requiredAdmin": " Requis pour utiliser l’admin.",
+    "apiToken": "Jeton d’API",
+    "apiHelp": "Pour la CLI Exorails et la CI. Gère les passerelles, outils et secrets ; ne renvoie jamais la valeur d’un secret.",
+    "copyNow": "Copiez-le maintenant. Il ne sera plus affiché.",
+    "revoked": "Jeton révoqué",
+    "revoke": "Révoquer",
+    "tokenName": "Nom du jeton",
+    "generateNew": "Générer un nouveau jeton",
+    "generate": "Générer un jeton",
+    "sessions": "Sessions",
+    "thisDevice": "cet appareil",
+    "unknownBrowser": "navigateur inconnu",
+    "otherSignedOut": "Autres sessions déconnectées",
+    "signOutOthers": "Déconnecter les autres sessions",
+    "advertising": "Publicité",
+    "advertisingHelp": "Lorsque désactivé, vos données ne sont plus envoyées aux plateformes publicitaires. Les données déjà capturées sont effacées.",
+    "advertisingOptedOut": "Désactivé",
+    "advertisingOptedIn": "Personnalisation active",
+    "advertisingToggled": "Enregistré",
+    "deleteAccount": "Supprimer le compte",
+    "deleteConfirm": "Tout supprimer ? Chaque URL de passerelle cesse de fonctionner et les secrets sont effacés du coffre. Une entreprise dont vous êtes le seul membre est supprimée aussi, et son abonnement résilié.",
+    "deleteGate": "Confirmez que c’est bien vous. Chaque URL de passerelle cesse de fonctionner. Les secrets sont effacés du coffre. Une entreprise dont vous êtes le seul membre est supprimée avec votre compte, et son abonnement résilié aussitôt.",
+    "deleteHelp": "Chaque URL de passerelle cesse de fonctionner. Les secrets sont effacés du coffre. Une entreprise dont vous êtes le seul membre est supprimée avec votre compte, et son abonnement résilié aussitôt.",
+    "memberSince": "Membre depuis le {date}",
+    "sudo": {
+      "code": "Code de l’application",
+      "password": "Votre mot de passe",
+      "confirm": "Confirmer"
+    }
+  },
+  "company": {
+    "company": "Entreprise",
+    "saved": "Enregistré",
+    "name": "Nom",
+    "save": "Enregistrer",
+    "data": "Données",
+    "region": "Région d’hébergement",
+    "regionHint": "Passerelle, coffre et journaux.",
+    "paris": "Paris, France",
+    "note": "Les arguments et les résultats des appels ne sont pas stockés, sauf si la journalisation des arguments est activée pour une passerelle, et alors seulement après passage d’un masqueur de secrets. Exorails n’exécute aucun modèle d’IA."
+  },
+  "members": {
+    "title": "Membres",
+    "count": "{count, plural, one {# membre} other {# membres}}",
+    "onPlan": " · {n} personnes sur cette offre",
+    "everyoneBilled": " · tout le monde est facturé",
+    "full": "Cette offre couvre {n} personnes et elles sont toutes là. Team facture chaque personne sans plafond ; rien n’est perdu en changeant.",
+    "seePlans": "Voir les offres",
+    "validEmail": "Entrez une adresse e-mail valide.",
+    "inviteSent": "Invitation envoyée",
+    "inviteBy": "Inviter par e-mail",
+    "email": "E-mail",
+    "role": "Rôle",
+    "member": "Membre",
+    "admin": "Admin",
+    "owner": "Propriétaire",
+    "send": "Envoyer l’invitation",
+    "cols": {
+      "member": "Membre",
+      "role": "Rôle",
+      "since": "Depuis",
+      "gateways": "Passerelles"
+    },
+    "you": "vous",
+    "roleUpdated": "Rôle mis à jour",
+    "none": "aucun",
+    "removeConfirm": "Retirer {email} ? Son accès s’arrête immédiatement.",
+    "removed": "Membre retiré. Son accès s’est arrêté immédiatement.",
+    "remove": "Retirer",
+    "invited": "Invité",
+    "pending": "En attente",
+    "inviteCancelled": "Invitation annulée",
+    "cancel": "Annuler",
+    "accessReview": "Revue des accès",
+    "everyUrl": "Chaque URL de passerelle détenue dans l’entreprise",
+    "holder": "Détenteur",
+    "lastUsed": "Dernière utilisation",
+    "urlRevoked": "URL révoquée",
+    "revoke": "Révoquer",
+    "noUrls": "Aucune URL détenue pour l’instant.",
+    "ssoTitle": "Authentification unique imposée",
+    "ssoHelp": "Exigez que les membres se connectent avec un domaine Google Workspace, un tenant Microsoft ou une organisation GitHub. Laissez vide pour autoriser toute méthode.",
+    "ssoOn": "Authentification unique imposée",
+    "ssoOff": "Authentification unique non imposée",
+    "provider": "Fournisseur",
+    "notEnforced": "Non imposée",
+    "workspaceDomain": "Domaine Workspace",
+    "emailDomain": "Domaine e-mail",
+    "githubOrg": "Organisation GitHub",
+    "save": "Enregistrer",
+    "gateway": "Passerelle",
+    "inviteLinkLabel": "Lien d’invitation direct :",
+    "copyLink": "Copier le lien",
+    "copiedLink": "Copié"
+  },
+  "activity": {
+    "eyebrow": "Toutes les passerelles",
+    "title": "Activité",
+    "errors": "erreurs",
+    "callsWeek": "appels sur les {n} derniers jours",
+    "gateways": "{n, plural, one {passerelle avec des appels} other {passerelles avec des appels}}",
+    "perDay": "Appels par jour",
+    "lastDays": "{n} derniers jours",
+    "dayCalls": "{day} : {n, plural, one {# appel} other {# appels}}",
+    "audit": "Journal d’audit",
+    "today": "Aujourd’hui {time}",
+    "yesterday": "Hier",
+    "member": "Un membre",
+    "system": "Système",
+    "empty": "Rien pour l’instant. Chaque modification d’une passerelle, d’un outil, d’un identifiant ou d’un membre arrive ici avec la personne qui l’a faite.",
+    "aSource": "un outil",
+    "actions": {
+      "envCreate": "A créé la passerelle {name}",
+      "envUpdate": "A modifié les réglages d’une passerelle",
+      "envDelete": "A supprimé la passerelle {slug}",
+      "envRotate": "A renouvelé une URL de passerelle",
+      "envRevoke": "A révoqué une URL de passerelle",
+      "toolAdd": "A ajouté {alias}",
+      "toolRemove": "A retiré {alias}",
+      "secretAdd": "A ajouté l’identifiant {name}",
+      "secretRotate": "A renouvelé l’identifiant {name}",
+      "secretDelete": "A supprimé l’identifiant {name}",
+      "teamInvite": "A invité {email} comme {role}",
+      "teamJoin": "A rejoint l’entreprise",
+      "teamRemove": "A retiré un membre",
+      "teamRole": "A changé un rôle en {role}",
+      "memberAdd": "A partagé une passerelle avec quelqu’un",
+      "memberRemove": "A retiré quelqu’un d’une passerelle",
+      "orgUpdate": "A modifié les paramètres de l’entreprise",
+      "billingDowngrade": "Fin de l’offre"
+    }
+  },
+  "billing": {
+    "eyebrow": "Offre actuelle",
+    "title": "Facturation",
+    "success": "Abonnement actif. Merci !",
+    "cancelled": "Paiement annulé. Rien n’a changé.",
+    "ownersOnly": "Seuls les propriétaires peuvent changer d’offre.",
+    "perMonth": "<m>{money}</m> par mois",
+    "perYear": "<m>{money}</m> par an",
+    "seatsIncluded": ", {n} sièges",
+    "annualContract": "contrat annuel",
+    "noteFree": "Changez d’offre à tout moment. Les passerelles et les URL restent telles quelles.",
+    "cancels": "Prend fin le {date}.",
+    "nextInvoice": "Facturé {interval}. Prochaine facture le {date}.",
+    "yearly": "à l’année",
+    "monthly": "au mois",
+    "billedMonthly": "Facturé au mois.",
+    "cards": {
+      "unitMonth": "par mois",
+      "unitYear": "par mois, facturé à l’année",
+      "throttled": "{calls, number} appels par mois, puis pause",
+      "gateways": "{n, plural, one {# passerelle} other {# passerelles}}",
+      "gatewaysUnlimited": "Passerelles illimitées",
+      "tools": "{n} outils chacune",
+      "toolsUnlimited": "outils illimités",
+      "logDays": "Journal des appels sur {n} jours",
+      "logHours": "Journal des appels sur {n} heures",
+      "overage": "{calls, number} appels, puis {money} par tranche de {block, number}",
+      "included": "{calls, number} appels inclus",
+      "spendCap": "Plafond de dépense",
+      "sharing": "Passerelles partagées, une URL par personne",
+      "sso": "SSO, rôles, revue des accès",
+      "extraSeat": "{money} par siège supplémentaire",
+      "quote": "Sur devis",
+      "contract": "contrat annuel",
+      "selfHosted": "Auto-hébergé ou dédié",
+      "unlimitedCalls": "Appels illimités",
+      "sla": "SLA à 99,9 %"
+    },
+    "pastDue": "Le dernier paiement a échoué. Mettez à jour le moyen de paiement dans le portail de facturation pour éviter une interruption.",
+    "paused": "Les appels sont en pause : {why}",
+    "allowanceUsed": "le quota mensuel est épuisé.",
+    "capReached": "le plafond de dépense est atteint.",
+    "manage": "Gérer l’abonnement",
+    "usage": "Utilisation",
+    "bars": {
+      "calls": "Appels ce mois-ci",
+      "gateways": "Passerelles",
+      "tools": "Outils, toutes passerelles",
+      "seats": "Sièges",
+      "of": "{n} sur {max}",
+      "unlimited": "{n}, illimité",
+      "toolsPer": "{n} ({max} par passerelle)"
+    },
+    "blocks": "Tranches de dépassement ce mois-ci",
+    "projected": "Facture prévue ce mois-ci",
+    "spendCap": "Plafond de dépense",
+    "spendCapHelp": "Fixez un maximum mensuel. Au-delà, la passerelle répond 429 au lieu de facturer davantage, et vous recevez un e-mail. Laissez vide pour aucun plafond.",
+    "capOwners": "Seuls les propriétaires peuvent changer le plafond.",
+    "capRemoved": "Plafond de dépense retiré",
+    "capSet": "Plafond de dépense fixé à {money}",
+    "monthlyCap": "Plafond mensuel, {cur}",
+    "noCap": "aucun plafond",
+    "save": "Enregistrer",
+    "plans": "Offres",
+    "currency": "Devise",
+    "toggleMonthly": "Mensuel",
+    "toggleYearly": "Annuel, deux mois offerts",
+    "talk": "Parlons-en",
+    "current": "Offre actuelle",
+    "downgradePortal": "Rétrograder dans le portail",
+    "opening": "Ouverture de Stripe…",
+    "switchTo": "Passer à {name}",
+    "notEnabled": "Les paiements ne sont pas encore activés sur ce déploiement.",
+    "pricesNote": "Prix en {cur}, hors TVA ; les mêmes montants en USD et en EUR. Les dépassements sont facturés par tranche entamée, chaque mois.",
+    "invoices": "Factures",
+    "noInvoices": "Pas encore de facture."
+  },
+  "machines": {
+    "title": "Machines",
+    "subtitle": "Exorails Connect · agents sortants",
+    "intro": "Une machine fait tourner l’agent Exorails Connect dans votre réseau et garde un tunnel sortant ouvert. Déclarez les <b>routes</b> qu’elle peut atteindre (hôte et port d’une base de données, d’un cache, d’un serveur) ; rien d’autre n’est joignable. Attachez une machine aux passerelles depuis l’onglet Réseau privé de chacune, et enrôlez-y aussi une nouvelle machine.",
+    "empty": "Aucune machine pour l’instant. Ouvrez une passerelle, onglet Réseau privé, et cliquez sur « Ajouter une machine ».",
+    "routeAdded": "Route ajoutée",
+    "renamed": "Renommée",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "pending": "en attente",
+    "seen": "vue {ago}",
+    "attachedTo": "Attachée à",
+    "notAttached": "Attachée à aucune passerelle pour l’instant.",
+    "rename": "Renommer",
+    "enabled": "Machine activée",
+    "disabledToast": "Machine désactivée : son tunnel est coupé",
+    "enable": "Activer",
+    "disable": "Désactiver",
+    "hideEvents": "Masquer les événements",
+    "events": "Événements",
+    "deleteConfirm": "Supprimer {name} ? Son tunnel est coupé et chaque outil qui passe par elle cesse de fonctionner.",
+    "deleted": "Machine supprimée",
+    "delete": "Supprimer",
+    "noEvents": "Pas encore d’événement.",
+    "routes": "Routes",
+    "noRoutes": "Pas encore de route. Une route est un hôte et un port que cette machine peut atteindre pour vous, par ex. prod-db → 10.0.0.5:5432.",
+    "removeRoute": "Retirer la route",
+    "removeRouteConfirm": "Retirer la route {name} ? Les outils qui l’utilisent cessent de fonctionner.",
+    "routeRemoved": "Route retirée",
+    "name": "Nom",
+    "host": "Hôte",
+    "hostHint": "Les IP privées et les noms internes conviennent ; la boucle locale est refusée.",
+    "port": "Port",
+    "addRoute": "Ajouter la route",
+    "stats": {
+      "cpu": "CPU",
+      "ram": "RAM",
+      "disk": "Disque",
+      "cpuSub": "{cores} cœurs · {load}",
+      "loadOnly": "charge {load}",
+      "gb": "Go",
+      "mb": "Mo",
+      "waiting": "CPU · RAM · Disque — en attente des stats de l’agent…"
+    }
+  },
+  "network": {
+    "dot": {
+      "disabled": "désactivée",
+      "online": "en ligne",
+      "offline": "hors ligne"
+    },
+    "attached": "Machine attachée",
+    "detachConfirm": "Détacher {name} de cette passerelle ? Les outils qui passent par elle cesseront de fonctionner.",
+    "detached": "Machine détachée",
+    "intro": "Installez un petit agent sur une machine de votre réseau. Il ouvre un tunnel <b>sortant</b> vers Exorails ; rien n’écoute de votre côté et aucun port n’est ouvert. Les outils de cette passerelle peuvent alors atteindre les <b>routes</b> que vous déclarez sur cette machine (une base de données, un cache, un serveur), et seulement celles-là. Le TLS des bases reste de bout en bout : l’agent ne déplace que des octets chiffrés et ne voit jamais un identifiant. Plus besoin d’autoriser l’adresse de sortie de la passerelle.",
+    "addMachine": "Ajouter une machine",
+    "linuxOnly": "Linux seulement pour l’instant (macOS ensuite). La machine apparaît ici dès qu’elle se connecte.",
+    "tokenOnce": "Jeton d’enrôlement à usage unique · affiché une fois",
+    "closePanel": "Fermer",
+    "runThis": "Lancez cette commande sur la machine",
+    "runThisHint": "Une seule commande : elle installe l’agent, enrôle la machine et démarre son tunnel.",
+    "waiting": "En attente de la machine. Cette page se met à jour toute seule dès qu’elle se connecte.",
+    "stalled": "Impossible de joindre Exorails pour savoir où en est la machine. Nouvel essai en cours.",
+    "already": "L’agent est déjà sur cette machine ? Lancez plutôt :",
+    "tokenNote": "Le jeton sert une seule fois, jusqu’à {time}. La machine rejoint cette passerelle toute seule.",
+    "expired": "Ce jeton a expiré avant qu’une machine ne s’en serve. Demandez-en un nouveau et lancez sa commande.",
+    "newToken": "Nouveau jeton",
+    "joinedTitle": "Nouvelle machine",
+    "joined": "<b>{name}</b> est connectée et attachée à cette passerelle.",
+    "joinedStarting": "<b>{name}</b> est enrôlée et attachée à cette passerelle. Son tunnel n’est pas encore ouvert : cette page l’affiche en ligne dès qu’il l’est. Si elle reste hors ligne, lancez <code>exorails-connect status</code> sur la machine.",
+    "otherJoined": "{name} a rejoint cette passerelle",
+    "nextRoute": "Ensuite : dites ce qu’elle peut atteindre",
+    "routesTitle": "Ce qu’elle peut atteindre",
+    "whyRoute": "L’agent n’ouvre que les adresses que vous déclarez ici. Tant que vous n’avez pas ajouté de route, rien n’est joignable par {name}.",
+    "routesReady": "{n, plural, one {Cette route est joignable} other {Ces routes sont joignables}} depuis cette passerelle par {name}. Ajoutez-en une autre ci-dessous, ou allez dans <link>Outils</link> ajouter l’outil qui s’en sert.",
+    "addTool": "Ajouter un outil",
+    "done": "Terminé",
+    "attachedTitle": "Machines attachées à cette passerelle",
+    "attachExisting": "Attacher une machine existante…",
+    "attach": "Attacher",
+    "empty": "Aucune machine pour l’instant. Ajoutez-en une ci-dessus, ou attachez-en une déjà enrôlée depuis la page Machines.",
+    "seen": "vue {ago}",
+    "noRoute": "Aucune route déclarée pour l’instant : rien n’est joignable par cette machine.",
+    "addRoutes": "Ajouter une route",
+    "addRoute": "ajouter une route",
+    "reachable": "joignable depuis cette passerelle",
+    "notAllowed": "non autorisée pour cette passerelle",
+    "restrict": "restreindre les routes",
+    "editRoutes": "modifier les routes",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "detach": "Détacher"
+  },
+  "skills": {
+    "yours": "À vous",
+    "title": "Skills",
+    "included": "Inclus",
+    "includedTitle": "Fourni avec le connecteur ; rien à attacher.",
+    "asAgentSees": "Tel que l’agent le voit",
+    "untitled": "Sans titre",
+    "procedure": "Procédure : {description} Appelle ceci pour charger les consignes complètes avant de commencer une tâche correspondante, puis suis-les.",
+    "wentWrong": "Quelque chose s’est mal passé.",
+    "couldNotLoad": "Impossible de charger ce skill.",
+    "alreadyIn": "{name} est déjà dans cette passerelle",
+    "planAllows": "L’offre {plan} autorise {limit} skills par passerelle.",
+    "addedToast": "{name} ajouté. Les agents voient skill__{slug} à leur prochaine session.",
+    "createdToast": "Skill ajouté. Les agents le voient à leur prochaine session.",
+    "savedToast": "Enregistré. Chaque passerelle qui utilise ce skill voit le nouveau texte.",
+    "removeConfirm": "Retirer {name} de cette passerelle ?",
+    "removeCustomNote": "Si aucune autre passerelle ne l’utilise, le skill est supprimé.",
+    "removedToast": "Skill retiré. Les agents cessent de le voir à leur prochaine session.",
+    "guidesOn": "Les guides des connecteurs sont de nouveau servis.",
+    "guidesOff": "Les guides des connecteurs ne sont plus servis.",
+    "results": "{n, plural, one {# résultat} other {# résultats}}",
+    "addFirst": "Ajoutez le premier skill",
+    "catalogue": "Catalogue",
+    "installCopied": "Commande d’installation copiée",
+    "intro": "Un skill est une procédure que l’agent charge quand une tâche correspond. Chacun ici est servi via l’URL de cette passerelle comme un outil nommé <code>skill__nom</code> : rien à installer, et le charger est gratuit.",
+    "downloadTitle": "Un dossier pour npx skills add, avec vos propres skills",
+    "download": "Télécharger pour installer en local",
+    "closeCatalogue": "Fermer le catalogue",
+    "addSkill": "Ajouter un skill",
+    "searching": "recherche…",
+    "fullOn": "{limit} sur {limit} avec {plan}",
+    "searchPlaceholder": "Chercher parmi {shown} affichés + {community} skills publics",
+    "searchSimple": "Chercher dans le catalogue",
+    "verified": "vérifié",
+    "added": "Ajouté",
+    "adding": "Ajout…",
+    "writeOwn": "Écrivez le vôtre",
+    "writeOwnBody": "Vos conventions, vos systèmes, vos règles. Privé à votre entreprise.",
+    "noMatch": "Rien ne correspond. Écrivez-le comme votre propre skill.",
+    "pageOf": "{from}–{to} sur {total}",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "alreadyHere": "Déjà dans cette passerelle",
+    "addTo": "Ajouter à la passerelle",
+    "copyInstall": "Copier la commande d’installation locale",
+    "close": "Fermer",
+    "planAllowsUpgrade": "L’offre {plan} autorise {limit} skills par passerelle. Retirez-en un, ou changez d’offre.",
+    "whatAgentReads": "Ce que l’agent lit quand il appelle l’outil",
+    "loading": "Chargement…",
+    "edit": "Modifier {name}",
+    "yourOwn": "Votre propre skill",
+    "name": "Nom",
+    "namePlaceholder": "Rapprocher les factures",
+    "slug": "Slug",
+    "slugHint": "Devient le nom de l’outil, skill__<slug>. Minuscules, chiffres et tirets.",
+    "description": "Description · {n}/{max}",
+    "descriptionHint": "Une ligne que l’agent lit à chaque session pour décider si ce skill s’applique. Dites quand, pas comment.",
+    "descriptionPlaceholder": "Comment rapprocher les factures Stripe de la base comptable, et quoi vérifier avant d’en marquer une payée.",
+    "instructions": "Consignes · {kb} Ko sur {max}",
+    "instructionsHint": "Markdown. Ce que l’agent lit après avoir appelé l’outil : les étapes, quels outils dans quel ordre, quoi confirmer avec la personne.",
+    "instructionsPlaceholder": "# Rapprocher les factures\n\n1. Appelle stripe__list_invoices pour la période…\n2. Pour chaque facture, interroge prod-db__query…",
+    "saving": "Enregistrement…",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "privateNote": "Privé à votre entreprise. N’importe laquelle de ses passerelles peut l’attacher ; le modifier ici le change partout.",
+    "includedTools": "Inclus avec vos outils",
+    "includedHelp": "Chaque connecteur vient avec son guide, écrit par Exorails : inspecter le schéma d’abord, garder des résultats courts, confirmer avant d’écrire. Ils ne prennent aucune place et suivent les connecteurs que vous ajoutez.",
+    "serveGuides": "Servir les guides",
+    "noGuides": "Ajoutez un connecteur dans l’onglet Outils et son guide apparaît ici.",
+    "cols": {
+      "skill": "Skill",
+      "description": "Description",
+      "source": "Source",
+      "status": "Statut"
+    },
+    "served": "servi",
+    "paused": "en pause",
+    "serveSkill": "Servir {name}",
+    "updateInReview": "mise à jour en revue",
+    "hide": "Masquer",
+    "read": "Lire",
+    "editShort": "Modifier",
+    "installLocally": "Installer en local",
+    "pause": "Mettre en pause",
+    "resume": "Reprendre",
+    "remove": "Retirer",
+    "empty": "Aucun skill pour l’instant. Ouvrez le catalogue pour en ajouter un, ou écrivez ici la première procédure que votre agent doit suivre.",
+    "byExorails": "Par Exorails"
+  },
+  "agents": {
+    "title": "Agents informatiques",
+    "count": "{count, plural, =0 {Aucun agent pour l’instant} one {# agent} other {# agents}}",
+    "rentCta": "Louer un agent",
+    "rent": {
+      "eyebrow": "Louer un agent",
+      "currency": "Devise",
+      "size": "Taille",
+      "perMonth": "par mois",
+      "taxes": "Par mois, TTC, le même montant en USD et en EUR. Vos abonnements Claude, ChatGPT et Google sont facturés par leurs éditeurs.",
+      "regionLabel": "Région",
+      "regionHint": {
+        "eu": "Un centre de données en Europe (France, Allemagne, Pologne, Royaume-Uni ou Italie), là où une machine est libre.",
+        "ca": "Un centre de données au Québec, près de Montréal.",
+        "us": "Un centre de données aux États-Unis (Virginie ou Oregon), là où une machine est libre."
+      },
+      "stock": {
+        "available": "disponible maintenant",
+        "availableIn": "disponible maintenant {where}",
+        "none": "aucune machine pour l’instant",
+        "noneIn": "aucune machine {where} pour l’instant",
+        "unknown": "disponibilité inconnue"
+      },
+      "noStock": {
+        "title": "Aucune machine {plan} n’est libre {where} pour l’instant.",
+        "body": "Vous pouvez la louer quand même : votre agent attend qu’une machine se libère {where}, puis s’installe tout seul. Il ne change jamais de région. L’abonnement démarre au paiement : choisissez une autre région si vous avez besoin de l’agent tout de suite."
+      },
+      "name": "Nom",
+      "nameHint": "Pour distinguer vos agents dans la console.",
+      "gateways": "Passerelles",
+      "gatewaysHint": "Branchées dans Claude Code, Codex et Antigravity sur la machine, chacune avec une clé propre à cet agent, révoquée quand vous retirez la passerelle ou mettez fin à la location.",
+      "noGateways": "Aucune passerelle pour l’instant : vous pourrez en ajouter à l’agent plus tard.",
+      "createGateway": "Créer une passerelle",
+      "selectAll": "Tout sélectionner",
+      "selectNone": "Tout désélectionner",
+      "accountsNote": "Claude Code, Codex et Antigravity sont préinstallés. Une fois l’agent prêt, vous connectez vos propres comptes Claude, ChatGPT et Google sur la machine : Exorails facture la machine, jamais leur utilisation.",
+      "terms": "En louant un agent, vous acceptez les <terms>conditions des agents informatiques</terms> : ni minage de cryptomonnaie, ni spam, ni attaques, ni contenu illégal.",
+      "summary": "{plan} · {region} · {money} par mois, TTC",
+      "pay": "Continuer vers le paiement",
+      "payWait": "Louer et attendre une machine",
+      "redirecting": "Ouverture du paiement…",
+      "cancel": "Annuler",
+      "checkoutSuccess": "Paiement reçu : votre agent est en cours de préparation.",
+      "checkoutCancelled": "Paiement annulé : rien n’a été débité."
+    },
+    "intro": "Un agent informatique est un serveur loué au mois, avec Claude Code, Codex et Antigravity préinstallés et vos passerelles déjà branchées. Vous connectez vos propres comptes Claude, ChatGPT et Google sur la machine elle-même, puis vous la pilotez depuis l’application Claude ou ChatGPT, claude.ai/code, le tableau de bord Antigravity ou un terminal dans votre navigateur.",
+    "loadError": "Vos agents n’ont pas pu être chargés. Rechargez la page dans un instant.",
+    "offerError": "L’offre n’a pas pu être chargée. Rechargez la page dans un instant.",
+    "membersEmpty": "Aucun agent pour l’instant. Les propriétaires et les administrateurs de l’entreprise les louent.",
+    "membersNote": "Les propriétaires et les administrateurs louent et gèrent les agents ; vous pouvez utiliser ceux de votre entreprise.",
+    "status": {
+      "pending_payment": "En attente de paiement",
+      "allocating": "Recherche d’une machine",
+      "waiting_stock": "En attente d’une machine",
+      "ordering": "Commande du serveur",
+      "delivering": "Livraison du serveur",
+      "provisioning": "Installation",
+      "ready": "Prêt",
+      "sleeping": "En veille",
+      "not_responding": "Ne répond plus",
+      "suspended": "Suspendu",
+      "terminating": "Arrêt en cours",
+      "terminated": "Terminé",
+      "needs_attention": "Nous nous en occupons"
+    },
+    "accounts": {
+      "claude": "Claude",
+      "codex": "ChatGPT",
+      "antigravity": "Antigravity",
+      "state": {
+        "none": "non connecté",
+        "pending": "connexion en cours",
+        "connected": "connecté",
+        "error": "à reconnecter"
+      }
+    },
+    "region": {
+      "eu": "Europe",
+      "ca": "Canada",
+      "us": "États-Unis",
+      "in": "{region, select, eu {en Europe} ca {au Canada} us {aux États-Unis} other {dans la région choisie}}"
+    },
+    "location": {
+      "fr": "France",
+      "de": "Allemagne",
+      "gb": "Royaume-Uni",
+      "pl": "Pologne",
+      "it": "Italie",
+      "ca_qc": "Québec",
+      "us_va": "Virginie",
+      "us_or": "Oregon"
+    },
+    "specs": {
+      "vcores": "{n} vCores",
+      "ram": "{n} Go de RAM",
+      "disk": "{n} Go de disque"
+    },
+    "card": {
+      "perMonth": "par mois",
+      "gateways": "{n, plural, =0 {aucune passerelle} one {# passerelle} other {# passerelles}}",
+      "renews": "renouvelée le {date}",
+      "ends": "prend fin le {date}",
+      "ended": "terminée",
+      "noContact": "Sans contact",
+      "since": "depuis le {date}",
+      "seen": "vu {ago}"
+    },
+    "soon": {
+      "badge": "Bientôt",
+      "body": "L’offre ouvre bientôt, dans les tailles ci-dessous. Inscrivez-vous sur la liste d’attente : nous vous écrirons dès que vous pourrez en louer un.",
+      "perMonth": "par mois",
+      "taxes": "TTC, le même montant en USD et en EUR.",
+      "cta": "Rejoindre la liste d’attente"
+    },
+    "timeline": {
+      "payment": {
+        "title": "Paiement",
+        "body": "En attente de la fin du paiement.",
+        "eta": "1 min"
+      },
+      "machine": {
+        "title": "Recherche d’une machine",
+        "body": "Une machine de notre réserve, ou une nouvelle {where}.",
+        "waiting": "Aucune machine n’est libre {where} pour l’instant : votre agent attend qu’une machine se libère, et ne change jamais de région.",
+        "eta": "quelques minutes"
+      },
+      "ordering": {
+        "title": "Réservation de votre serveur",
+        "body": "En général quelques minutes, parfois quelques heures.",
+        "eta": "minutes à heures"
+      },
+      "delivering": {
+        "title": "Démarrage de votre serveur",
+        "body": "En général quelques minutes, parfois quelques heures.",
+        "eta": "minutes à heures"
+      },
+      "provisioning": {
+        "title": "Installation",
+        "body": "Le système, Claude Code, Codex, Antigravity et vos passerelles : environ 10 minutes.",
+        "eta": "≈ 10 min"
+      },
+      "ready": {
+        "title": "Prêt"
+      },
+      "done": "fait",
+      "now": "en cours",
+      "paused": "en attente"
+    },
+    "detail": {
+      "back": "Agents",
+      "setup": "Préparation",
+      "refreshing": "Cette page se met à jour toute seule toutes les 10 secondes.",
+      "accounts": {
+        "title": "Comptes",
+        "note": "Connectés sur la machine elle-même : Exorails ne voit jamais leurs identifiants."
+      },
+      "rename": {
+        "button": "Renommer",
+        "label": "Nom",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "done": "Renommé"
+      },
+      "attention": {
+        "title": "Nous nous en occupons",
+        "down": "La machine de cet agent rencontre un problème et peut ne pas répondre. Notre équipe est prévenue et le règle : vous n’avez rien à faire, et cette page reviendra d’elle-même à la normale.",
+        "body": "La préparation de votre agent a rencontré un problème de notre côté. Notre équipe est prévenue et le règle : vous n’avez rien à faire, et cette page avancera d’elle-même."
+      },
+      "notResponding": {
+        "title": "Ne répond plus depuis le {date}",
+        "titleNoDate": "Ne répond plus",
+        "body": "La machine de cet agent ne contacte plus Exorails : cette page la montre telle qu’elle était à son dernier contact. Une coupure brève se résout d’elle-même, et la page revient alors à la normale. Si elle dure, notre équipe est prévenue automatiquement.",
+        "alerted": "La machine de cet agent ne contacte plus Exorails : cette page la montre telle qu’elle était à son dernier contact. Notre équipe est prévenue et en cherche la cause. Cette page reviendra d’elle-même à la normale dès que la machine sera de retour."
+      },
+      "suspended": {
+        "title": "Suspendu",
+        "body": "Le dernier paiement a échoué : la machine est arrêtée. Ses données sont conservées 7 jours ; une fois la facture réglée, l’agent redémarre tel qu’il était."
+      },
+      "terminating": {
+        "title": "Arrêt en cours",
+        "body": "La location est terminée : la machine est en cours d’effacement."
+      },
+      "terminated": {
+        "title": "Terminé",
+        "body": "Cette location est terminée et la machine a été effacée : rien de ce qu’elle contenait n’a été conservé."
+      },
+      "open": {
+        "title": "Votre agent",
+        "button": "Ouvrir la page de l’agent",
+        "opening": "Ouverture…",
+        "body": "Connectez-y vos comptes Claude et ChatGPT, sur la machine elle-même, et utilisez son terminal. La connexion passe directement de votre navigateur à votre agent : vos identifiants restent sur la machine et Exorails ne les voit jamais.",
+        "bodyAntigravity": "Connectez-y vos comptes Claude, ChatGPT et Google, sur la machine elle-même, et utilisez son terminal. La connexion passe directement de votre navigateur à votre agent : vos identifiants restent sur la machine et Exorails ne les voit jamais.",
+        "note": "Le lien ne sert qu’une fois, pendant 5 minutes ; la page vous garde ensuite connecté 12 heures. Chaque personne de l’entreprise l’ouvre avec son propre lien.",
+        "noHost": "La page de l’agent n’est pas encore disponible : son adresse est en cours de création.",
+        "downBody": "La page de l’agent est servie par la machine elle-même : elle peut ne pas s’ouvrir tant que la machine ne répond pas. Vous pouvez tout de même essayer : si elle s’ouvre, la machine fonctionne et seul son lien avec Exorails est coupé ; la redémarrer depuis son terminal (sudo reboot) peut le rétablir.",
+        "try": "Essayer d’ouvrir la page de l’agent",
+        "blocked": "Votre navigateur a bloqué le nouvel onglet.",
+        "failed": "La page de l’agent n’a pas pu être ouverte."
+      },
+      "claude": {
+        "title": "Claude Remote Control",
+        "body": "Pilotez cet agent depuis l’application Claude, onglet Code, ou depuis claude.ai/code, où sa session apparaît. Scannez le code pour l’ouvrir sur votre téléphone.",
+        "openSession": "Ouvrir la session",
+        "qr": "QR code du lien Remote Control",
+        "scan": "à scanner avec votre téléphone",
+        "starting": "Votre compte Claude est connecté : la session Remote Control démarre, et son lien apparaît ici d’ici une minute.",
+        "notYet": "Connectez votre compte Claude sur la page de l’agent : le lien Remote Control apparaît ensuite ici, avec un QR code pour votre téléphone.",
+        "plan": "Remote Control demande un abonnement Claude Pro, Max, Team ou Enterprise."
+      },
+      "codex": {
+        "title": "Codex dans l’application ChatGPT",
+        "connect": "Connectez votre compte ChatGPT sur la page de l’agent : elle affiche un code à saisir sur la page de connexion de ChatGPT. Appairez ensuite l’application ChatGPT depuis la même page.",
+        "pair": "Votre compte ChatGPT est connecté. Pour piloter Codex depuis votre téléphone, ouvrez la page de l’agent et appairez l’application ChatGPT : la page affiche un code à saisir dans l’application.",
+        "note": "Le pilotage de Codex depuis l’application ChatGPT est encore expérimental, et ne fonctionne que depuis l’application, pas depuis le site de ChatGPT."
+      },
+      "antigravity": {
+        "title": "Antigravity Remote Control",
+        "connect": "Connectez votre compte Google sur la page de l’agent : elle ouvre la page de connexion de Google, qui affiche un code à coller en retour. Le pilotage à distance démarre ensuite tout seul.",
+        "dashboard": "Votre compte Google est connecté. Pilotez cet agent depuis le tableau de bord Antigravity : ouvrez-le avec le même compte Google et choisissez {name}.",
+        "open": "Ouvrir le tableau de bord",
+        "note": "Le pilotage à distance demande un abonnement Google qui l’inclut pour Antigravity.",
+        "addTitle": "Ajouter Antigravity",
+        "addBody": "Antigravity, l’agent de code de Google, n’est pas installé sur la machine de cet agent. Pour l’ajouter, ouvrez la page de l’agent et collez cette commande dans son terminal :",
+        "addNote": "Elle installe Antigravity avec l’installeur officiel de Google ; rien d’autre ne change sur la machine. La page de l’agent propose ensuite de connecter votre compte Google."
+      },
+      "gateways": {
+        "title": "Passerelles",
+        "edit": "Modifier",
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "saved": "Passerelles mises à jour : l’agent les prend en compte d’ici une minute.",
+        "none": "Aucune passerelle sur cet agent.",
+        "noneInCompany": "L’entreprise n’a pas encore de passerelle.",
+        "hint": "Préconfigurées dans Claude Code et Codex sur la machine, chacune avec une clé propre à cet agent ; retirer une passerelle révoque sa clé.",
+        "hintAntigravity": "Préconfigurées dans Claude Code, Codex et Antigravity sur la machine, chacune avec une clé propre à cet agent ; retirer une passerelle révoque sa clé."
+      },
+      "machine": {
+        "title": "Machine",
+        "size": "Taille",
+        "region": "Région",
+        "address": "Adresse",
+        "notYet": "pas encore",
+        "ip": "IPv4",
+        "seen": "Dernier contact",
+        "never": "pas encore",
+        "readySince": "Prête depuis le",
+        "preinstalled": "Ubuntu 24.04 avec Claude Code et Codex préinstallés par leurs installeurs officiels. Vous en êtes l’administrateur (utilisateur agent, avec sudo).",
+        "preinstalledAntigravity": "Ubuntu 24.04 avec Claude Code, Codex et Antigravity préinstallés par leurs installeurs officiels. Vous en êtes l’administrateur (utilisateur agent, avec sudo)."
+      },
+      "sleep": {
+        "sleepingTitle": "En veille",
+        "sleepingBody": "Cet agent est mis en veille ; votre disque et vos fichiers restent intacts. Réveillez-le ou ouvrez sa page pour le redémarrer en ~10 secondes.",
+        "powerLabel": "Alimentation",
+        "put": "Mettre en veille",
+        "putting": "Mise en veille…",
+        "slept": "L’agent passe en veille.",
+        "wake": "Réveiller",
+        "waking": "Réveil…",
+        "woke": "L’agent se réveille (~10 s).",
+        "wakingToast": "Réveil de l’agent en cours — la page répondra d’ici ~10 secondes.",
+        "autoLabel": "Veille auto",
+        "autoOff": "Désactivée (24/7)",
+        "autoHours": "Après {n} h",
+        "autoSaved": "Veille automatique mise à jour."
+      },
+      "rental": {
+        "title": "Location",
+        "perMonth": "par mois, TTC",
+        "renews": "Renouvelée le {date}.",
+        "ends": "Prend fin le {date} : la machine est alors effacée.",
+        "ended": "Cette location est terminée.",
+        "unpaid": "En attente du paiement.",
+        "invoiceUnpaid": "La dernière facture est impayée.",
+        "resume": "Garder l’agent",
+        "resumed": "La location continue",
+        "ownersOnly": "Les propriétaires et les administrateurs gèrent la location.",
+        "cancelTitle": "Mettre fin à la location",
+        "cancelBody": "L’agent continue de tourner jusqu’à la fin de la période payée. La machine est ensuite effacée avec tout ce qu’elle contient : copiez d’abord ce que vous voulez garder.",
+        "cancel": "Résilier en fin de période",
+        "cancelConfirm": "Résilier {name} ? L’agent tourne jusqu’au {date}, puis la machine est effacée avec tout ce qu’elle contient.",
+        "cancelConfirmNoDate": "Résilier {name} ? L’agent tourne jusqu’à la fin de la période payée, puis la machine est effacée avec tout ce qu’elle contient.",
+        "cancelled": "Location résiliée en fin de période"
+      },
+      "history": {
+        "title": "Historique",
+        "none": "Rien pour l’instant."
+      },
+      "usage": {
+        "title": "Utilisation",
+        "rangeLabel": "Période",
+        "ranges": {
+          "1h": "1 h",
+          "24h": "24 h",
+          "7d": "7 jours"
+        },
+        "cpu": "Processeur",
+        "memory": "Mémoire",
+        "disk": "Disque",
+        "cpuSub": "{vcores} vCores · charge {load}",
+        "ofGb": "{used} Go sur {total} Go",
+        "pct": "{n} %",
+        "empty": "Pas encore de mesure : l’agent en envoie une par minute tant qu’il tourne.",
+        "loadError": "L’utilisation n’a pas pu être chargée pour l’instant.",
+        "hint": {
+          "1h": "Un point par minute ; les grands chiffres sont la dernière mesure.",
+          "24h": "Moyennes sur 10 minutes, disque à son maximum ; les grands chiffres sont la dernière mesure.",
+          "7d": "Moyennes horaires, disque à son maximum ; les grands chiffres sont la dernière mesure."
+        }
+      }
+    },
+    "events": {
+      "created": "Location commencée",
+      "renamed": "Renommé",
+      "gateways_changed": "Passerelles modifiées",
+      "cancel_requested": "Résiliation demandée",
+      "resumed": "Location poursuivie",
+      "agent_slept": "Mis en veille",
+      "agent_woke": "Réveillé",
+      "claude_connected": "Compte Claude connecté",
+      "codex_connected": "Compte ChatGPT connecté",
+      "claude_disconnected": "Compte Claude déconnecté",
+      "codex_disconnected": "Compte ChatGPT déconnecté",
+      "antigravity_connected": "Compte Google connecté à Antigravity",
+      "antigravity_disconnected": "Compte Google déconnecté d’Antigravity"
+    }
+  },
+  "agentsPage": {
+    "meta": {
+      "title": "Machine cloud pour Claude Code, Codex et Antigravity",
+      "description": "Louez une machine cloud pour votre agent de code : Claude Code, Codex et Antigravity préinstallés, vos outils déjà branchés.",
+      "from": "À partir de {price} par mois."
+    },
+    "tag": "Agents cloud",
+    "badge": "Bientôt",
+    "title": "Votre agent de code, sur sa propre machine <w>cloud</w>.",
+    "lead": "Claude Code, Codex et Antigravity tournent jour et nuit sur votre propre serveur, avec vos outils déjà branchés. Lancez une tâche depuis votre téléphone, fermez l’application, et retrouvez le travail fait.",
+    "cta": "Lancer votre agent",
+    "runs": "Claude Code, Codex et Antigravity",
+    "from": "À partir de <b>{price}</b> par mois.",
+    "cancel": "Résiliable à tout moment.",
+    "why": {
+      "tag": "Jour et nuit",
+      "title": "<l>Laissez-le tourner.</l> <l>Retrouvez le travail <w>terminé</w>.</l>",
+      "items": {
+        "0": {
+          "title": "Prêt en quelques minutes",
+          "body": "Claude Code et Codex sont préinstallés et tenus à jour ; Antigravity est préinstallé lui aussi."
+        },
+        "1": {
+          "title": "Il travaille pendant que vous dormez",
+          "body": "Les longues tâches continuent quand vous fermez votre ordinateur."
+        },
+        "2": {
+          "title": "Piloté depuis votre téléphone",
+          "body": "Contrôle à distance depuis les applications Claude et ChatGPT, le tableau de bord Antigravity de Google, ou un terminal dans le navigateur."
+        },
+        "3": {
+          "title": "Vos comptes, vos outils",
+          "body": "Connectez vos propres comptes Claude, ChatGPT et Google ; vos passerelles sont déjà branchées, sans aucune clé sur la machine."
+        }
+      }
+    },
+    "console": {
+      "tag": "Console",
+      "title": "Regardez-le <w>travailler</w>.",
+      "lead": "La machine, vos comptes, vos passerelles et un terminal, sur une seule page."
+    },
+    "sizes": {
+      "tag": "Tailles",
+      "title": "Choisissez une <w>taille</w>.",
+      "label": "Tailles des machines cloud et prix par mois",
+      "size": "Taille",
+      "vcores": "vCores",
+      "ram": "RAM",
+      "disk": "Disque",
+      "stock": "Disponibilité",
+      "price": "Par mois",
+      "gb": "{n} Go",
+      "taxes": "TTC, le même montant en USD ou en EUR. Résiliable à tout moment.",
+      "regions": "Choisissez une région au démarrage : {list}.",
+      "region": "{region, select, eu {Europe} ca {Canada} us {États-Unis} other {{region}}}",
+      "billed": "Vos abonnements Claude, ChatGPT et Google sont facturés par leurs fournisseurs.",
+      "unpriced": "Les prix n’ont pas pu être chargés pour l’instant. Ils sont affichés dans la console avant tout paiement."
+    },
+    "signIn": {
+      "tag": "Connexion",
+      "title": "Vos comptes ne passent <w>jamais</w> par nous.",
+      "lead": "Vous vous connectez à Claude, à ChatGPT et à Google sur la machine elle-même : la connexion va de votre navigateur à votre serveur, et Exorails ne la voit jamais.",
+      "alt": "La connexion va de votre navigateur à votre machine cloud, qui fait tourner Claude Code, Codex et Antigravity. Exorails reste à l’écart, derrière une ligne pointillée : il ne facture que la machine.",
+      "browser": "Navigateur",
+      "label": "connexion",
+      "machine": "Votre machine cloud",
+      "bills": "ne facture que la machine"
+    },
+    "close": {
+      "title": "<l>Lancez une tâche.</l> <l><w>Fermez</w> l’ordinateur.</l>"
+    },
+    "shot": {
+      "alt": "La page de l’agent cloud build-01 dans la console Exorails : une machine Agent M, au statut Prêt. À gauche, les comptes Claude, ChatGPT et Antigravity connectés sur la machine elle-même, les passerelles Production et Staging branchées sans aucune clé sur la machine, et l’utilisation de son processeur, de sa mémoire et de son disque. À droite, un terminal dans le navigateur où Claude Code interroge Postgres par la passerelle, modifie des fichiers, lance les tests et ouvre une pull request.",
+      "ready": "Prêt",
+      "spec": "Agent M · {vcores} vCores · {ram} Go de RAM · {disk} Go de disque",
+      "accounts": "Comptes",
+      "connected": "Connecté",
+      "signedIn": "Connectés sur la machine.",
+      "neverSeen": "Exorails ne les voit jamais.",
+      "pluggedIn": "Branchée",
+      "noKey": "Tous les outils, aucune clé sur la machine.",
+      "usage": "Utilisation",
+      "cpu": "CPU",
+      "memory": "Mémoire",
+      "disk": "Disque",
+      "pct": "{n} %",
+      "load": "{vcores} vCores · charge {load}",
+      "diskOf": "sur {n} Go",
+      "terminal": "Terminal dans le navigateur",
+      "prompt": "Ajoute une limite de débit à l’API publique et ouvre une PR",
+      "done": "Terminé. La pull request #218 est prête pour la relecture.",
+      "phone": "Aussi depuis votre téléphone : Claude, ChatGPT et Antigravity"
+    }
+  },
+  "browser": {
+    "title": "Navigateur isolé",
+    "workerUnavailable": "Les serveurs de navigateur isolé ne sont pas encore configurés sur ce déploiement.",
+    "checkout": {
+      "success": "L’option Navigateur isolé est désormais active sur votre espace. Activez-la sur cette passerelle ci-dessous.",
+      "cancel": "Le paiement a été annulé. Aucun montant n’a été débité."
+    },
+    "gate": {
+      "upgradeChip": "Option Pro / Team",
+      "intro": "Associez un navigateur Chromium dédié et isolé à cette passerelle. Connectez-vous visuellement une seule fois à vos sites (y compris 2FA et SSO), puis vos agents MCP peuvent naviguer, lire les pages, cliquer, remplir des formulaires et prendre des captures dans cette session isolée.",
+      "bulletLogin": "Fenêtre interactive en direct dans votre navigateur — les agents se mettent automatiquement en pause pendant que vous avez la main.",
+      "bulletSleep": "Mise en veille automatique après 15 minutes d’inactivité — vos onglets, cookies et sessions sont sauvegardés chiffrés en AES-256-GCM et restaurés au réveil.",
+      "bulletSecurity": "Conteneur isolé et durci, proxy anti-SSRF, liste blanche ou noire de domaines optionnelle, sans exposition des cookies bruts ni d’évaluation JavaScript arbitraire.",
+      "upgradeCta": "Comparer les offres",
+      "compareTeam": "Ou passer à Team (inclus pour toute l’équipe)",
+      "teamNote": "Disponible en option sur Pro, ou inclus pour chaque membre sur Team (avec navigateur partagé d’équipe en option)."
+    },
+    "addon": {
+      "priceChip": "+{price}/mois",
+      "cta": "Ajouter le Navigateur isolé (+{price}/mois)",
+      "redirecting": "Ouverture de Stripe Checkout…",
+      "ownerOnly": "Demandez à un propriétaire de l’organisation d’activer l’option Navigateur isolé.",
+      "allowanceNote": "Inclut {hours}/mois de temps actif ({concurrent} session active simultanée), la mise en veille chiffrée et le scale-to-zero automatique.",
+      "activeLabel": "Option Pro Navigateur isolé active ({price}/mois).",
+      "renewsOn": "L’option Pro Navigateur isolé ({price}/mois) se renouvelle le {date}.",
+      "cancelingOn": "L’option Pro Navigateur isolé prend fin le {date}.",
+      "cancel": "Résilier l’option",
+      "resume": "Réactiver l’option"
+    },
+    "status": {
+      "disabled": "Désactivé",
+      "running": "Actif",
+      "human": "Vous avez la main",
+      "sleeping": "En veille · 0 RAM"
+    },
+    "enable": {
+      "label": "Navigateur isolé sur cette passerelle",
+      "onHint": "Exposé sous forme de 13 outils browser_* sur l’URL MCP de cette passerelle.",
+      "offHint": "Activez-le pour exposer les outils MCP browser_* et ouvrir une session Chromium isolée.",
+      "turnOn": "Activer",
+      "turnOff": "Désactiver",
+      "adminOnly": "Admins uniquement"
+    },
+    "actions": {
+      "open": "Ouvrir le navigateur",
+      "opening": "Réveil du navigateur…",
+      "hibernate": "Mettre en veille",
+      "hibernating": "Sauvegarde de la session…",
+      "reset": "Réinitialiser",
+      "confirmReset": "Confirmer l’effacement",
+      "resetting": "Effacement…",
+      "cancel": "Annuler",
+      "refresh": "Actualiser",
+      "save": "Enregistrer",
+      "saving": "Enregistrement…"
+    },
+    "popupBlocked": "Votre navigateur a bloqué l’ouverture du nouvel onglet.",
+    "openManually": "Ouvrir la fenêtre du navigateur",
+    "meta": {
+      "mode": "Mode d’isolation",
+      "modePersonal": "Personnel (privé à votre compte)",
+      "modeShared": "Partagé (navigateur d’équipe sur cette passerelle)",
+      "archive": "Archive chiffrée de session",
+      "noSessionYet": "Aucune session sauvegardée"
+    },
+    "usage": {
+      "label": "Temps actif ce mois-ci",
+      "fraction": "{used} / {limit}",
+      "unlimited": "{used} (illimité)",
+      "concurrent": "Jusqu’à {count, plural, one {# navigateur actif} other {# navigateurs actifs}} en même temps pour l’organisation."
+    },
+    "sleepNote": "Après 15 minutes sans activité, Chromium se ferme proprement et sauvegarde vos onglets ouverts, cookies et sessions chiffrés (AES-256-GCM) pour consommer 0 RAM en veille. Ouvrir la fenêtre en direct met automatiquement en pause les agents MCP jusqu’à sa fermeture.",
+    "access": {
+      "title": "Isolation et accès",
+      "modeLabel": "Mode d’isolation du navigateur",
+      "personal": "Personnel",
+      "shared": "Partagé",
+      "personalHint": "Chaque personne ayant accès à cette passerelle dispose de son propre navigateur privé, de ses cookies et de ses connexions. Personne d’autre ne peut le voir ni le piloter.",
+      "sharedHint": "Tous les agents de cette passerelle partagent une session de navigateur d’équipe (idéal pour un back-office ou un compte opérationnel partagé).",
+      "sharedTeamOnly": "Les navigateurs partagés d’équipe sont inclus dans les offres Team et Enterprise.",
+      "viewerLabel": "Qui peut ouvrir la fenêtre en direct",
+      "viewerHint": "Choisissez qui peut ouvrir l’affichage interactif pour se connecter ou reprendre la main sur le navigateur partagé.",
+      "adminsOnly": "Propriétaires et admins",
+      "allMembers": "Tous les membres de la passerelle",
+      "viewerAdminsOnlyNote": "Seuls les propriétaires et administrateurs de l’organisation peuvent ouvrir la fenêtre de ce navigateur partagé."
+    },
+    "policy": {
+      "title": "Politique de domaines",
+      "modeLabel": "Sites web autorisés",
+      "open": "Ouvert",
+      "blacklist": "Liste noire",
+      "allowlist": "Liste blanche",
+      "openHint": "Les agents et utilisateurs peuvent naviguer sur tout site public (les réseaux privés et schémas dangereux restent bloqués).",
+      "blacklistHint": "Bloquez certains domaines sensibles tout en laissant le reste du web accessible.",
+      "allowlistHint": "Limitez la navigation exclusivement aux domaines listés ci-dessous.",
+      "blacklistDomainsLabel": "Domaines bloqués (un par ligne)",
+      "allowlistDomainsLabel": "Domaines autorisés (un par ligne)",
+      "domainsHint": "{count, plural, =0 {Saisissez des hôtes exacts ou des sous-domaines avec joker comme *.banque.exemple} one {# domaine configuré} other {# domaines configurés}}",
+      "domainsPlaceholder": "*.banque.exemple\nadmin.interne.exemple",
+      "invariantsNote": "Toujours bloqué quelle que soit la politique : chrome://, file://, javascript:, devtools://, data:, adresses IP privées/locales/métadonnées, lecture brute des cookies et exécution JavaScript arbitraire."
+    },
+    "tools": {
+      "title": "Outils MCP exposés",
+      "hint": "Ces outils navigateur sémantiques sont automatiquement disponibles sur l’URL MCP de cette passerelle et comptés comme des appels MCP standards."
+    },
+    "toasts": {
+      "enabled": "Navigateur isolé activé sur cette passerelle.",
+      "disabled": "Navigateur isolé désactivé sur cette passerelle.",
+      "hibernated": "Session sauvegardée chiffrée et mise en veille.",
+      "reset": "Session du navigateur effacée.",
+      "saved": "Paramètres d’accès enregistrés.",
+      "policySaved": "Politique de domaines enregistrée et appliquée en direct.",
+      "addonCancelScheduled": "L’option Navigateur isolé prendra fin à l’issue de la période en cours.",
+      "addonResumed": "L’option Navigateur isolé a été réactivée."
+    },
+    "errors": {
+      "generic": "L’action a échoué. Veuillez réessayer.",
+      "openFailed": "Impossible d’ouvrir le navigateur isolé."
+    }
+  },
+  "approvals": {
+    "eyebrow": "Gouvernance",
+    "title": "Approbations",
+    "subtitle": "Examinez, approuvez ou refusez en temps réel les appels d’outils MCP sensibles mis en pause par vos passerelles.",
+    "filterPending": "En attente",
+    "filterAll": "Tout l’historique",
+    "waitingCount": "{n} appel(s) en attente de validation",
+    "livePolling": "À l’écoute des nouvelles demandes",
+    "refresh": "Actualiser",
+    "emptyPendingTitle": "Aucune demande en attente",
+    "emptyAllTitle": "Aucune demande d’approbation",
+    "emptyHelp": "Activez l’approbation humaine sur vos outils sensibles (SSH, envoi d’e-mails, écritures SQL…) depuis l’onglet Outils d’une passerelle.",
+    "server": "Serveur",
+    "caller": "Demandé par",
+    "agent": "Agent",
+    "arguments": "Arguments (expurgés)",
+    "notePlaceholder": "Motif ou note facultative…",
+    "approve": "Approuver et exécuter",
+    "deny": "Refuser",
+    "approvedToast": "Appel {tool} approuvé.",
+    "deniedToast": "Appel {tool} refusé.",
+    "decidedBy": "Décidé par {email}",
+    "status": {
+      "pending": "En attente",
+      "approved": "Approuvé",
+      "denied": "Refusé",
+      "expired": "Expiré",
+      "canceled": "Annulé"
+    }
+  },
+  "webhooks": {
+    "title": "Webhooks d’audit et d’alerte",
+    "help": "Recevez des alertes instantanées dans Slack, Discord ou sur tout endpoint signé HMAC-SHA256 lorsqu’une approbation est demandée, qu’un outil est refusé, que le DLP masque une donnée ou qu’une connexion OAuth expire.",
+    "add": "Ajouter un webhook",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "saved": "Webhook enregistré.",
+    "deleted": "Webhook supprimé.",
+    "deleteConfirm": "Supprimer le webhook « {name} » ?",
+    "name": "Nom",
+    "format": "Format de charge utile",
+    "formatGeneric": "JSON générique (HMAC-SHA256)",
+    "url": "URL de destination",
+    "secret": "Secret de signature (facultatif)",
+    "secretHint": "Chiffré au coffre. Envoyé dans l’en-tête X-Exorails-Signature-256 : sha256=…",
+    "secretKeepHint": "Laissez vide pour conserver le secret actuel.",
+    "events": "Événements suivis",
+    "empty": "Aucun webhook configuré pour le moment.",
+    "disabled": "Désactivé",
+    "test": "Tester",
+    "testOk": "Test envoyé avec succès (HTTP {code}).",
+    "testFailed": "Échec de l’envoi : {err}",
+    "enable": "Activer",
+    "disable": "Désactiver",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "lastOk": "Dernier envoi HTTP {code} · {when}",
+    "lastErr": "Dernier envoi en échec ({err}) · {when}"
+  }
+}

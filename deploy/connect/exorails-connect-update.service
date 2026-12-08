@@ -1,0 +1,17 @@
+[Unit]
+Description=Exorails Connect agent self-update
+Documentation=https://exorails.net/docs/connect
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# Root, once an hour (exorails-connect-update.timer): the agent itself runs
+# unprivileged and cannot replace its own binary. The download is checked
+# against the published SHA-256, must run before it replaces anything, and
+# the previous binary comes back if the restarted agent keeps failing.
+Type=oneshot
+ExecStart=/usr/local/bin/exorails-connect update --config /etc/exorails/connect.json
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+TimeoutStartSec=15min

@@ -1,0 +1,182 @@
+# Exorails Self-Hosted — Single-Domain Docker Compose Stack
+#
+# Quickstart (prebuilt multi-arch images from GHCR):
+#   cp .env.example .env
+#   # Generate VAULT_MASTER_KEY, POSTGRES_PASSWORD, and RELAY_SHARED_SECRET in .env
+#   docker compose up -d
+#
+# To build from source instead:
+#   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+#
+# Everything is exposed on a single domain (or http://localhost:8080 locally)
+# through Caddy: Console (/), REST API (/v1/*), MCP Gateway (/e/*), and
+# Exorails Connect tunnel (/connect/agent).
+
+x-backend-env: &backend-env
+  APP_ENV: production
+  SELF_HOSTED: "true"
+  TRUST_PROXY: "true"
+  DATABASE_URL: postgres://exorails:${POSTGRES_PASSWORD}@postgres:5432/exorails?sslmode=disable
+  REDIS_URL: redis://redis:6379/0
+  VAULT_MASTER_KEY: ${VAULT_MASTER_KEY}
+  PUBLIC_WEB_URL: ${PUBLIC_URL:-http://localhost:8080}
+  PUBLIC_APP_URL: ${PUBLIC_URL:-http://localhost:8080}
+  PUBLIC_API_URL: ${PUBLIC_URL:-http://localhost:8080}
+  PUBLIC_MCP_URL: ${PUBLIC_URL:-http://localhost:8080}
+  COOKIE_DOMAIN: ""
+  RELAY_INTERNAL_URL: ws://relay:4200
+  RELAY_SHARED_SECRET: ${RELAY_SHARED_SECRET}
+  GATEWAY_INTERNAL_URLS: http://gateway:4100
+  STAFF_EMAILS: ${STAFF_EMAILS:-}
+  MAIL_TRANSPORT: ${MAIL_TRANSPORT:-log}
+  MAIL_FROM: ${MAIL_FROM:-Exorails <no-reply@localhost>}
+  RESEND_API_KEY: ${RESEND_API_KEY:-}
+  SMTP_HOST: ${SMTP_HOST:-}
+  SMTP_PORT: ${SMTP_PORT:-587}
+  SMTP_USER: ${SMTP_USER:-}
+  SMTP_PASS: ${SMTP_PASS:-}
+  SMTP_TLS: ${SMTP_TLS:-starttls}
+  OIDC_ISSUER_URL: ${OIDC_ISSUER_URL:-}
+  OIDC_CLIENT_ID: ${OIDC_CLIENT_ID:-}
+  OIDC_CLIENT_SECRET: ${OIDC_CLIENT_SECRET:-}
+  OIDC_DISPLAY_NAME: ${OIDC_DISPLAY_NAME:-SSO}
+  OIDC_SCOPES: ${OIDC_SCOPES:-openid email profile}
+  BROWSER_WORKER_URL: ${BROWSER_WORKER_URL:-}
+  BROWSER_CONTROL_SECRET: ${BROWSER_CONTROL_SECRET:-}
+  BROWSER_VIEWER_URL: ${BROWSER_VIEWER_URL:-}
+  BROWSER_SESSION_PRIVATE_KEY: ${BROWSER_SESSION_PRIVATE_KEY:-}
+  SSRF_ALLOW_PRIVATE: ${SSRF_ALLOW_PRIVATE:-false}
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: exorails
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: exorails
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U exorails -d exorails"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  migrate:
+    image: ghcr.io/exorails/exorails-backend:${EXORAILS_TAG:-latest}
+    command: ["/app/migrate"]
+    environment: *backend-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  relay:
+    image: ghcr.io/exorails/exorails-backend:${EXORAILS_TAG:-latest}
+    command: ["/app/relay"]
+    restart: unless-stopped
+    environment: *backend-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+
+  api:
+    image: ghcr.io/exorails/exorails-backend:${EXORAILS_TAG:-latest}
+    command: ["/app/api"]
+    restart: unless-stopped
+    environment: *backend-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:4000/health >/dev/null || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  gateway:
+    image: ghcr.io/exorails/exorails-backend:${EXORAILS_TAG:-latest}
+    command: ["/app/gateway"]
+    restart: unless-stopped
+    environment: *backend-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:4100/health >/dev/null || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  worker:
+    image: ghcr.io/exorails/exorails-backend:${EXORAILS_TAG:-latest}
+    command: ["/app/worker"]
+    restart: unless-stopped
+    environment: *backend-env
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+
+  frontend:
+    image: ghcr.io/exorails/exorails-frontend:${EXORAILS_TAG:-latest}
+    restart: unless-stopped
+    environment:
+      SELF_HOSTED: "true"
+      SINGLE_DOMAIN: "true"
+      API_URL: http://api:4000
+    depends_on:
+      api:
+        condition: service_healthy
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    ports:
+      - "${HTTP_PORT:-8080}:80"
+      - "${HTTPS_PORT:-8443}:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddydata:/data
+      - caddyconfig:/config
+    depends_on:
+      - api
+      - gateway
+      - relay
+      - frontend
+
+volumes:
+  pgdata:
+  redisdata:
+  caddydata:
+  caddyconfig:

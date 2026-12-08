@@ -1,0 +1,18 @@
+# Secret scanning for the repository. The default rule set does the work;
+# only unit-test files containing deliberate synthetic or published RFC test
+# vectors (redactor tests, RFC 5849 OAuth 1.0a signature vectors, Meta HMAC
+# vector) are allowlisted.
+[extend]
+useDefault = true
+
+[allowlist]
+description = """
+Synthetic test fixtures and published protocol test vectors (RFC 5849 OAuth 1.0a
+signature vectors, sequential-hex Meta appsecret_proof fixture, and redactor
+pattern tests). Nothing outside these test files is exempt.
+"""
+paths = [
+  '''backend/internal/redact/.*_test\.go''',
+  '''backend/internal/connectors/oauth1_test\.go''',
+  '''backend/internal/connectors/meta_test\.go''',
+]

@@ -1,0 +1,30 @@
+# Build Exorails backend and frontend locally from source instead of pulling
+# prebuilt images from GHCR:
+#   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+
+x-backend-build: &backend-build
+  context: ../../backend
+  additional_contexts:
+    connect: ../connect
+
+services:
+  migrate:
+    build: *backend-build
+  relay:
+    build: *backend-build
+  api:
+    build: *backend-build
+  gateway:
+    build: *backend-build
+  worker:
+    build: *backend-build
+  frontend:
+    build:
+      context: ../../frontend
+      args:
+        NEXT_PUBLIC_SELF_HOSTED: "true"
+        NEXT_PUBLIC_WEB_URL: ""
+        NEXT_PUBLIC_APP_URL: ""
+        NEXT_PUBLIC_API_URL: ""
+        NEXT_PUBLIC_MCP_URL: ""
+        NEXT_PUBLIC_COOKIE_DOMAIN: ""

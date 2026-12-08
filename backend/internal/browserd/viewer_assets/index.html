@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Exorails — Isolated Browser</title>
+<style>
+  :root {
+    --ink: #15161a; --paper: #ffffff; --ground: #f6f6f4; --dim: #5d606c;
+    --accent: #2457ff; --good: #0f8a4b; --warn: #b45309; --bad: #c81e1e;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--ink); color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; }
+  body { display: flex; flex-direction: column; overflow: hidden; }
+  header {
+    flex: 0 0 auto; display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    padding: 8px 14px; background: var(--paper); border-bottom: 2px solid var(--ink);
+  }
+  .brand { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 800; letter-spacing: 0.06em; font-size: 13px; }
+  .label { font-size: 13px; color: var(--dim); max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px;
+    border: 1.5px solid var(--ink); border-radius: 5px; font-size: 12px; font-weight: 600; background: var(--ground);
+  }
+  .lamp { width: 7px; height: 7px; border-radius: 1px; background: var(--dim); }
+  .lamp.good { background: var(--good); }
+  .lamp.warn { background: var(--warn); }
+  .lamp.bad { background: var(--bad); }
+  .spacer { flex: 1 1 auto; }
+  button {
+    cursor: pointer; font: inherit; font-size: 12px; font-weight: 600;
+    padding: 5px 10px; border: 1.5px solid var(--ink); border-radius: 5px;
+    background: var(--paper); color: var(--ink);
+  }
+  button:hover { background: var(--ground); }
+  button.danger { border-color: var(--bad); color: var(--bad); }
+  #screen { flex: 1 1 auto; position: relative; background: #101114; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  #overlay {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: rgba(21,22,26,0.85); color: #fff; font-size: 14px; text-align: center; padding: 24px;
+  }
+  #overlay.hidden { display: none; }
+</style>
+</head>
+<body>
+  <header>
+    <span class="brand">EXORAILS</span>
+    <span class="label" id="lbl">Isolated browser</span>
+    <span class="chip"><span class="lamp warn" id="lamp"></span><span id="status">Connecting…</span></span>
+    <span class="chip" id="lockChip">Agents paused while you are here</span>
+    <span class="spacer"></span>
+    <button type="button" id="btnPause">Keep agents paused</button>
+    <button type="button" id="btnHibernate">Done &amp; sleep</button>
+    <button type="button" id="btnReset" class="danger">Reset session</button>
+  </header>
+  <main id="screen">
+    <div id="overlay">Connecting to isolated browser…</div>
+  </main>
+  <script type="module">
+    import RFB from "/assets/novnc/core/rfb.js";
+    const cfg = window.__EXORAILS_BROWSER__ || {};
+    const lbl = document.getElementById("lbl");
+    const lamp = document.getElementById("lamp");
+    const st = document.getElementById("status");
+    const overlay = document.getElementById("overlay");
+    const btnPause = document.getElementById("btnPause");
+    const btnHib = document.getElementById("btnHibernate");
+    const btnReset = document.getElementById("btnReset");
+    if (cfg.label) lbl.textContent = cfg.label;
+    if (!cfg.canReset) btnReset.style.display = "none";
+
+    let paused = !!cfg.agentsPaused;
+    function syncPauseBtn() {
+      btnPause.textContent = paused ? "Resume agents after close" : "Keep agents paused";
+    }
+    syncPauseBtn();
+
+    async function postControl(action) {
+      const r = await fetch(cfg.controlUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Requested-With": "exorails-browser" },
+        body: JSON.stringify({ action })
+      });
+      return r.json();
+    }
+
+    btnPause.addEventListener("click", async () => {
+      const res = await postControl(paused ? "resume" : "pause");
+      if (res && typeof res.agentsPaused === "boolean") { paused = res.agentsPaused; syncPauseBtn(); }
+    });
+    btnHib.addEventListener("click", async () => {
+      overlay.classList.remove("hidden");
+      overlay.textContent = "Saving encrypted session and putting browser to sleep…";
+      await postControl("hibernate");
+      overlay.textContent = "Session saved and sleeping. You can close this tab.";
+    });
+    btnReset.addEventListener("click", async () => {
+      if (!confirm("Erase all cookies, logins and tabs in this isolated browser?")) return;
+      overlay.classList.remove("hidden");
+      overlay.textContent = "Erasing session…";
+      await postControl("reset");
+      overlay.textContent = "Browser session erased. Reopen from the Exorails console to start fresh.";
+    });
+
+    const proto = location.protocol === "https:" ? "wss:" : "ws:";
+    const wsUrl = proto + "//" + location.host + cfg.wsPath;
+    const rfb = new RFB(document.getElementById("screen"), wsUrl, {
+      credentials: { password: cfg.vncPass || "" }
+    });
+    rfb.scaleViewport = true;
+    rfb.resizeSession = false;
+    rfb.showDotCursor = true;
+    rfb.addEventListener("connect", () => {
+      lamp.className = "lamp good";
+      st.textContent = "Connected";
+      overlay.classList.add("hidden");
+    });
+    rfb.addEventListener("disconnect", (ev) => {
+      lamp.className = "lamp bad";
+      st.textContent = ev.detail && ev.detail.clean ? "Disconnected" : "Connection lost";
+      overlay.classList.remove("hidden");
+      overlay.textContent = "Browser disconnected. Reload or reopen from the Exorails console.";
+    });
+  </script>
+</body>
+</html>
