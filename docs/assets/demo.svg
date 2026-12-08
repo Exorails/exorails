@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 390" width="980" height="390" role="img" aria-label="Exorails live MCP governance demo: OAuth SSO, Vault injection, Human Approval, and Output DLP">
+  <defs>
+    <clipPath id="winClip">
+      <rect x="1" y="1" width="978" height="388" rx="14"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 13.5px; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 12.5px; font-weight: 600; }
+      .l1 { opacity: 0; animation: show1 12s infinite; }
+      .l2 { opacity: 0; animation: show2 12s infinite; }
+      .l3 { opacity: 0; animation: show3 12s infinite; }
+      .l4 { opacity: 0; animation: show4 12s infinite; }
+      .l5 { opacity: 0; animation: show5 12s infinite; }
+      .l6 { opacity: 0; animation: show6 12s infinite; }
+      .l7 { opacity: 0; animation: show7 12s infinite; }
+      .l8 { opacity: 0; animation: show8 12s infinite; }
+      .l9 { opacity: 0; animation: show9 12s infinite; }
+      .cur { animation: blink 1s step-end infinite; }
+
+      @keyframes show1 { 0%, 2% { opacity: 0; } 5%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show2 { 0%, 10% { opacity: 0; } 13%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show3 { 0%, 20% { opacity: 0; } 23%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show4 { 0%, 28% { opacity: 0; } 31%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show5 { 0%, 39% { opacity: 0; } 42%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show6 { 0%, 46% { opacity: 0; } 49%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show7 { 0%, 58% { opacity: 0; } 61%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show8 { 0%, 70% { opacity: 0; } 73%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes show9 { 0%, 78% { opacity: 0; } 81%, 94% { opacity: 1; } 98%, 100% { opacity: 0; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <!-- Window frame -->
+  <g clip-path="url(#winClip)">
+    <rect x="1" y="1" width="978" height="388" fill="#0c0f17"/>
+    <!-- Title bar -->
+    <rect x="1" y="1" width="978" height="38" fill="#141926"/>
+    <line x1="1" y1="39" x2="979" y2="39" stroke="#222b40" stroke-width="1"/>
+    <circle cx="22" cy="20" r="5.5" fill="#ef4444" opacity="0.85"/>
+    <circle cx="40" cy="20" r="5.5" fill="#f59e0b" opacity="0.85"/>
+    <circle cx="58" cy="20" r="5.5" fill="#22c55e" opacity="0.85"/>
+    <text x="490" y="24" text-anchor="middle" fill="#94a3b8" class="title">exorails — live MCP session trace</text>
+
+    <!-- Terminal content -->
+    <g transform="translate(26, 72)" class="mono">
+      <!-- Step 1: Connect -->
+      <g class="l1">
+        <text x="0" y="0" fill="#60a5fa">$</text>
+        <text x="16" y="0" fill="#f8fafc">claude mcp add --transport http prod https://mcp.company.com/e/prod</text>
+      </g>
+      <g class="l2">
+        <text x="16" y="24" fill="#34d399">✓ OAuth 2.1 + PKCE authenticated via Authentik SSO — 28 tools ready</text>
+      </g>
+
+      <!-- Step 2: Vault injection -->
+      <g class="l3">
+        <text x="0" y="64" fill="#94a3b8">→</text>
+        <text x="18" y="64" fill="#e2e8f0">postgres__query(<tspan fill="#93c5fd">"SELECT count(*) FROM invoices WHERE paid = true"</tspan>)</text>
+      </g>
+      <g class="l4">
+        <text x="18" y="88" fill="#34d399">✓ Vault injected DB credentials server-side</text>
+        <text x="380" y="88" fill="#64748b">·  1,482 rows  ·  38ms</text>
+      </g>
+
+      <!-- Step 3: Human approval -->
+      <g class="l5">
+        <text x="0" y="128" fill="#94a3b8">→</text>
+        <text x="18" y="128" fill="#e2e8f0">imap__send_email(<tspan fill="#93c5fd">to="cfo@company.com"</tspan>, <tspan fill="#93c5fd">subject="Q4 Summary"</tspan>)</text>
+      </g>
+      <g class="l6">
+        <text x="18" y="152" fill="#fbbf24">⏸ Paused — approval required · Slack webhook dispatched to #ops-approvals</text>
+      </g>
+      <g class="l7">
+        <text x="18" y="176" fill="#34d399">✓ Approved by alice@company.com in Exorails Console (1.9s) → Sent</text>
+      </g>
+
+      <!-- Step 4: Output DLP -->
+      <g class="l8">
+        <text x="0" y="216" fill="#94a3b8">→</text>
+        <text x="18" y="216" fill="#e2e8f0">http__get(<tspan fill="#93c5fd">"https://internal.api/v1/billing/export"</tspan>)</text>
+      </g>
+      <g class="l9">
+        <text x="18" y="240" fill="#a78bfa">🛡 Output DLP redacted 1 card (Luhn) &amp; 1 API key before returning to LLM</text>
+      </g>
+    </g>
+
+    <!-- Status footer bar -->
+    <line x1="1" y1="348" x2="979" y2="348" stroke="#222b40" stroke-width="1"/>
+    <rect x="1" y="349" width="978" height="40" fill="#101522"/>
+    <text x="26" y="372" fill="#64748b" font-size="12" class="mono">
+      <tspan fill="#34d399">●</tspan> Vault: AES-256-GCM   <tspan fill="#fbbf24">●</tspan> Approvals: Live   <tspan fill="#a78bfa">●</tspan> DLP: Redact   <tspan fill="#60a5fa">●</tspan> Audit: HMAC Webhook
+    </text>
+    <rect x="942" y="360" width="9" height="16" rx="1.5" fill="#60a5fa" class="cur"/>
+  </g>
+  <rect x="1" y="1" width="978" height="388" rx="14" fill="none" stroke="#263046" stroke-width="1.5"/>
+</svg>

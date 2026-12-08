@@ -1,57 +1,56 @@
-# Exorails
+<p align="center">
+  <a href="https://exorails.net">
+    <img src="docs/assets/hero.svg" alt="Exorails — Self-hostable MCP Gateway, Encrypted Vault, and Isolated Browser for AI Agents" width="100%" />
+  </a>
+</p>
 
-**Self-hostable MCP Gateway, Encrypted Vault, and Isolated Browser for AI Agents.**
+<p align="center">
+  <a href="https://github.com/Exorails/exorails/actions/workflows/ci.yml"><img src="https://github.com/Exorails/exorails/actions/workflows/ci.yml/badge.svg" alt="CI Status" /></a>
+  <a href="https://github.com/Exorails/exorails/actions/workflows/docker.yml"><img src="https://github.com/Exorails/exorails/actions/workflows/docker.yml/badge.svg" alt="Docker Multi-Arch" /></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/License-Sustainable%20Use-0a2fff.svg" alt="Sustainable Use License" /></a>
+  <a href="docs/self-hosting.md"><img src="https://img.shields.io/badge/Deploy-Docker%20Compose-2496ed.svg?logo=docker&logoColor=white" alt="Docker Compose" /></a>
+  <a href="https://exorails.net"><img src="https://img.shields.io/badge/Managed%20Cloud-exorails.net-15161a.svg" alt="Exorails Cloud" /></a>
+</p>
 
-Connect Claude Code, Cursor, Codex, ChatGPT, or any Model Context Protocol (MCP) client to your databases, APIs, email, SaaS tools, private servers, and sandboxed browsers — through a single governed MCP endpoint with envelope encryption, human approvals, output DLP, and OIDC SSO.
+<p align="center">
+  <b>Stop pasting database passwords, API keys, and OAuth tokens into every AI agent.</b><br/>
+  Give Claude Code, Cursor, Codex, and your team <b>one governed MCP endpoint</b> — with an encrypted Vault, live human approvals, output DLP, private-network tunneling, and isolated browsers.
+</p>
 
-> **Source-available under the [Exorails Sustainable Use License](LICENSE.md).**
-> Free to self-host and modify for personal and internal business use. Offering Exorails as a hosted/managed SaaS or reselling it requires a commercial license. Looking for managed hosting? Visit **[exorails.net](https://exorails.net)**.
-
----
-
-## Why Exorails?
-
-AI agents multiply quickly, and handing raw database credentials, API keys, or OAuth tokens to every developer machine or agent config creates a security nightmare. Exorails puts a single auditable control plane between your agents and your tools:
-
-- **One MCP Endpoint per Gateway** — Expose curated sets of built-in connectors, remote MCP servers, and private-network services over Streamable HTTP with OAuth 2.1 (PKCE + Dynamic Client Registration + CIMD), bearer headers, or scoped tokens.
-- **AES-256-GCM Envelope Vault** — Credentials, API keys, and OAuth refresh tokens stay encrypted on the server and are never exposed to the LLM or agent host.
-- **28+ Built-In Connectors** — PostgreSQL, MySQL, MongoDB, Redis, Elasticsearch, ClickHouse, S3, SSH, Git, HTTP/OpenAPI, **Email (IMAP/SMTP)**, Gmail, Google Calendar, Google Drive, Outlook, Microsoft Calendar, OneDrive, Slack, GitHub, Linear, Jira, Notion, HubSpot, Stripe, Shopify, Sentry, and more — plus any external Streamable HTTP / SSE MCP server.
-- **Human-in-the-Loop Tool Approvals** — Require live admin approval before sensitive tools (e.g. `ssh__run`, `imap__send_email`, destructive SQL or SaaS writes) execute. Calls wait in real time while admins approve or deny in the Console.
-- **Output DLP (Data Loss Prevention)** — Automatically redact or block secrets, private keys, Luhn-valid credit cards, Mod-97 IBANs, emails, and custom RE2 patterns before tool output reaches an LLM.
-- **Audit & Alert Webhooks** — Real-time Slack, Discord, and HMAC-SHA256 signed JSON webhooks for `approval.requested`, `tool.denied`, `dlp.redacted`, `tool.error`, `grant.expired`, and `connect.offline`.
-- **Generic OIDC SSO** — Works out of the box with Authentik, Authelia, Pocket ID, Keycloak, Okta, and Microsoft Entra ID (discovery, PKCE S256, JWKS verification).
-- **Exorails Connect** — Lightweight outbound WebSocket tunnel (`exorails-connect`) that lets your gateway reach internal databases, APIs, and private MCP servers behind NAT/firewalls without opening inbound ports.
-- **Isolated Browser per Gateway** — Sandboxed Chromium containers (`exorails-browserd`) with domain allow/block policies, live noVNC takeover for human login/2FA, and encrypted profile hibernation.
-- **Single-Domain Self-Hosting** — Console, REST API, MCP Gateway, and Connect relay behind one Caddy reverse proxy with automatic HTTPS, zero external SaaS dependencies, and optional SMTP or zero-email mode.
-
----
-
-## Architecture
-
-```text
-  MCP Clients (Claude Code, Cursor, Codex, Custom Agents)
-                         │
-                         ▼  HTTPS (Single Domain via Caddy)
-        ┌───────────────────────────────────────────────┐
-        │                  Exorails                     │
-        │                                               │
-        │  /             → Next.js Console & Admin      │
-        │  /v1/*         → Go REST API                  │
-        │  /e/*          → Go MCP Gateway (Vault + DLP  │
-        │                  + Approvals + 28 Connectors) │
-        │  /connect/*    → Connect Relay (Private LAN)  │
-        │  worker        → Probes, Rollups, Retention   │
-        │  browserd      → Isolated Chromium Workers    │
-        └──────────┬────────────────────────┬───────────┘
-                   │                        │
-            PostgreSQL + pgvector         Redis
-```
+<p align="center">
+  <a href="#-30-second-quickstart"><b>Self-Host in 30s</b></a> ·
+  <a href="docs/self-hosting.md">Self-Hosting Guide</a> ·
+  <a href="#-28-built-in-connectors">28+ Connectors</a> ·
+  <a href="https://exorails.net">Try Managed Cloud</a> ·
+  <a href="SECURITY.md">Security</a>
+</p>
 
 ---
 
-## 60-Second Self-Hosted Quickstart
+## See It in Action
 
-Run the full stack on a single domain (or `http://localhost:8080` locally) using prebuilt multi-arch images (`linux/amd64`, `linux/arm64`) from GitHub Container Registry:
+<p align="center">
+  <img src="docs/assets/demo.svg" alt="Exorails live MCP session trace: OAuth 2.1 SSO, Vault injection, Human Approval, and Output DLP" width="100%" />
+</p>
+
+---
+
+## Why Teams Switch to Exorails
+
+| Problem Today | How Exorails Solves It |
+| :--- | :--- |
+| **Secrets scattered across laptops** in `.cursor/mcp.json` and `.env` files | **AES-256-GCM Envelope Vault** keeps every credential encrypted server-side and injects it only on the wire. |
+| **Agents running risky actions unchecked** (emails, SSH, DB writes) | **Human-in-the-Loop Approvals** pause sensitive tool calls in real time until an admin clicks Approve or Deny. |
+| **Sensitive data leaking into LLM prompts** (cards, IBANs, tokens) | **Output DLP** redacts or blocks API keys, private keys, Luhn cards, Mod-97 IBANs, emails, and custom RE2 patterns automatically. |
+| **20 brittle local MCP processes** to install, update, and auth per user | **28+ Built-In Connectors** + any remote MCP server behind **one Streamable HTTP URL** with OAuth 2.1 (PKCE + CIMD/DCR). |
+| **Internal DBs & APIs stuck behind firewalls** | **Exorails Connect** (`exorails-connect`) opens an outbound encrypted tunnel with zero inbound firewall ports. |
+| **Agents needing logged-in web apps** without exposing your browser | **Isolated Chromium Browser** per gateway with domain allow/block rules, live human takeover (noVNC), and encrypted profile hibernation. |
+
+---
+
+## ⚡ 30-Second Quickstart
+
+Runs on a **single domain** (or `http://localhost:8080`) via prebuilt multi-arch Docker images (`linux/amd64` & `linux/arm64`) — zero external SaaS accounts required.
 
 ```bash
 git clone https://github.com/Exorails/exorails.git
@@ -66,54 +65,72 @@ sed -i "s|REPLACE_WITH_RANDOM_SECRET|$(openssl rand -hex 24)|" .env
 docker compose up -d
 ```
 
-Open `http://localhost:8080` and register your first account. On a fresh self-hosted database, the **first registered user** is automatically verified and granted staff/admin access.
+Open **`http://localhost:8080`** and create your account — on a fresh database, the **first user** is automatically verified and granted Admin access.
 
-Want to build images from source instead of pulling prebuilt images?
+<details>
+<summary><b>Build from source instead of pulling GHCR images?</b></summary>
 
 ```bash
 docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
 ```
 
-For production HTTPS, Generic OIDC SSO, SMTP delivery, BYO OAuth apps, and Isolated Browser workers, read the full **[Self-Hosting Guide](docs/self-hosting.md)**.
+</details>
+
+Need production HTTPS (automatic Let's Encrypt via Caddy), **Generic OIDC SSO** (Authentik, Authelia, Pocket ID, Keycloak, Okta, Entra ID), **SMTP email**, or **Isolated Browser workers**? Read the **[Self-Hosting Guide →](docs/self-hosting.md)**.
 
 ---
 
-## Repository Layout
+## 🔌 28+ Built-In Connectors
 
-| Path | Description |
+Add any connector in seconds from the Console — plus attach **any external Streamable HTTP or SSE MCP server**.
+
+| Category | Built-In Connectors |
 | :--- | :--- |
-| `backend/` | Go 1.27 workspace: `api`, `gateway`, `worker`, `relay`, `migrate`, `connect` CLI agent, and `browserd` worker |
-| `frontend/` | Next.js 16 + React 19 + Tailwind CSS 4 Console and Admin back-office |
-| `deploy/self-hosted/` | Single-domain Docker Compose stack (`docker-compose.yml`, `docker-compose.build.yml`, `Caddyfile`, `.env.example`) |
-| `deploy/browser/` | Hardened unprivileged Chromium + Openbox + x11vnc container image for Isolated Browser sessions |
-| `deploy/connect/` | Systemd unit files and installer script for `exorails-connect` |
-| `docs/self-hosting.md` | Production self-hosting, HTTPS, OIDC SSO, SMTP, and governance guide |
+| **Databases & Search** | PostgreSQL, MySQL, SQL Server (MSSQL), ClickHouse, MongoDB, Redis, Elasticsearch |
+| **Infra & APIs** | SSH (with command allow-list), Kubernetes, Prometheus, S3, OpenAPI, REST/HTTP JSON, GraphQL |
+| **Email & Workspace** | **Email (IMAP/SMTP)** *(works with App Passwords — zero OAuth app setup)*, Gmail, Google Calendar, Google Drive, Google Sheets, Google Docs, Outlook Mail, Microsoft Calendar, OneDrive, SharePoint |
+| **CRM, Ads & Social** | Salesforce, Google Analytics / Ads / Search Console, LinkedIn & Ads, Meta / Facebook / Instagram & Ads, X & Ads |
+| **Network & Web** | **Exorails Connect** (private LAN/VPC tunnel), **Isolated Chromium Browser** (sandboxed per gateway), **Skills** (on-demand markdown procedures) |
 
 ---
 
-## Container Images
+## 🛡️ Enterprise Governance Included Out of the Box
 
-Published automatically to GitHub Container Registry (`linux/amd64` & `linux/arm64`):
-
-- `ghcr.io/exorails/exorails-backend:latest` (`api`, `gateway`, `worker`, `relay`, `migrate`, `browserd`, `exorails-connect`)
-- `ghcr.io/exorails/exorails-frontend:latest` (Next.js standalone console)
-- `ghcr.io/exorails/exorails-browser:latest` (Isolated Chromium browser runtime)
+- **Human-in-the-Loop Approvals** — Toggle approval per tool; pending calls stream to `/approvals` and trigger instant webhook alerts.
+- **Output DLP Engine** — `redact` or `block` mode per gateway for secrets, Luhn credit cards, ISO 7064 Mod-97 IBANs, emails, and custom regexes.
+- **Real-Time Audit & Alert Webhooks** — Native **Slack**, **Discord**, and **HMAC-SHA256 JSON** delivery for `approval.requested`, `tool.denied`, `dlp.redacted`, `tool.error`, `grant.expired`, and `connect.offline`.
+- **Generic OIDC SSO & Per-User Connections** — Standard OIDC discovery + PKCE + JWKS, org RBAC (`owner` / `admin` / `member`), TOTP 2FA, and personal vs. shared OAuth grants.
+- **SSRF Protection Everywhere** — Every connector, OAuth discovery call, and webhook is guarded against loopback, link-local, and cloud metadata IPs (`169.254.169.254`).
 
 ---
 
-## Contributing & Security
+## Self-Hosted vs. Exorails Cloud
 
-- See [CONTRIBUTING.md](CONTRIBUTING.md) for local dev setup and PR guidelines.
-- All contributors agree to the [CLA](CLA.md).
-- Report security issues privately via [SECURITY.md](SECURITY.md) (`security@exorails.net`).
+| | **Self-Hosted (This Repo)** | **[Exorails Cloud](https://exorails.net)** |
+| :--- | :---: | :---: |
+| MCP Gateway, Vault, 28+ Connectors, Skills | ✅ | ✅ |
+| Human Approvals, Output DLP, Audit Webhooks | ✅ | ✅ |
+| Generic OIDC SSO, Exorails Connect, Isolated Browser | ✅ | ✅ |
+| Unlimited gateways, calls & seats on your hardware | ✅ | Plan-based |
+| Pre-verified Google / Microsoft / SaaS OAuth apps | Bring your own (or IMAP) | ✅ Zero setup |
+| Managed infrastructure, backups, HA & dedicated support | You manage | ✅ Fully managed |
 
 ---
 
 ## License
 
-Exorails is licensed under the **[Exorails Sustainable Use License](LICENSE.md)**.
+Exorails is source-available under the **[Exorails Sustainable Use License](LICENSE.md)**.
 
-- **Permitted**: Self-hosting, modifying, and running Exorails internally for personal or business operations at any scale.
-- **Not Permitted Without Commercial License**: Offering Exorails as a hosted/managed service (SaaS/PaaS), reselling, or white-labeling it to third parties.
+- **Free & Permitted:** Self-host, modify, and run Exorails internally for personal or business operations at any scale.
+- **Commercial License Required:** Offering Exorails to third parties as a hosted/managed SaaS, reselling, or white-labeling.
 
-For managed cloud hosting visit **[exorails.net](https://exorails.net)**, or contact **licensing@exorails.net** for commercial licensing.
+Interested in commercial licensing or enterprise support? Reach out at **licensing@exorails.net** or try managed hosting at **[exorails.net](https://exorails.net)**.
+
+---
+
+<p align="center">
+  <a href="CONTRIBUTING.md">Contributing</a> ·
+  <a href="CLA.md">CLA</a> ·
+  <a href="SECURITY.md">Security Policy</a> ·
+  <a href="docs/self-hosting.md">Self-Hosting Guide</a>
+</p>

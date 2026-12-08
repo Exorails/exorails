@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430" role="img" aria-label="Exorails — Self-hostable MCP Gateway, Encrypted Vault, and Isolated Browser for AI Agents">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d13"/>
+      <stop offset="55%" stop-color="#111522"/>
+      <stop offset="100%" stop-color="#0b0d13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#1d45ff" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#0a2fff" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0a2fff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#2b3348" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="gwBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c74ff"/>
+      <stop offset="50%" stop-color="#1d45ff"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="railGradL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#4c74ff"/>
+    </linearGradient>
+    <linearGradient id="railGradR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4c74ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .flow-l { stroke-dasharray: 8 10; animation: dashMove 1.4s linear infinite; }
+      .flow-r { stroke-dasharray: 8 10; animation: dashMove 1.4s linear infinite; }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      .pulse-dot { animation: pulse 2s ease-in-out infinite; transform-origin: center; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .gw-pulse { animation: gwGlow 3.2s ease-in-out infinite; }
+      @keyframes gwGlow {
+        0%, 100% { stroke-opacity: 0.95; }
+        50% { stroke-opacity: 0.5; }
+      }
+      .pill-1 { animation: hi 6s ease-in-out infinite 0s; }
+      .pill-2 { animation: hi 6s ease-in-out infinite 1.5s; }
+      .pill-3 { animation: hi 6s ease-in-out infinite 3.0s; }
+      .pill-4 { animation: hi 6s ease-in-out infinite 4.5s; }
+      @keyframes hi {
+        0%, 100% { stroke: #27324d; fill: #141a2b; }
+        18%, 32% { stroke: #4c74ff; fill: #172347; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base frame -->
+  <rect x="1" y="1" width="1198" height="428" rx="18" fill="url(#bg)" stroke="#232b3f" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="428" rx="18" fill="url(#dots)"/>
+  <rect x="1" y="1" width="1198" height="428" rx="18" fill="url(#glow)"/>
+
+  <!-- Top bar: Brand lockup (authentic Exorails pixel mark + pixel wordmark) -->
+  <g transform="translate(38, 30)">
+    <rect x="0" y="0" width="38" height="38" rx="8" fill="#ffffff"/>
+    <g transform="translate(3, 3) scale(2)" shape-rendering="crispEdges">
+      <g fill="#15161a">
+        <rect x="3" y="2" width="4" height="1"/><rect x="2" y="3" width="1" height="1"/><rect x="7" y="3" width="1" height="1"/>
+        <rect x="2" y="4" width="6" height="1"/><rect x="1" y="5" width="8" height="1"/><rect x="1" y="6" width="8" height="1"/>
+        <rect x="1" y="7" width="8" height="1"/><rect x="1" y="8" width="8" height="1"/><rect x="1" y="9" width="8" height="1"/>
+        <rect x="2" y="10" width="7" height="1"/><rect x="3" y="11" width="6" height="1"/><rect x="4" y="12" width="5" height="1"/>
+        <rect x="5" y="13" width="3" height="1"/>
+      </g>
+      <g fill="#0a2fff">
+        <rect x="9" y="8" width="2" height="1"/><rect x="10" y="9" width="2" height="1"/>
+        <rect x="11" y="10" width="2" height="1"/><rect x="12" y="11" width="3" height="1"/>
+      </g>
+    </g>
+    <!-- Pixel wordmark EXORAILS -->
+    <g transform="translate(52, 8) scale(3.2)" shape-rendering="crispEdges" fill="#f8fafc">
+      <rect x="0" y="0" width="5" height="1"/><rect x="0" y="1" width="1" height="1"/><rect x="0" y="2" width="1" height="1"/><rect x="0" y="3" width="4" height="1"/><rect x="0" y="4" width="1" height="1"/><rect x="0" y="5" width="1" height="1"/><rect x="0" y="6" width="5" height="1"/>
+      <rect x="6" y="0" width="1" height="1"/><rect x="10" y="0" width="1" height="1"/><rect x="6" y="1" width="1" height="1"/><rect x="10" y="1" width="1" height="1"/><rect x="7" y="2" width="1" height="1"/><rect x="9" y="2" width="1" height="1"/><rect x="8" y="3" width="1" height="1"/><rect x="7" y="4" width="1" height="1"/><rect x="9" y="4" width="1" height="1"/><rect x="6" y="5" width="1" height="1"/><rect x="10" y="5" width="1" height="1"/><rect x="6" y="6" width="1" height="1"/><rect x="10" y="6" width="1" height="1"/>
+      <rect x="13" y="0" width="3" height="1"/><rect x="12" y="1" width="1" height="1"/><rect x="16" y="1" width="1" height="1"/><rect x="12" y="2" width="1" height="1"/><rect x="16" y="2" width="1" height="1"/><rect x="12" y="3" width="1" height="1"/><rect x="16" y="3" width="1" height="1"/><rect x="12" y="4" width="1" height="1"/><rect x="16" y="4" width="1" height="1"/><rect x="12" y="5" width="1" height="1"/><rect x="16" y="5" width="1" height="1"/><rect x="13" y="6" width="3" height="1"/>
+      <rect x="18" y="0" width="4" height="1"/><rect x="18" y="1" width="1" height="1"/><rect x="22" y="1" width="1" height="1"/><rect x="18" y="2" width="1" height="1"/><rect x="22" y="2" width="1" height="1"/><rect x="18" y="3" width="4" height="1"/><rect x="18" y="4" width="1" height="1"/><rect x="20" y="4" width="1" height="1"/><rect x="18" y="5" width="1" height="1"/><rect x="21" y="5" width="1" height="1"/><rect x="18" y="6" width="1" height="1"/><rect x="22" y="6" width="1" height="1"/>
+      <rect x="25" y="0" width="3" height="1"/><rect x="24" y="1" width="1" height="1"/><rect x="28" y="1" width="1" height="1"/><rect x="24" y="2" width="1" height="1"/><rect x="28" y="2" width="1" height="1"/><rect x="24" y="3" width="5" height="1"/><rect x="24" y="4" width="1" height="1"/><rect x="28" y="4" width="1" height="1"/><rect x="24" y="5" width="1" height="1"/><rect x="28" y="5" width="1" height="1"/><rect x="24" y="6" width="1" height="1"/><rect x="28" y="6" width="1" height="1"/>
+      <rect x="30" y="0" width="5" height="1"/><rect x="32" y="1" width="1" height="1"/><rect x="32" y="2" width="1" height="1"/><rect x="32" y="3" width="1" height="1"/><rect x="32" y="4" width="1" height="1"/><rect x="32" y="5" width="1" height="1"/><rect x="30" y="6" width="5" height="1"/>
+      <rect x="36" y="0" width="1" height="1"/><rect x="36" y="1" width="1" height="1"/><rect x="36" y="2" width="1" height="1"/><rect x="36" y="3" width="1" height="1"/><rect x="36" y="4" width="1" height="1"/><rect x="36" y="5" width="1" height="1"/><rect x="36" y="6" width="5" height="1"/>
+      <rect x="43" y="0" width="4" height="1"/><rect x="42" y="1" width="1" height="1"/><rect x="42" y="2" width="1" height="1"/><rect x="43" y="3" width="3" height="1"/><rect x="46" y="4" width="1" height="1"/><rect x="46" y="5" width="1" height="1"/><rect x="42" y="6" width="4" height="1"/>
+    </g>
+  </g>
+
+  <!-- Live status badge -->
+  <g transform="translate(886, 33)">
+    <rect width="276" height="30" rx="15" fill="#121829" stroke="#253252" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4.5" fill="#22c55e" class="pulse-dot" filter="url(#softGlow)"/>
+    <text x="32" y="19" fill="#cbd5e1" font-size="11.5" font-weight="600" letter-spacing="0.06em" class="mono">MCP GATEWAY · VAULT · BROWSER</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="600" y="102" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="700" letter-spacing="-0.02em" class="sans">One governed MCP endpoint for every AI agent.</text>
+  <text x="600" y="128" text-anchor="middle" fill="#94a3b8" font-size="14.5" class="sans">Keep API keys, database passwords, and OAuth tokens in your Vault — never on developer laptops.</text>
+
+  <!-- Animated Rails (Left -> Center) -->
+  <g fill="none" stroke-width="2">
+    <path id="rL1" d="M 272 190 C 335 190, 345 232, 412 232" stroke="url(#railGradL)" class="flow-l"/>
+    <path id="rL2" d="M 272 240 C 335 240, 345 248, 412 248" stroke="url(#railGradL)" class="flow-l"/>
+    <path id="rL3" d="M 272 290 C 335 290, 345 268, 412 268" stroke="url(#railGradL)" class="flow-l"/>
+    <path id="rL4" d="M 272 340 C 335 340, 345 292, 412 292" stroke="url(#railGradL)" class="flow-l"/>
+  </g>
+  <!-- Gliding packets (Left -> Center) -->
+  <circle r="4" fill="#60a5fa" filter="url(#softGlow)">
+    <animateMotion dur="2.1s" repeatCount="indefinite" path="M 272 190 C 335 190, 345 232, 412 232"/>
+  </circle>
+  <circle r="4" fill="#38bdf8" filter="url(#softGlow)">
+    <animateMotion dur="2.4s" begin="0.7s" repeatCount="indefinite" path="M 272 240 C 335 240, 345 248, 412 248"/>
+  </circle>
+  <circle r="4" fill="#818cf8" filter="url(#softGlow)">
+    <animateMotion dur="2.2s" begin="1.3s" repeatCount="indefinite" path="M 272 290 C 335 290, 345 268, 412 268"/>
+  </circle>
+
+  <!-- Animated Rails (Center -> Right) -->
+  <g fill="none" stroke-width="2">
+    <path d="M 788 232 C 855 232, 865 190, 928 190" stroke="url(#railGradR)" class="flow-r"/>
+    <path d="M 788 248 C 855 248, 865 240, 928 240" stroke="url(#railGradR)" class="flow-r"/>
+    <path d="M 788 268 C 855 268, 865 290, 928 290" stroke="url(#railGradR)" class="flow-r"/>
+    <path d="M 788 292 C 855 292, 865 340, 928 340" stroke="url(#railGradR)" class="flow-r"/>
+  </g>
+  <!-- Gliding packets (Center -> Right) -->
+  <circle r="4" fill="#34d399" filter="url(#softGlow)">
+    <animateMotion dur="2.1s" begin="0.3s" repeatCount="indefinite" path="M 788 232 C 855 232, 865 190, 928 190"/>
+  </circle>
+  <circle r="4" fill="#38bdf8" filter="url(#softGlow)">
+    <animateMotion dur="2.3s" begin="1.0s" repeatCount="indefinite" path="M 788 248 C 855 248, 865 240, 928 240"/>
+  </circle>
+  <circle r="4" fill="#a78bfa" filter="url(#softGlow)">
+    <animateMotion dur="2.5s" begin="1.6s" repeatCount="indefinite" path="M 788 292 C 855 292, 865 340, 928 340"/>
+  </circle>
+
+  <!-- LEFT COLUMN: AI AGENTS -->
+  <text x="155" y="158" text-anchor="middle" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.12em" class="mono">AI AGENTS &amp; CLIENTS</text>
+  <g transform="translate(38, 170)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#60a5fa"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">Claude Code &amp; Desktop</text>
+  </g>
+  <g transform="translate(38, 220)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#38bdf8"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">Cursor · VS Code · Windsurf</text>
+  </g>
+  <g transform="translate(38, 270)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#818cf8"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">OpenAI Codex &amp; ChatGPT</text>
+  </g>
+  <g transform="translate(38, 320)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#94a3b8"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">Custom MCP Agents (HTTP)</text>
+  </g>
+
+  <!-- CENTER HUB: EXORAILS GATEWAY -->
+  <g transform="translate(412, 162)">
+    <!-- Hard neo-brutalist blue shadow -->
+    <rect x="6" y="6" width="376" height="208" rx="16" fill="#0a2fff" opacity="0.28"/>
+    <rect width="376" height="208" rx="16" fill="#101524" stroke="url(#gwBorder)" stroke-width="2" class="gw-pulse"/>
+    <!-- Header strip -->
+    <rect x="1" y="1" width="374" height="36" rx="15" fill="#151d33"/>
+    <rect x="1" y="22" width="374" height="15" fill="#151d33"/>
+    <line x1="1" y1="37" x2="375" y2="37" stroke="#263459" stroke-width="1"/>
+    <text x="18" y="23" fill="#ffffff" font-size="12" font-weight="700" letter-spacing="0.08em" class="mono">EXORAILS CONTROL PLANE</text>
+    <text x="358" y="23" text-anchor="end" fill="#60a5fa" font-size="11" font-weight="600" class="mono">OAuth 2.1 + PKCE</text>
+
+    <!-- 4 Security Pillars -->
+    <g transform="translate(16, 52)">
+      <rect width="166" height="60" rx="10" stroke-width="1.2" class="pill-1"/>
+      <text x="14" y="25" fill="#f8fafc" font-size="13" font-weight="700" class="sans">AES-256-GCM Vault</text>
+      <text x="14" y="44" fill="#94a3b8" font-size="11" class="sans">Envelope DEKs &amp; rotation</text>
+    </g>
+    <g transform="translate(194, 52)">
+      <rect width="166" height="60" rx="10" stroke-width="1.2" class="pill-2"/>
+      <text x="14" y="25" fill="#f8fafc" font-size="13" font-weight="700" class="sans">Human Approvals</text>
+      <text x="14" y="44" fill="#94a3b8" font-size="11" class="sans">Live pause &amp; approve/deny</text>
+    </g>
+    <g transform="translate(16, 124)">
+      <rect width="166" height="60" rx="10" stroke-width="1.2" class="pill-3"/>
+      <text x="14" y="25" fill="#f8fafc" font-size="13" font-weight="700" class="sans">Output DLP Guard</text>
+      <text x="14" y="44" fill="#94a3b8" font-size="11" class="sans">Cards, IBANs, keys &amp; RE2</text>
+    </g>
+    <g transform="translate(194, 124)">
+      <rect width="166" height="60" rx="10" stroke-width="1.2" class="pill-4"/>
+      <text x="14" y="25" fill="#f8fafc" font-size="13" font-weight="700" class="sans">OIDC SSO &amp; Audit</text>
+      <text x="14" y="44" fill="#94a3b8" font-size="11" class="sans">RBAC, webhooks &amp; logs</text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: YOUR TOOLS -->
+  <text x="1045" y="158" text-anchor="middle" fill="#64748b" font-size="11" font-weight="700" letter-spacing="0.12em" class="mono">TOOLS &amp; INFRASTRUCTURE</text>
+  <g transform="translate(928, 170)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#34d399"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">Databases &amp; Search (7)</text>
+  </g>
+  <g transform="translate(928, 220)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#38bdf8"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">Email, Workspace &amp; SaaS</text>
+  </g>
+  <g transform="translate(928, 270)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#f59e0b"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">Private LAN (Connect)</text>
+  </g>
+  <g transform="translate(928, 320)">
+    <rect width="234" height="40" rx="10" fill="#131826" stroke="#242e47" stroke-width="1.2"/>
+    <circle cx="20" cy="20" r="4" fill="#a78bfa"/>
+    <text x="34" y="25" fill="#e2e8f0" font-size="13.5" font-weight="600" class="sans">Isolated Chromium Browser</text>
+  </g>
+
+  <!-- Bottom strip -->
+  <text x="600" y="406" text-anchor="middle" fill="#64748b" font-size="12" class="mono">Single-domain Docker Compose · Go + Next.js · Zero SaaS lock-in · Self-hosted or exorails.net</text>
+</svg>
